@@ -8,27 +8,40 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: nj-bulletin-daily-production
+  cancel-in-progress: false
+
 jobs:
   update:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-
+    timeout-minutes: 9
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
     steps:
       - uses: actions/checkout@v4
-
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-
-      - name: Install dependencies
-        run: pip install requests beautifulsoup4
-
-      - name: Collect news
-        run: python collect.py
-
-      - name: Save updates
+      - name: Collect and verify news; preserve last valid snapshot
+        id: collector
+        continue-on-error: true
+        run: python scripts/run_daily.py
+      - name: Save only generated files
         run: |
+          test -f health.json
           git config user.name "NJ Bulletin Bot"
           git config user.email "bot@users.noreply.github.com"
-          git add .
-          git diff --cached --quiet || git commit -m "Daily news update"
-          git push
+          for path in news.json news.backup.json health.json; do
+            if [ -f "$path" ]; then git add -- "$path"; fi
+          done
+          if ! git diff --cached --quiet; then
+            git commit -m "Update news and system health"
+            git push origin HEAD:main
+          fi
+      - name: Report an unsuccessful collection
+        if: steps.collector.outcome != 'success'
+        run: |
+          echo "::error::The daily collection did not pass validation. Existing published data was preserved."
+          exit 1

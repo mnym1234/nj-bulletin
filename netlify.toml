@@ -1,0 +1,3 @@
+[build]
+  # Production-only suppression is enforced by the script, not by changing dashboard settings.
+  ignore = "bash ./scripts/netlify-ignore.sh"
