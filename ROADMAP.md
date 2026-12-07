@@ -8,3 +8,9 @@
 ## Yayına hazırlık
 
 Bakım dalında kaynak toplama ve county filtreleme, canlı kaynaklardan üretilen deneme verisiyle doğrulandı. Sıradaki adım Netlify planı, kalan kota ve veri güncellemelerinde otomatik üretim yayını olup olmadığını doğrulamak; ardından önizleme ve güvenli yayın kararını almak. Gerçek iPhone Safari/ana ekran kurulumu ayrı bir doğrulama olarak açık.
+
+## Altyapı önceliği
+
+- Kaynak erişimi, yeniden deneme, veri yedeği, kurtarma ve regresyon testlerini tasarım onayından önce doğrula.
+- Sağlık paneli ve değişiklik türüne göre Netlify derleme kuralı gerçek önizlemede doğrulanana kadar altyapı ve tasarım dallarını ayrı tut.
+- Apple News esintili tasarım, proje sahibinin açık kabulü olmadan yayınlanmayacak.

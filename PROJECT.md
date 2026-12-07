@@ -17,3 +17,10 @@ North Jersey sakinleri için resmi duyuruları ve başvuru bağlantılarını T�
 - İsteğe bağlı gerçek tarayıcı testi: Playwright ve Chromium kurulu iken
   `NJB_LIVE_FIXTURE=/tmp/njb-preview-news.json node tests/test-browser.cjs index.html`.
   Gerekirse `CHROMIUM_PATH` ile tarayıcı çalıştırılabilir dosyasını belirt.
+
+## Sistem sağlığı ve kurtarma
+
+- `health.html` halka açık, salt okunur sistem durumunu gösterir; özel hesap kotası değerlerini içermez.
+- `scripts/run_daily.py` geçerli veriyi güvenli biçimde günceller, başarılı yayın öncesindeki son geçerli dosyayı sabit boyutlu sayıda (bir) JSON yedek olarak saklar ve sağlık raporu üretir.
+- Deneme için aday veriyi ayrı bir çalışma dizininde üret. `python recover.py --backup news.backup.json --output recovered-news.json` mevcut dosyayı varsayılan olarak ezmeden kurtarır.
+- [İşletim kılavuzu](OPERATIONS.md): önceki sürüme dönüş, ücretsiz kullanım sınırları ve Netlify derleme filtresi.
