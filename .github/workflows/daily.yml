@@ -37,7 +37,7 @@ jobs:
             if [ -f "$path" ]; then git add -- "$path"; fi
           done
           if ! git diff --cached --quiet; then
-            git commit -m "Update news and system health"
+            git commit -m "Update news and system health [skip netlify]"
             git push origin HEAD:main
           fi
       - name: Report an unsuccessful collection
