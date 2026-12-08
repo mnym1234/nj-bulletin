@@ -1,0 +1,323 @@
+{
+  "updated": "2026-12-07T17:24:32.085002+00:00",
+  "sources": {
+    "housing assistance": {
+      "ok": true,
+      "count": 2
+    },
+    "small business grants": {
+      "ok": true,
+      "count": 1
+    },
+    "apprenticeship": {
+      "ok": true,
+      "count": 2
+    },
+    "employment authorization": {
+      "ok": true,
+      "count": 6
+    },
+    "adjustment of status": {
+      "ok": true,
+      "count": 2
+    },
+    "income tax": {
+      "ok": true,
+      "count": 4
+    },
+    "minimum wage": {
+      "ok": true,
+      "count": 6
+    },
+    "New Jersey": {
+      "ok": true,
+      "count": 0
+    },
+    "workforce development": {
+      "ok": true,
+      "count": 6
+    },
+    "child care assistance": {
+      "ok": true,
+      "count": 8
+    },
+    "energy assistance": {
+      "ok": true,
+      "count": 0
+    },
+    "NJEDA RSS": {
+      "ok": true,
+      "count": 10
+    }
+  },
+  "items": [
+    {
+      "id": "https://www.njeda.gov/njeda-opens-office-space-at-helix-to-connect-venture-firms-and-entrepreneurs/?utm_source=rss&utm_medium=rss&utm_campaign=njeda-opens-office-space-at-helix-to-connect-venture-firms-and-entrepreneurs",
+      "title": "NJEDA Opens Office Space at HELIX to Connect Venture Firms and Entrepreneurs",
+      "desc": "",
+      "url": "https://www.njeda.gov/njeda-opens-office-space-at-helix-to-connect-venture-firms-and-entrepreneurs/?utm_source=rss&utm_medium=rss&utm_campaign=njeda-opens-office-space-at-helix-to-connect-venture-firms-and-entrepreneurs",
+      "date": "2026-12-03",
+      "source": "NJEDA",
+      "type": "Duyuru",
+      "c": 2
+    },
+    {
+      "id": "https://www.njeda.gov/njeda-approves-aspire-program-award-to-support-mixed-use-housing-development-in-new-brunswick/?utm_source=rss&utm_medium=rss&utm_campaign=njeda-approves-aspire-program-award-to-support-mixed-use-housing-development-in-new-brunswick",
+      "title": "NJEDA Approves Aspire Program Award to Support Mixed-Use Housing Development in New Brunswick",
+      "desc": "",
+      "url": "https://www.njeda.gov/njeda-approves-aspire-program-award-to-support-mixed-use-housing-development-in-new-brunswick/?utm_source=rss&utm_medium=rss&utm_campaign=njeda-approves-aspire-program-award-to-support-mixed-use-housing-development-in-new-brunswick",
+      "date": "2026-11-30",
+      "source": "NJEDA",
+      "type": "Duyuru",
+      "c": 2
+    },
+    {
+      "id": "2026-23986",
+      "title": "Agency Information Collection Activities: Supplemental Nutrition Assistance Program (SNAP) Forms: Applications, Periodic Reporting, and Notices",
+      "desc": "In accordance with the Paperwork Reduction Act of 1995, this notice invites the general public and other public agencies to comment on this proposed information collection. This collection is a revision of the currently approved collection for the applications, periodic reporting, and notices burden calculations for the Supplemental Nutrition Assistance Program (SNAP).",
+      "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23986/agency-information-collection-activities-supplemental-nutrition-assistance-program-snap-forms",
+      "date": "2026-11-25",
+      "type": "Notice",
+      "effective": null,
+      "deadline": "2027-01-25",
+      "source": "Federal Register",
+      "c": 1
+    },
+    {
+      "id": "2026-24000",
+      "title": "Medicare, Medicaid, and Children's Health Insurance Programs; Provider Enrollment Application Fee Amount for Calendar Year 2027",
+      "desc": "This notice announces a $776.00 calendar year 2027 application fee for institutional providers that are initially enrolling in the Medicare or Medicaid program or the Children's Health Insurance Program (CHIP); revalidating their Medicare, Medicaid, or CHIP enrollment; or adding a new Medicare practice location. This fee is required with any enrollment application submitted on or after January 1, 2027, and on or before December 31, 2027.",
+      "url": "https://www.federalregister.gov/documents/2026/11/25/2026-24000/medicare-medicaid-and-childrens-health-insurance-programs-provider-enrollment-application-fee-amount",
+      "date": "2026-11-25",
+      "type": "Notice",
+      "effective": "2027-01-01",
+      "deadline": null,
+      "source": "Federal Register",
+      "c": 1
+    },
+    {
+      "id": "2026-23461",
+      "title": "Medicare, Medicaid, and Marketplace Programs; Comprehensive Regulations To Uncover Suspicious Healthcare (CRUSH)",
+      "desc": "This proposed rule would revise provisions regarding provider enrollment, medical review, investigations, and other program integrity oversight provisions to greatly strengthen our ability to crush fraud, enhance program integrity efforts across Medicare, Medicaid, Children's Health Insurance Program, and the Marketplace and maximize regulatory authorities to address inappropriate payments.",
+      "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23461/medicare-medicaid-and-marketplace-programs-comprehensive-regulations-to-uncover-suspicious",
+      "date": "2026-11-19",
+      "type": "Proposed Rule",
+      "effective": null,
+      "deadline": "2027-01-19",
+      "source": "Federal Register",
+      "c": 1
+    },
+    {
+      "id": "2026-23514",
+      "title": "Income Taxes",
+      "desc": "",
+      "url": "https://www.federalregister.gov/documents/2026/11/18/2026-23514/income-taxes",
+      "date": "2026-11-18",
+      "type": "Rule",
+      "effective": null,
+      "deadline": null,
+      "source": "Federal Register",
+      "c": 4
+    },
+    {
+      "id": "2026-23279",
+      "title": "Restoring Flexibility To Support Head Start Program Access",
+      "desc": "In this final rule, the Administration for Children and Families (ACF) removes requirements from the Head Start Program Performance Standards (Performance Standards) to restore local flexibility to Head Start programs and improve access to quality services. Specifically, this final rule removes requirements related to wages and benefits that the Administration believes are not in line with the plain language of the Head Start Act and are costly and overly prescriptive for Head Start programs and staff. ACF estimates these changes will result in over $2 billion in future cost savings for Head Start programs. The rescissions in this final rule impact the costliest parts of the final rule published by the Office of Head Start (OHS) in 2024, Supporting the Head Start Workforce and Consistent Quality Programming.",
+      "url": "https://www.federalregister.gov/documents/2026/11/16/2026-23279/restoring-flexibility-to-support-head-start-program-access",
+      "date": "2026-11-16",
+      "type": "Rule",
+      "effective": "2027-01-15",
+      "deadline": null,
+      "source": "Federal Register",
+      "c": 1
+    },
+    {
+      "id": "2026-22989",
+      "title": "FY27 Social Impact Partnerships To Pay for Results Act Notice of Funding Opportunity",
+      "desc": "Provide an evaluation design plan summary by following the following guidelines. Limit this to 3 pages or fewer. The summary should provide information demonstrating that the proposed evaluation will be designed to determine whether the outcomes were achieved as a result of the intervention. The summary must address the following six topics: i. Outcome metrics and data sources. Identify the outcome metric or metrics that will be used to determine whether the project achieved its outcome goals. For each metric, identify the data source, data owner, expected outcome target or payment threshold, and why the metric is an independent, objective indicator of impact that is not subject to manipulation by the service provider, intermediary, investors, or other project partners. ii. Evaluation design and comparison group. Identify the proposed evaluation design, such as a randomized controlled trial, regression discontinuity design, difference-in-differences design, matched comparison design, or another rigorous methodology. Describe the treatment group, the control or comparison group, how each group will be formed, and the expected difference in services received by each group. Briefly explain how the design will support causal conclusions. iii. Randomization feasibility. State whether random assignment is feasible. If random assignment is feasible, briefly describe how it would occur. If random assignment is not feasible, explain why and identify the strongest feasible alternative evaluation method. iv. Preliminary power calculation. Provide a preliminary power calculation for each primary outcome or payment metric. Identify the expected treatment and control or comparison group sizes, the expected effect the intervention is designed to achieve, and whether the proposed sample is large enough to detect that effect. Briefly state the main assumptions that affect the calculation, such as attrition, missing data, take-up, clustering, or repeated observations. v. Data access. Identify the data needed to conduct the evaluation, including data needed to measure outcomes, construct the treatment and control or comparison groups, and assess baseline characteristics. State the status of access to each major data source, including whether data-use agreements, memoranda of understanding, consent forms, or other approvals are in place or will be needed. If federal administrative data are required, identify the federal data source, expected access pathway, and any known gaps or risks. vi. Main risks to the evaluation. Identify the most important risks to the evaluation's ability to produce credible causal estimates, such as insufficient sample size, missing data, attrition, weak service contrast, contamination, changes in policy or service availability, implementation challenges, or inability to access required data. Briefly describe how the Applicant and independent evaluator expect to mitigate these risks. At the application stage, Applicants are not required to provide final regression equations, final covariate specifications, minimum detectable impact estimates, final hypothesis testing procedures, or a full implementation evaluation protocol. If selected for an award, the Awardee must submit a full Evaluation Design Plan after award, in the form and timeline required by Treasury. See Appendix III for a description of what will be required in the final evaluation design plan. (5) Independent evaluator qualifications: Provide a summary explaining the independence of the evaluator from the other entities involved in the project and the evaluator's experience in conducting rigorous evaluations of program effectiveness including, where available, well-implemented RCTs and quasi-experimental analyses on the intervention or similar interventions. When discussing experience, please note both personnel and organization experience. Applicants must address the following qualifications of the evaluator. Please limit this to 3 pages or fewer. i. Experience working with the datasets the project expects to use; ii. Prior work in conducting implementation and causal impact evaluation and how their past methodologies and evaluation design experience will be used in the proposed project. Please provide examples of evaluations that they have completed of similar size, scope and complexity; iii. Qualifications of the key personnel designing and overseeing the evaluation and ensuring its quality, including their education or training and type and years of experience; iv. Experience in managing similar evaluation protocols (e.g., type of sampling, data collection, analysis); and v. Experience dealing with unforeseen data or implementation issues in other program evaluations. Provide specific examples and experiences dealing with unforeseen data or implementation issues. (6) Independent evaluator contract or agreement. Provide a copy of the contract or agreement to be entered into between the State or local government and the independent evaluator. The contract or agreement must address the following information. i. Plan to obtain relevant datasets from various sources, for example, local agencies, state agencies, or other federal agencies, including the responsibilities of the grantee and evaluator in accomplishing this task; ii. Design and coding of a management information system, as needed, that is tailored for research or evaluation, to track participants and/or to obtain individual level data; iii. Collection or assessment of individual-level data. The independent evaluator must work directly with the Applicant and other organizations to enter into one or more agreements for the access and use of the data. These agreements must include assuring data quality and adherence to all federal and state data privacy statutes and policies and to all applicable data security standards; iv. Institutional Review Board (IRB) approval or a plan to get IRB approval to ensure the protection of human subjects, to the extent applicable; and v. Submission of progress reports to Treasury, the Interagency Council, and the head of the relevant agency in accordance with the reporting requirements described in Section 8.B.b, Evaluation Progress Reports and Section 8.B.c, Evaluation Final Report. vi. A payment plan that details the annual payment schedule that aligns with the other requirements of the independent evaluator. The selection of an independent evaluator is subject to the procurement requirements of the Uniform Guidance, including those related to competitive procurement.\\11\\ ---------------------------------------------------------------------------",
+      "url": "https://www.federalregister.gov/documents/2026/11/12/2026-22989/fy27-social-impact-partnerships-to-pay-for-results-act-notice-of-funding-opportunity",
+      "date": "2026-11-12",
+      "type": "Notice",
+      "effective": null,
+      "deadline": null,
+      "source": "Federal Register",
+      "c": 2
+    },
+    {
+      "id": "2026-22812",
+      "title": "Medicare and Medicaid Programs; Cutting Administrative Requirements for Excellence in Patient Care",
+      "desc": "This proposed rule would reform Medicare and Medicaid regulations deemed obsolete or excessively burdensome on healthcare providers and suppliers, with the objective of reducing costs, enhancing flexibility in delivering innovative care, and streamlining existing regulations. This reform seeks to enable healthcare professionals to devote more resources to improving patient care by eliminating or minimizing requirements that impede quality patient care or that divert resources away from furnishing high quality patient care.",
+      "url": "https://www.federalregister.gov/documents/2026/11/10/2026-22812/medicare-and-medicaid-programs-cutting-administrative-requirements-for-excellence-in-patient-care",
+      "date": "2026-11-10",
+      "type": "Proposed Rule",
+      "effective": null,
+      "deadline": "2027-01-11",
+      "source": "Federal Register",
+      "c": 1
+    },
+    {
+      "id": "https://www.njeda.gov/governor-sherrill-launches-new-jersey-means-business-economic-development-strategy-to-boost-the-states-business-competitiveness-grow-the-economy-and-create-quality-jobs/?utm_source=rss&utm_medium=rss&utm_campaign=governor-sherrill-launches-new-jersey-means-business-economic-development-strategy-to-boost-the-states-business-competitiveness-grow-the-economy-and-create-quality-jobs",
+      "title": "Governor Sherrill Launches “New Jersey Means Business” Economic Development Strategy to Boost the State’s Business Competitiveness, Grow the Economy, and Create Quality Jobs",
+      "desc": "",
+      "url": "https://www.njeda.gov/governor-sherrill-launches-new-jersey-means-business-economic-development-strategy-to-boost-the-states-business-competitiveness-grow-the-economy-and-create-quality-jobs/?utm_source=rss&utm_medium=rss&utm_campaign=governor-sherrill-launches-new-jersey-means-business-economic-development-strategy-to-boost-the-states-business-competitiveness-grow-the-economy-and-create-quality-jobs",
+      "date": "2026-11-10",
+      "source": "NJEDA",
+      "type": "Duyuru",
+      "c": 2
+    },
+    {
+      "id": "2026-22936",
+      "title": "Supplemental Nutrition Assistance Program: Reforming Categorical Eligibility",
+      "desc": "Under section 5(a) of the Food and Nutrition Act of 2008, households in which each member receives benefits under a State program funded by Temporary Assistance for Needy Families (TANF) are categorically eligible for the Supplemental Nutrition Assistance Program (SNAP). Current SNAP regulations consider TANF benefits to include both cash assistance and non-cash or in-kind benefits or services from TANF-funded programs. This proposal would limit categorical eligibility to only households that receive TANF assistance, as defined at 45 CFR 260.31. These revisions would ensure that SNAP benefits are targeted to needy households that have qualified for TANF assistance while still aligning categorical eligibility's statutory purpose of simplifying program administration. A 100-word summary of this rule has been posted to www.regulations.gov and can be found here.",
+      "url": "https://www.federalregister.gov/documents/2026/11/10/2026-22936/supplemental-nutrition-assistance-program-reforming-categorical-eligibility",
+      "date": "2026-11-10",
+      "type": "Proposed Rule",
+      "effective": null,
+      "deadline": "2026-12-10",
+      "source": "Federal Register",
+      "c": 1
+    },
+    {
+      "id": "2026-22743",
+      "title": "Medicare and Medicaid Programs; CY 2027 Payment Policies Under the Physician Fee Schedule and Other Changes to Part B Payment and Coverage Policies; Medicare Shared Savings Program Requirements; and Medicare Prescription Drug Inflation Rebate Program",
+      "desc": "This final rule addresses: changes to the physician fee schedule (PFS); other changes to Medicare Part B payment policies to ensure that payment systems are updated to reflect changes in medical practice, relative value of services, and changes in the statute; codification of establishment of new policies for: the Medicare Prescription Drug Inflation Rebate Program under the Inflation Reduction Act of 2022; limiting Medicare coverage of certain individuals; the Ambulatory Specialty Model; updates to drugs and biological products paid under Part B; Medicare Shared Savings Program requirements; updates to the Quality Payment Program; updates to policies for Rural Health Clinics and Federally Qualified Health Centers; update to the Ambulance Fee Schedule regulations; codification of the Inflation Reduction Act and Consolidated Appropriations Act, 2026 provisions; updates to Clinical Laboratory Fee Schedule regulations; updates to the Medicare Promoting Interoperability Program.",
+      "url": "https://www.federalregister.gov/documents/2026/11/09/2026-22743/medicare-and-medicaid-programs-cy-2027-payment-policies-under-the-physician-fee-schedule-and-other",
+      "date": "2026-11-09",
+      "type": "Rule",
+      "effective": "2027-01-01",
+      "deadline": null,
+      "source": "Federal Register",
+      "c": 1
+    },
+    {
+      "id": "https://www.njeda.gov/notice-of-njeda-board-meeting-11-16-2026/?utm_source=rss&utm_medium=rss&utm_campaign=notice-of-njeda-board-meeting-11-16-2026",
+      "title": "NOTICE OF NJEDA BOARD MEETING – 11/16/2026",
+      "desc": "",
+      "url": "https://www.njeda.gov/notice-of-njeda-board-meeting-11-16-2026/?utm_source=rss&utm_medium=rss&utm_campaign=notice-of-njeda-board-meeting-11-16-2026",
+      "date": "2026-11-09",
+      "source": "NJEDA",
+      "type": "Duyuru",
+      "c": 2
+    },
+    {
+      "id": "2026-22680",
+      "title": "Prohibiting Illegal Discrimination in Registered Apprenticeship Programs",
+      "desc": "The Department of Labor (DOL or the Department) is issuing this final rule to remove the onerous and legally questionable affirmative action requirements that were previously imposed by the Department on Registered Apprenticeship program sponsors. This final rule also streamlines and simplifies nondiscrimination obligations for all program sponsors, while clarifying that sponsors are accountable for compliance with Federal and State nondiscrimination protections. It also makes conforming, technical changes to the Department's regulation that addresses Labor Standards for the Registration of Apprenticeship Programs.",
+      "url": "https://www.federalregister.gov/documents/2026/11/06/2026-22680/prohibiting-illegal-discrimination-in-registered-apprenticeship-programs",
+      "date": "2026-11-06",
+      "type": "Rule",
+      "effective": "2027-01-05",
+      "deadline": null,
+      "source": "Federal Register",
+      "c": 3
+    },
+    {
+      "id": "https://www.njeda.gov/notice-of-csit-board-meeting-11-13-2026-virtual-only/?utm_source=rss&utm_medium=rss&utm_campaign=notice-of-csit-board-meeting-11-13-2026-virtual-only",
+      "title": "NOTICE OF CSIT BOARD MEETING – 11/13/2026 – VIRTUAL ONLY",
+      "desc": "",
+      "url": "https://www.njeda.gov/notice-of-csit-board-meeting-11-13-2026-virtual-only/?utm_source=rss&utm_medium=rss&utm_campaign=notice-of-csit-board-meeting-11-13-2026-virtual-only",
+      "date": "2026-11-06",
+      "source": "NJEDA",
+      "type": "Duyuru",
+      "c": 2
+    },
+    {
+      "id": "https://www.njeda.gov/notice-of-public-hearing-tefra-11/?utm_source=rss&utm_medium=rss&utm_campaign=notice-of-public-hearing-tefra-11",
+      "title": "Notice of Public Hearing (TEFRA)",
+      "desc": "",
+      "url": "https://www.njeda.gov/notice-of-public-hearing-tefra-11/?utm_source=rss&utm_medium=rss&utm_campaign=notice-of-public-hearing-tefra-11",
+      "date": "2026-11-05",
+      "source": "NJEDA",
+      "type": "Duyuru",
+      "c": 2
+    },
+    {
+      "id": "2026-22381",
+      "title": "Medicare and Medicaid Programs; Organ Procurement Organizations Conditions for Coverage: Revisions to the Conditions for Coverage",
+      "desc": "This final rule revises the Conditions for Coverage for Organ Procurement Organizations (OPOs) to clarify outstanding procedural questions and provide additional operational flexibility for OPOs to achieve high performance resulting in the successful procurement, distribution, and transplantation of more life-saving organs. This rule revises definitions, revises the designation requirements for OPOs, clarifies when an OPO's service area is open for competition, and updates the process for appeals. We are committed to holding all OPOs accountable for their performance and this final rule does not revise the focus on improving the volume of donors and transplants assessed in the outcome measures or the tier structure used for re-certification and de-certification of OPOs.",
+      "url": "https://www.federalregister.gov/documents/2026/11/03/2026-22381/medicare-and-medicaid-programs-organ-procurement-organizations-conditions-for-coverage-revisions-to",
+      "date": "2026-11-03",
+      "type": "Rule",
+      "effective": "2027-01-04",
+      "deadline": null,
+      "source": "Federal Register",
+      "c": 1
+    },
+    {
+      "id": "https://www.njeda.gov/njeda-cafe-program-will-support-renovations-to-lucy-the-elephant/?utm_source=rss&utm_medium=rss&utm_campaign=njeda-cafe-program-will-support-renovations-to-lucy-the-elephant",
+      "title": "NJEDA CAFE Program Will Support Renovations to Lucy the Elephant",
+      "desc": "",
+      "url": "https://www.njeda.gov/njeda-cafe-program-will-support-renovations-to-lucy-the-elephant/?utm_source=rss&utm_medium=rss&utm_campaign=njeda-cafe-program-will-support-renovations-to-lucy-the-elephant",
+      "date": "2026-10-30",
+      "source": "NJEDA",
+      "type": "Duyuru",
+      "c": 2
+    },
+    {
+      "id": "2026-21775",
+      "c": 4,
+      "title": "Agency Information Collection Activities; Proposed Collection eComments Requested; Revision of a Previously Approved Collection; Application for Cancellation of Removal (Form EOIR-42A) for Certain Permanent Residents; and Application for Cancellation of Removal and Adjustment of Status (Form EOIR-42B) for Certain Nonpermanent Residents",
+      "desc": "The Executive Office for Immigration Review (EOIR), Department of Justice (DOJ), will be submitting the following information collection request (ICR) to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995. The proposed information collection was previously published in the Federal Register on August 20, 2026, 91 FR 53897, allowing a 60- day comment period.",
+      "url": "https://www.federalregister.gov/documents/2026/10/26/2026-21775/agency-information-collection-activities-proposed-collection-ecomments-requested-revision-of-a",
+      "date": "2026-10-26",
+      "type": "Notice",
+      "effective": null,
+      "deadline": "2026-11-25",
+      "source": "Federal Register"
+    },
+    {
+      "id": "https://www.njeda.gov/njeda-approves-next-new-jersey-manufacturing-award-to-support-amneal-pharmaceuticals-new-jersey-expansion/?utm_source=rss&utm_medium=rss&utm_campaign=njeda-approves-next-new-jersey-manufacturing-award-to-support-amneal-pharmaceuticals-new-jersey-expansion",
+      "title": "NJEDA Approves Next New Jersey Manufacturing Award to Support Amneal Pharmaceuticals’ New Jersey Expansion",
+      "desc": "",
+      "url": "https://www.njeda.gov/njeda-approves-next-new-jersey-manufacturing-award-to-support-amneal-pharmaceuticals-new-jersey-expansion/?utm_source=rss&utm_medium=rss&utm_campaign=njeda-approves-next-new-jersey-manufacturing-award-to-support-amneal-pharmaceuticals-new-jersey-expansion",
+      "date": "2026-10-26",
+      "source": "NJEDA",
+      "type": "Duyuru",
+      "c": 2
+    },
+    {
+      "id": "https://www.njeda.gov/njeda-aspire-program-advances-affordable-residential-projects-in-newark/?utm_source=rss&utm_medium=rss&utm_campaign=njeda-aspire-program-advances-affordable-residential-projects-in-newark",
+      "title": "NJEDA Aspire Program Advances Affordable Residential Projects in Newark",
+      "desc": "",
+      "url": "https://www.njeda.gov/njeda-aspire-program-advances-affordable-residential-projects-in-newark/?utm_source=rss&utm_medium=rss&utm_campaign=njeda-aspire-program-advances-affordable-residential-projects-in-newark",
+      "date": "2026-10-23",
+      "source": "NJEDA",
+      "type": "Duyuru",
+      "c": 2
+    },
+    {
+      "id": "https://www.njeda.gov/njeda-invests-16-5m-to-support-8-innovative-nj-startups/?utm_source=rss&utm_medium=rss&utm_campaign=njeda-invests-16-5m-to-support-8-innovative-nj-startups",
+      "title": "NJEDA Invests $16.5M to Support 8 Innovative NJ Startups",
+      "desc": "",
+      "url": "https://www.njeda.gov/njeda-invests-16-5m-to-support-8-innovative-nj-startups/?utm_source=rss&utm_medium=rss&utm_campaign=njeda-invests-16-5m-to-support-8-innovative-nj-startups",
+      "date": "2026-10-16",
+      "source": "NJEDA",
+      "type": "Duyuru",
+      "c": 2
+    },
+    {
+      "id": "2026-21056",
+      "title": "Premium Tax Credit",
+      "desc": "This document contains proposed regulations that would amend regulations regarding an individual taxpayer's eligibility for a premium tax credit (PTC), the computation of a PTC, and an individual's tax liability due to excess advance payments of the PTC. The proposed regulations would affect taxpayers who enroll themselves or a family member in individual health insurance coverage through a Health Insurance Exchange and may be allowed a PTC for this coverage. This document also provides a notice of a public hearing on these proposed regulations.",
+      "url": "https://www.federalregister.gov/documents/2026/10/15/2026-21056/premium-tax-credit",
+      "date": "2026-10-15",
+      "type": "Proposed Rule",
+      "effective": null,
+      "deadline": "2026-11-30",
+      "source": "Federal Register",
+      "c": 2
+    },
+    {
+      "id": "2026-20277",
+      "title": "Federal Scholarship Tax Credit",
+      "desc": "This document contains proposed regulations regarding the nonrefundable Federal tax credit for qualified contributions to scholarship granting organizations to fund qualified elementary and secondary school education scholarships. The proposed regulations would affect taxpayers who make such qualified contributions, States that elect to participate by certifying organizations as scholarship granting organizations, and the organizations that have been certified as scholarship granting organizations by one or more electing States. This document also provides notice of a public hearing on the proposed regulations.",
+      "url": "https://www.federalregister.gov/documents/2026/10/02/2026-20277/federal-scholarship-tax-credit",
+      "date": "2026-10-02",
+      "type": "Proposed Rule",
+      "effective": null,
+      "deadline": "2026-12-01",
+      "source": "Federal Register",
+      "c": 2
+    }
+  ]
+}

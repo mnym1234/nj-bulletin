@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T17:24:32.085002+00:00",
+  "updated": "2026-12-08T11:54:31.572978+00:00",
   "sources": {
     "housing assistance": {
       "ok": true,
@@ -45,43 +45,1178 @@
       "ok": true,
       "count": 0
     },
-    "NJEDA RSS": {
+    "NJEDA": {
+      "ok": true,
+      "count": 10
+    },
+    "NJ Office of the Attorney General": {
+      "ok": true,
+      "count": 10
+    },
+    "U.S. Department of Labor": {
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "Consumer Financial Protection Bureau": {
+      "ok": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    "Federal Trade Commission": {
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    "Sussex County": {
+      "ok": true,
+      "count": 18
+    },
+    "Town of Newton": {
+      "ok": true,
+      "count": 5
+    },
+    "Sparta Township": {
+      "ok": true,
+      "count": 4
+    },
+    "City of Passaic": {
+      "ok": true,
+      "count": 4
+    },
+    "City of Clifton": {
+      "ok": true,
+      "count": 2
+    },
+    "City of Newark": {
+      "ok": true,
+      "count": 8
+    },
+    "Township of West Orange": {
+      "ok": true,
+      "count": 13
+    },
+    "Morris Township": {
+      "ok": true,
+      "count": 11
+    },
+    "Borough of Madison": {
+      "ok": true,
+      "count": 4
+    },
+    "Borough of Paramus": {
+      "ok": true,
+      "count": 2
+    },
+    "City of Englewood": {
+      "ok": true,
+      "count": 2
+    },
+    "Village of Ridgewood": {
+      "ok": true,
+      "count": 3
+    },
+    "County of Union": {
+      "ok": true,
+      "count": 25
+    },
+    "City of Summit": {
+      "ok": true,
+      "count": 7
+    },
+    "Township of Union": {
+      "ok": true,
+      "count": 10
+    },
+    "Town of Hackettstown": {
+      "ok": true,
+      "count": 6
+    },
+    "Bergen County": {
+      "ok": true,
+      "count": 10
+    },
+    "Hudson County": {
+      "ok": true,
+      "count": 10
+    },
+    "Essex County": {
       "ok": true,
       "count": 10
     }
   },
+  "publishers": {
+    "Bergen County": {
+      "ok": true,
+      "count": 10,
+      "errors": 0
+    },
+    "Borough of Madison": {
+      "ok": true,
+      "count": 4,
+      "errors": 0
+    },
+    "Borough of Paramus": {
+      "ok": true,
+      "count": 2,
+      "errors": 0
+    },
+    "City of Clifton": {
+      "ok": true,
+      "count": 2,
+      "errors": 0
+    },
+    "City of Englewood": {
+      "ok": true,
+      "count": 2,
+      "errors": 0
+    },
+    "City of Newark": {
+      "ok": true,
+      "count": 8,
+      "errors": 0
+    },
+    "City of Passaic": {
+      "ok": true,
+      "count": 4,
+      "errors": 0
+    },
+    "City of Summit": {
+      "ok": true,
+      "count": 7,
+      "errors": 0
+    },
+    "Consumer Financial Protection Bureau": {
+      "ok": false,
+      "count": 0,
+      "errors": 1
+    },
+    "County of Union": {
+      "ok": true,
+      "count": 25,
+      "errors": 0
+    },
+    "Essex County": {
+      "ok": true,
+      "count": 10,
+      "errors": 0
+    },
+    "Federal Register": {
+      "ok": true,
+      "count": 13,
+      "errors": 0
+    },
+    "Federal Trade Commission": {
+      "ok": false,
+      "count": 0,
+      "errors": 1
+    },
+    "Hudson County": {
+      "ok": true,
+      "count": 10,
+      "errors": 0
+    },
+    "Morris Township": {
+      "ok": true,
+      "count": 11,
+      "errors": 0
+    },
+    "NJ Office of the Attorney General": {
+      "ok": true,
+      "count": 10,
+      "errors": 0
+    },
+    "NJEDA": {
+      "ok": true,
+      "count": 10,
+      "errors": 0
+    },
+    "Sparta Township": {
+      "ok": true,
+      "count": 4,
+      "errors": 0
+    },
+    "Sussex County": {
+      "ok": true,
+      "count": 18,
+      "errors": 0
+    },
+    "Town of Hackettstown": {
+      "ok": true,
+      "count": 6,
+      "errors": 0
+    },
+    "Town of Newton": {
+      "ok": true,
+      "count": 5,
+      "errors": 0
+    },
+    "Township of Union": {
+      "ok": true,
+      "count": 10,
+      "errors": 0
+    },
+    "Township of West Orange": {
+      "ok": true,
+      "count": 13,
+      "errors": 0
+    },
+    "U.S. Department of Labor": {
+      "ok": false,
+      "count": 0,
+      "errors": 1
+    },
+    "Village of Ridgewood": {
+      "ok": true,
+      "count": 3,
+      "errors": 0
+    }
+  },
   "items": [
+    {
+      "id": "https://www.spartanj.org/CivicAlerts.aspx?aid=239",
+      "title": "Sparta Township Master Plan",
+      "desc": "The Master Plan builds on past planning efforts and guides Sparta's planning for the future. It reviews previous goals and objectives and reflects residents' visions for the community.",
+      "url": "https://www.spartanj.org/CivicAlerts.aspx?aid=239",
+      "date": "2026-12-07",
+      "type": "Duyuru",
+      "source": "Sparta Township",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.rosenet.org/CivicAlerts.aspx?aid=742",
+      "title": "BOROUGH OF MADISON TO HOLD REORGANIZATION MEETING ON JANUARY 2, 2027",
+      "desc": "Madison, NJ – The Borough of Madison will hold its annual Public Reorganization Meeting for 2027 on Saturday, January 2, 2027, at 11:00 A.M., in the Council Chamber of the Hartley Dodge Memorial, 50 Kings Road",
+      "url": "https://www.rosenet.org/CivicAlerts.aspx?aid=742",
+      "date": "2026-12-07",
+      "type": "Duyuru",
+      "source": "Borough of Madison",
+      "scope": "county",
+      "counties": [
+        "Morris"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.ridgewoodnj.net/CivicAlerts.aspx?aid=259",
+      "title": "A Message From the Village Manager",
+      "desc": "",
+      "url": "https://www.ridgewoodnj.net/CivicAlerts.aspx?aid=259",
+      "date": "2026-12-07",
+      "type": "Duyuru",
+      "source": "Village of Ridgewood",
+      "scope": "county",
+      "counties": [
+        "Bergen"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.hackettstown.net/CivicAlerts.aspx?aid=252",
+      "title": "JCP&L Forestry Maintenance Notice",
+      "desc": "",
+      "url": "https://www.hackettstown.net/CivicAlerts.aspx?aid=252",
+      "date": "2026-12-07",
+      "type": "Duyuru",
+      "source": "Town of Hackettstown",
+      "scope": "county",
+      "counties": [
+        "Warren"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.hackettstown.net/CivicAlerts.aspx?aid=251",
+      "title": "Tips for Safe Holiday Decorating from FirstEnergy",
+      "desc": "",
+      "url": "https://www.hackettstown.net/CivicAlerts.aspx?aid=251",
+      "date": "2026-12-07",
+      "type": "Duyuru",
+      "source": "Town of Hackettstown",
+      "scope": "county",
+      "counties": [
+        "Warren"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2391",
+      "title": "Road Work Information",
+      "desc": "Click on the link below to view upcoming road work information.",
+      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2391",
+      "date": "2026-12-07",
+      "type": "Duyuru",
+      "source": "City of Summit",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://ucnj.org/press-releases/public-info/2026/12/07/union-county-master-gardeners-honor-volunteers-collect-food-toys-for-local-families-at-annual-thanks-pinning-event/",
+      "title": "Union County Master Gardeners Honor Volunteers, Collect Food & Toys for Local Families at Annual “Thanks-Pinning” Event",
+      "desc": "The Rutgers Master Gardeners of Union County welcomed newly certified volunteers and honored longtime members at their annual “Thanks-Pinning” gathering on November 15 in Scotch Plains. Volunteers also collected nonperishable food for the Westfield Food Pantry and donated more than 50 toys, games and dolls to the holid",
+      "url": "https://ucnj.org/press-releases/public-info/2026/12/07/union-county-master-gardeners-honor-volunteers-collect-food-toys-for-local-families-at-annual-thanks-pinning-event/",
+      "date": "2026-12-07",
+      "type": "Duyuru",
+      "source": "County of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://essexcountynj.org/essex-county-2026-cdbg-change-of-scope-repaving-project/",
+      "title": "Essex County 2026 CDBG Change of Scope: Repaving Project",
+      "desc": "Published on December 7, 2026",
+      "url": "https://essexcountynj.org/essex-county-2026-cdbg-change-of-scope-repaving-project/",
+      "date": "2026-12-07",
+      "type": "Duyuru",
+      "source": "Essex County",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://essexcountynj.org/essex-county-2025-cdbg-change-of-scope-essex-newark-legal-services/",
+      "title": "Essex County 2025 CDBG Change of Scope: Essex-Newark Legal Services",
+      "desc": "Published on December 7, 2026",
+      "url": "https://essexcountynj.org/essex-county-2025-cdbg-change-of-scope-essex-newark-legal-services/",
+      "date": "2026-12-07",
+      "type": "Duyuru",
+      "source": "Essex County",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.hackettstown.net/CivicAlerts.aspx?aid=250",
+      "title": "I-HOPE Parent Corner: Holiday Safety & Social Hosting Laws – Dec. 17",
+      "desc": "",
+      "url": "https://www.hackettstown.net/CivicAlerts.aspx?aid=250",
+      "date": "2026-12-05",
+      "type": "Duyuru",
+      "source": "Town of Hackettstown",
+      "scope": "county",
+      "counties": [
+        "Warren"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.westorange.org/CivicAlerts.aspx?aid=4674",
+      "title": "Health Department News December 2026",
+      "desc": "Click for the Latest Information",
+      "url": "https://www.westorange.org/CivicAlerts.aspx?aid=4674",
+      "date": "2026-12-04",
+      "type": "Duyuru",
+      "source": "Township of West Orange",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.westorange.org/CivicAlerts.aspx?aid=4653",
+      "title": "Mayor's December Newsletter",
+      "desc": "Click Here to Read the Latest Issue",
+      "url": "https://www.westorange.org/CivicAlerts.aspx?aid=4653",
+      "date": "2026-12-04",
+      "type": "Duyuru",
+      "source": "Township of West Orange",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.uniontownship.com/CivicAlerts.aspx?aid=2044",
+      "title": "Young Artists Winter Program 2027",
+      "desc": "Join us for a fun-filled 8 sessions of drawing, painting, sculpture, mixed media, and creative challenges designed to inspire young artists.",
+      "url": "https://www.uniontownship.com/CivicAlerts.aspx?aid=2044",
+      "date": "2026-12-04",
+      "type": "Duyuru",
+      "source": "Township of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.uniontownship.com/CivicAlerts.aspx?aid=2042",
+      "title": "SID Holidays in the Center returns this December",
+      "desc": "We invite residents, families, and visitors to celebrate the holiday season with a line-up of festive community events on Saturday, December 12, 2026, as part of the Holidays in the Center celebration.",
+      "url": "https://www.uniontownship.com/CivicAlerts.aspx?aid=2042",
+      "date": "2026-12-04",
+      "type": "Duyuru",
+      "source": "Township of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.sussex.nj.us/DocumentCenter/View/4880/Senior-Times-December-2026-PDF",
+      "title": "Senior Times Newsletter - December 2026 Issue",
+      "desc": "The December issue of the Senior Times Newsletter is now available, please click on the link to read this issue!",
+      "url": "https://www.sussex.nj.us/DocumentCenter/View/4880/Senior-Times-December-2026-PDF",
+      "date": "2026-12-04",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.sussex.nj.us/CivicAlerts.aspx?aid=303",
+      "title": "Sussex County Commissioners Meet with Educational Leaders to Explore New Partnership Opportunities",
+      "desc": "Sussex County Commissioners recently met with several leaders from Sussex County Community College and Sussex County Technical School to discuss opportunities to expand collaboration between the two institutions.",
+      "url": "https://www.sussex.nj.us/CivicAlerts.aspx?aid=303",
+      "date": "2026-12-04",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.njoag.gov/annual-year-end-drive-sober-or-get-pulled-over-enforcement-campaign-underway/",
+      "title": "Annual Year-End ‘Drive Sober or Get Pulled Over’ Enforcement Campaign Underway",
+      "desc": "Attorney General Jennifer Davenport and the Division of Highway Traffic Safety (HTS) announced New Jersey's participation in the annual “Drive Sober or Get Pulled Over” campaign, a nationwide effort during the holiday season to increase impaired driving enforcement. The post Annual Year-End ‘Drive Sober or Get Pulled O",
+      "url": "https://www.njoag.gov/annual-year-end-drive-sober-or-get-pulled-over-enforcement-campaign-underway/",
+      "date": "2026-12-04",
+      "type": "Duyuru",
+      "source": "NJ Office of the Attorney General",
+      "scope": "state",
+      "counties": [],
+      "c": 4
+    },
+    {
+      "id": "https://www.newtontownhall.com/CivicAlerts.aspx?aid=1808",
+      "title": "12/11 - MUNICIPAL BUILDING TO CLOSE AT NOON",
+      "desc": "",
+      "url": "https://www.newtontownhall.com/CivicAlerts.aspx?aid=1808",
+      "date": "2026-12-04",
+      "type": "Duyuru",
+      "source": "Town of Newton",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.newtontownhall.com/CivicAlerts.aspx?aid=1803",
+      "title": "PLAN4HEALTHNJ SURVEY",
+      "desc": "",
+      "url": "https://www.newtontownhall.com/CivicAlerts.aspx?aid=1803",
+      "date": "2026-12-04",
+      "type": "Duyuru",
+      "source": "Town of Newton",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofenglewood.org/CivicAlerts.aspx?aid=914",
+      "title": "My Englewood",
+      "desc": "",
+      "url": "https://www.cityofenglewood.org/CivicAlerts.aspx?aid=914",
+      "date": "2026-12-04",
+      "type": "Duyuru",
+      "source": "City of Englewood",
+      "scope": "county",
+      "counties": [
+        "Bergen"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.westorange.org/CivicAlerts.aspx?aid=4673",
+      "title": "Annual Township Menorah Lighting",
+      "desc": "All Are Invited",
+      "url": "https://www.westorange.org/CivicAlerts.aspx?aid=4673",
+      "date": "2026-12-03",
+      "type": "Duyuru",
+      "source": "Township of West Orange",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.westorange.org/CivicAlerts.aspx?aid=4672",
+      "title": "2am to 5am Overnight Parking Rescinded for Chanukah.",
+      "desc": "All other Township and State Statutes remain in effect.",
+      "url": "https://www.westorange.org/CivicAlerts.aspx?aid=4672",
+      "date": "2026-12-03",
+      "type": "Duyuru",
+      "source": "Township of West Orange",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.westorange.org/CivicAlerts.aspx?aid=4639",
+      "title": "4th Quarter Tax Update - Bills Now Available",
+      "desc": "Click Here for Important Information",
+      "url": "https://www.westorange.org/CivicAlerts.aspx?aid=4639",
+      "date": "2026-12-03",
+      "type": "Duyuru",
+      "source": "Township of West Orange",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.uniontownship.com/CivicAlerts.aspx?aid=2039",
+      "title": "Union Municipal Band Holiday Concert",
+      "desc": "The Union Municipal Band invites you to a Holiday Concert on Mon., Dec. 14, at 7:30 PM in the Hannah Caldwell School Auditorium. Admission is free, and the public is cordially invited to attend.",
+      "url": "https://www.uniontownship.com/CivicAlerts.aspx?aid=2039",
+      "date": "2026-12-03",
+      "type": "Duyuru",
+      "source": "Township of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.uniontownship.com/1179/Beyond-The-Stage-Independent-Community-P",
+      "title": "Glory: Christmas thru the Eyes of an Angel",
+      "desc": "This captivating radio-style musical that transports audiences straight to the golden age of the 1930s and 40s. Written by Dee Stewart & directed by Daryl Stewart, this powerful narrative is based on true events.",
+      "url": "https://www.uniontownship.com/1179/Beyond-The-Stage-Independent-Community-P",
+      "date": "2026-12-03",
+      "type": "Duyuru",
+      "source": "Township of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.spartanj.org/CivicAlerts.aspx?aid=238",
+      "title": "WINTER 2026-2027 NEWSLETTER",
+      "desc": "Street safety is a primary concern for the Township during the winter months. The Public Works Department provides snow removal and de-icing of Township streets whenever road conditions call for these services.",
+      "url": "https://www.spartanj.org/CivicAlerts.aspx?aid=238",
+      "date": "2026-12-03",
+      "type": "Duyuru",
+      "source": "Sparta Township",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.spartanj.org/CivicAlerts.aspx?aid=237",
+      "title": "Sparta Christmas Tree Collection in January 2027",
+      "desc": "Sparta Township’s Public Works Department will be picking up residents’ used Christmas trees this holiday season beginning on Monday, January 4th. No additional branches or tree parts will be collected at this time.",
+      "url": "https://www.spartanj.org/CivicAlerts.aspx?aid=237",
+      "date": "2026-12-03",
+      "type": "Duyuru",
+      "source": "Sparta Township",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.njoag.gov/nj-bureau-of-securities-joins-nationwide-takedown-of-1300-fraudulent-investment-websites/",
+      "title": "NJ Bureau of Securities Joins Nationwide Takedown of 1,300 Fraudulent Investment Websites",
+      "desc": "Attorney General Jennifer Davenport and the New Jersey Bureau of Securities (Bureau) announced that a coalition of securities regulators from across the country successfully shut down 1,300 fraudulent investment websites–including three in New Jersey–to protect investors as part of an aggressive enforcement effort to c",
+      "url": "https://www.njoag.gov/nj-bureau-of-securities-joins-nationwide-takedown-of-1300-fraudulent-investment-websites/",
+      "date": "2026-12-03",
+      "type": "Duyuru",
+      "source": "NJ Office of the Attorney General",
+      "scope": "state",
+      "counties": [],
+      "c": 4
+    },
+    {
+      "id": "https://www.njoag.gov/ag-davenport-urges-congress-to-reject-devastating-new-snap-costs-that-threaten-food-assistance-for-millions/",
+      "title": "AG Davenport Urges Congress to Reject Devastating New SNAP Costs That Threaten Food Assistance for Millions",
+      "desc": "Attorney General Jennifer Davenport and 21 other attorneys general are urging Congress to repeal provisions of the Trump Administration's One Big Beautiful Bill Act (OBBB) that would impose billions of dollars in new costs on states administering the Supplemental Nutrition Assistance Program (SNAP). The post AG Davenpo",
+      "url": "https://www.njoag.gov/ag-davenport-urges-congress-to-reject-devastating-new-snap-costs-that-threaten-food-assistance-for-millions/",
+      "date": "2026-12-03",
+      "type": "Duyuru",
+      "source": "NJ Office of the Attorney General",
+      "scope": "state",
+      "counties": [],
+      "c": 1
+    },
     {
       "id": "https://www.njeda.gov/njeda-opens-office-space-at-helix-to-connect-venture-firms-and-entrepreneurs/?utm_source=rss&utm_medium=rss&utm_campaign=njeda-opens-office-space-at-helix-to-connect-venture-firms-and-entrepreneurs",
       "title": "NJEDA Opens Office Space at HELIX to Connect Venture Firms and Entrepreneurs",
-      "desc": "",
+      "desc": "TRENTON, N.J. (December 3, 2026) – The New Jersey Economic Development Authority (NJEDA) has officially opened Venture Row, a dedicated collaborative space designed to bring investors and innovators together. The post NJEDA Opens Office Space at HELIX to Connect Venture Firms and Entrepreneurs appeared first on NJEDA .",
       "url": "https://www.njeda.gov/njeda-opens-office-space-at-helix-to-connect-venture-firms-and-entrepreneurs/?utm_source=rss&utm_medium=rss&utm_campaign=njeda-opens-office-space-at-helix-to-connect-venture-firms-and-entrepreneurs",
       "date": "2026-12-03",
-      "source": "NJEDA",
       "type": "Duyuru",
+      "source": "NJEDA",
+      "scope": "state",
+      "counties": [],
       "c": 2
+    },
+    {
+      "id": "https://www.newtontownhall.com/CivicAlerts.aspx?aid=1806",
+      "title": "12/18 - MUNICIPAL COURT OFFICE CLOSED - 10AM TO 3PM",
+      "desc": "",
+      "url": "https://www.newtontownhall.com/CivicAlerts.aspx?aid=1806",
+      "date": "2026-12-03",
+      "type": "Duyuru",
+      "source": "Town of Newton",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.morristwp.com/DocumentCenter/View/14169/Toys-For-Tots",
+      "title": "Toys For Tots",
+      "desc": "Toy Donations: All toys must be new, in their original packaging, and unwrapped. Please donate by December 14 to help ensure toys reach communities throughout Northern New Jersey by Christmas.",
+      "url": "https://www.morristwp.com/DocumentCenter/View/14169/Toys-For-Tots",
+      "date": "2026-12-03",
+      "type": "Duyuru",
+      "source": "Morris Township",
+      "scope": "county",
+      "counties": [
+        "Morris"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.morristwp.com/DocumentCenter/View/14112/Holiday-PHI-Issue-2026-3",
+      "title": "Public Health Holiday/Winter Newsletter!",
+      "desc": "The Holiday Edition of Morris Township’s Public Health Informer is here! Explore helpful tips on winter wellness, holiday stress, healthy eating, flu prevention, scam awareness and much more!",
+      "url": "https://www.morristwp.com/DocumentCenter/View/14112/Holiday-PHI-Issue-2026-3",
+      "date": "2026-12-03",
+      "type": "Duyuru",
+      "source": "Morris Township",
+      "scope": "county",
+      "counties": [
+        "Morris"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://conta.cc/48iVKo3",
+      "title": "Municipal Messenger Monthly/ December",
+      "desc": "Meeting dates; DPW dates; Building Holiday Closures; Coffee w/ the Mayor; Volunteer in the New Year; DPW reminders; '27 Holidays; Hillside Hose Co. Annual X-Mas Tree Sale; Grow it Green; New '27 Senior Programs",
+      "url": "https://conta.cc/48iVKo3",
+      "date": "2026-12-03",
+      "type": "Duyuru",
+      "source": "Morris Township",
+      "scope": "county",
+      "counties": [
+        "Morris"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://conta.cc/3W0aJAB",
+      "title": "2026 Leaf Collection Program",
+      "desc": "The Township has completed its round of leaf collection in Sector 3 and will begin collection in Sector 1 on Dec 4. The Township is divided into three (3) sectors for its Annual Leaf Collection Program, which runs from Oct thru Dec.",
+      "url": "https://conta.cc/3W0aJAB",
+      "date": "2026-12-03",
+      "type": "Duyuru",
+      "source": "Morris Township",
+      "scope": "county",
+      "counties": [
+        "Morris"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://canva.link/3rfykj4gmsguxn1",
+      "title": "Winter Parks & Recreation Brochure",
+      "desc": "Check out the exciting events, programs, and activities we have in store for this winter! Click here to view listings for adults, seniors, and children, and register today through Community Pass.",
+      "url": "https://canva.link/3rfykj4gmsguxn1",
+      "date": "2026-12-03",
+      "type": "Duyuru",
+      "source": "Morris Township",
+      "scope": "county",
+      "counties": [
+        "Morris"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.sussex.nj.us/CivicAlerts.aspx?aid=301",
+      "title": "Proposed Resolution for Tomorrow's Special County Commissioners Meeting",
+      "desc": "In response to misinformation circulating on social media regarding tomorrow’s Special Meeting of the Sussex County Board of County Commissioners, the Board is sharing the full text of the resolution scheduled for consideration and a vote at the meeting.",
+      "url": "https://www.sussex.nj.us/CivicAlerts.aspx?aid=301",
+      "date": "2026-12-02",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.njoag.gov/statement-of-attorney-general-jennifer-davenport-on-the-loss-of-officer-evan-sands-barnegat-police-department/",
+      "title": "Statement of Attorney General Jennifer Davenport on the Loss of Officer Evan Sands, Barnegat Police Department",
+      "desc": "\"Overnight, Barnegat Police Officer Evan Sands was killed in the line of duty. Today, all of New Jersey mourns his tragic loss. Each day, our police and first responders leave their homes and report to work not knowing what their shift will bring. Last night, it brought unthinkable tragedy. As a community, we must supp",
+      "url": "https://www.njoag.gov/statement-of-attorney-general-jennifer-davenport-on-the-loss-of-officer-evan-sands-barnegat-police-department/",
+      "date": "2026-12-02",
+      "type": "Duyuru",
+      "source": "NJ Office of the Attorney General",
+      "scope": "state",
+      "counties": [],
+      "c": 4
+    },
+    {
+      "id": "https://www.njoag.gov/ags-office-investigating-fatal-police-involved-shooting-in-lacey-township-n-j/",
+      "title": "AG’s Office Investigating Fatal Police-Involved Shooting in Lacey Township, N.J.",
+      "desc": "The Attorney General’s Office is investigating a fatal police-involved shooting that occurred Wednesday, December 2, 2026, in Lacey Township, Ocean County, New Jersey. During the encounter, an adult male civilian was fatally wounded. His identity, and the name of the Lacey Township police officers involved, are not bei",
+      "url": "https://www.njoag.gov/ags-office-investigating-fatal-police-involved-shooting-in-lacey-township-n-j/",
+      "date": "2026-12-02",
+      "type": "Duyuru",
+      "source": "NJ Office of the Attorney General",
+      "scope": "state",
+      "counties": [],
+      "c": 4
+    },
+    {
+      "id": "https://www.hackettstown.net/CivicAlerts.aspx?aid=248",
+      "title": "Deck the House Contest",
+      "desc": "",
+      "url": "https://www.hackettstown.net/CivicAlerts.aspx?aid=248",
+      "date": "2026-12-02",
+      "type": "Duyuru",
+      "source": "Town of Hackettstown",
+      "scope": "county",
+      "counties": [
+        "Warren"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2763",
+      "title": "December 1 Council Meeting Highlights",
+      "desc": "Read highlights from the December 1, 2026, Summit Common Council meeting.",
+      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2763",
+      "date": "2026-12-02",
+      "type": "Duyuru",
+      "source": "City of Summit",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.westorange.org/CivicAlerts.aspx?aid=4667",
+      "title": "West Orange Township Council Meeting",
+      "desc": "Find Zoom and Agenda Links Here",
+      "url": "https://www.westorange.org/CivicAlerts.aspx?aid=4667",
+      "date": "2026-12-01",
+      "type": "Duyuru",
+      "source": "Township of West Orange",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.westorange.org/CivicAlerts.aspx?aid=4645",
+      "title": "Leaf Collection Update for 12/2",
+      "desc": "Click Here for Details",
+      "url": "https://www.westorange.org/CivicAlerts.aspx?aid=4645",
+      "date": "2026-12-01",
+      "type": "Duyuru",
+      "source": "Township of West Orange",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.westorange.org/CivicAlerts.aspx?aid=4553",
+      "title": "Tax Assessor December Open Office Hours",
+      "desc": "Click Here for Details",
+      "url": "https://www.westorange.org/CivicAlerts.aspx?aid=4553",
+      "date": "2026-12-01",
+      "type": "Duyuru",
+      "source": "Township of West Orange",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.njoag.gov/state-grand-jury-declines-to-criminally-charge-law-enforcement-officers-in-connection-with-death-following-march-10-2026-police-encounter-in-franklin-hunterdon-county/",
+      "title": "State Grand Jury Declines to Criminally Charge Law Enforcement Officers in Connection with Death Following March 10, 2026, Police Encounter in Franklin, Hunterdon County",
+      "desc": "A state grand jury has voted not to file criminal charges against law enforcement officers from the Franklin Township Police Department and Hunterdon County Prosecutor’s Office at the conclusion of its deliberations regarding a death during an encounter with law enforcement on March 10, 2026, in Franklin Township, Hunt",
+      "url": "https://www.njoag.gov/state-grand-jury-declines-to-criminally-charge-law-enforcement-officers-in-connection-with-death-following-march-10-2026-police-encounter-in-franklin-hunterdon-county/",
+      "date": "2026-12-01",
+      "type": "Duyuru",
+      "source": "NJ Office of the Attorney General",
+      "scope": "state",
+      "counties": [],
+      "c": 4
+    },
+    {
+      "id": "https://www.hcnj.us/blog/2026/12/01/hudson-county-executive-craig-guy-and-law-enforcement-officials-announce-more-than-80-arrests-as-a-result-of-joint-warrant-enforcement-operation/",
+      "title": "Hudson County Executive Craig Guy and Law Enforcement Officials Announce More Than 80 Arrests as a Result of Joint Warrant Enforcement Operation",
+      "desc": "Hudson County Executive Craig Guy And Law Enforcement Officials Announce More Than 80 Arrests As A Result Of Joint Warrant Enforcement Operation JERSEY CITY, NJ — Today, Hudson County Executive […] The post Hudson County Executive Craig Guy and Law Enforcement Officials Announce More Than 80 Arrests as a Result of Join",
+      "url": "https://www.hcnj.us/blog/2026/12/01/hudson-county-executive-craig-guy-and-law-enforcement-officials-announce-more-than-80-arrests-as-a-result-of-joint-warrant-enforcement-operation/",
+      "date": "2026-12-01",
+      "type": "Duyuru",
+      "source": "Hudson County",
+      "scope": "county",
+      "counties": [
+        "Hudson"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2761",
+      "title": "Summit Police Department Reports Arrest of Car Theft Suspects",
+      "desc": "The Summit Police Department is sharing information on two recent arrests that were made related to a car theft that occurred in Summit in October 2026.",
+      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2761",
+      "date": "2026-12-01",
+      "type": "Duyuru",
+      "source": "City of Summit",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2759",
+      "title": "Capital Budget Presentation",
+      "desc": "The meeting is open to the public and will be held on Tuesday 12/8/26 at 6PM in Council Chamber at City Hall. City staff will give a presentation on the 2027 Capital Budget. Will be broadcast live on YouTube, Comcast Channel 36, Verizon Channel 30.",
+      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2759",
+      "date": "2026-12-01",
+      "type": "Duyuru",
+      "source": "City of Summit",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofenglewood.org/CivicAlerts.aspx?aid=913",
+      "title": "Englewood Police Department is Hiring!",
+      "desc": "Deadline to sign up for the written exam is January 13, 2026 at 11:59 pm.",
+      "url": "https://www.cityofenglewood.org/CivicAlerts.aspx?aid=913",
+      "date": "2026-12-01",
+      "type": "Duyuru",
+      "source": "City of Englewood",
+      "scope": "county",
+      "counties": [
+        "Bergen"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://essexcountynj.org/notice-to-bidders-about-procurement-opportunities-december-1/",
+      "title": "Notice to Bidders About Procurement Opportunities (December 1)",
+      "desc": "Published on December 1, 2026",
+      "url": "https://essexcountynj.org/notice-to-bidders-about-procurement-opportunities-december-1/",
+      "date": "2026-12-01",
+      "type": "Duyuru",
+      "source": "Essex County",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://bergencountynj.gov/press-releases/christmas-tree-lighting-more-for-winter-wonderland-week-2026/",
+      "title": "CHRISTMAS TREE LIGHTING & MORE FOR WINTER WONDERLAND, WEEK 2",
+      "desc": "Bergen County Executive James J. Tedesco, III, the Board of Commissioners, the Parks Department, and presenting sponsor Bergen New Bridge Medical Center invite you to Week II at Bergen County's Winter Wonderland, featuring more live music performances, open-air ice skating, Blitzen's Bumper Cars, carousel rides, food t",
+      "url": "https://bergencountynj.gov/press-releases/christmas-tree-lighting-more-for-winter-wonderland-week-2026/",
+      "date": "2026-12-01",
+      "type": "Duyuru",
+      "source": "Bergen County",
+      "scope": "county",
+      "counties": [
+        "Bergen"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://bergencountynj.gov/press-releases/bergen-county-zoo-lights-return-for-the-holiday-season/",
+      "title": "BERGEN COUNTY ZOO LIGHTS RETURN FOR THE HOLIDAY SEASON",
+      "desc": "Bergen County Executive James J. Tedesco III, the Bergen County Board of Commissioners, the Bergen County Parks Department, and the Friends of the Bergen County Zoo, in partnership with DUSK Productions, are excited to announce the return of Zoo Lights, the annual holiday light show at the Bergen County Zoo in Van Saun",
+      "url": "https://bergencountynj.gov/press-releases/bergen-county-zoo-lights-return-for-the-holiday-season/",
+      "date": "2026-12-01",
+      "type": "Duyuru",
+      "source": "Bergen County",
+      "scope": "county",
+      "counties": [
+        "Bergen"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.westorange.org/CivicAlerts.aspx?aid=4508",
+      "title": "NJAW Lead Service Line Replacement Program Week of 11/30/26",
+      "desc": "Please Click Here for Important Information",
+      "url": "https://www.westorange.org/CivicAlerts.aspx?aid=4508",
+      "date": "2026-11-30",
+      "type": "Duyuru",
+      "source": "Township of West Orange",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.uniontownship.com/CivicAlerts.aspx?aid=2033",
+      "title": "Photos with Santa",
+      "desc": "Make a little holiday magic with our annual Photos with Santa! Photos are free, and pets are welcome! Bring the family, share your holiday wishes, and capture a festive memory with Santa.",
+      "url": "https://www.uniontownship.com/CivicAlerts.aspx?aid=2033",
+      "date": "2026-11-30",
+      "type": "Duyuru",
+      "source": "Township of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.sussex.nj.us/DocumentCenter/View/4899/Health-Newsletter-December-2026-Volume-3-Issue-12-PDF",
+      "title": "Division of Health Newsletter - December 2026 Issue",
+      "desc": "The December 2026 Issue of the Sussex County Division of Health Newsletter is now available, click on the link to read this issue!",
+      "url": "https://www.sussex.nj.us/DocumentCenter/View/4899/Health-Newsletter-December-2026-Volume-3-Issue-12-PDF",
+      "date": "2026-11-30",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.sussex.nj.us/DocumentCenter/View/4898/20240703_Completed-Resurfacing-Public-Notice-PDF",
+      "title": "Project Completion Notice (7/3/2026): CR 671 Gas Main Resurfacing Project",
+      "desc": "The Mill & Pave a full lane width of Lee Hill Road over the location of the recently installed 6” Gas Main has been completed. Please see attached notice for more information.",
+      "url": "https://www.sussex.nj.us/DocumentCenter/View/4898/20240703_Completed-Resurfacing-Public-Notice-PDF",
+      "date": "2026-11-30",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.njoag.gov/former-church-official-sentenced-to-five-years-in-prison-for-stealing-over-1-2-million-from-church-and-tax-fraud/",
+      "title": "Former Church Official Sentenced to Five Years in Prison for Stealing Over $1.2 Million from Church and Tax Fraud",
+      "desc": "Attorney General Jennifer Davenport and the Division of Criminal Justice (DCJ) announced that a former official of a Monmouth County church was sentenced to five years in prison for stealing more than $1.2 million from the church. The post Former Church Official Sentenced to Five Years in Prison for Stealing Over $1.2",
+      "url": "https://www.njoag.gov/former-church-official-sentenced-to-five-years-in-prison-for-stealing-over-1-2-million-from-church-and-tax-fraud/",
+      "date": "2026-11-30",
+      "type": "Duyuru",
+      "source": "NJ Office of the Attorney General",
+      "scope": "state",
+      "counties": [],
+      "c": 4
     },
     {
       "id": "https://www.njeda.gov/njeda-approves-aspire-program-award-to-support-mixed-use-housing-development-in-new-brunswick/?utm_source=rss&utm_medium=rss&utm_campaign=njeda-approves-aspire-program-award-to-support-mixed-use-housing-development-in-new-brunswick",
       "title": "NJEDA Approves Aspire Program Award to Support Mixed-Use Housing Development in New Brunswick",
-      "desc": "",
+      "desc": "TRENTON, N.J. (November 30, 2026) – Recently, the New Jersey Economic Development Authority (NJEDA) Board approved an Aspire Program award to support a mixed-use residential housing development in New Brunswick. The post NJEDA Approves Aspire Program Award to Support Mixed-Use Housing Development in New Brunswick appea",
       "url": "https://www.njeda.gov/njeda-approves-aspire-program-award-to-support-mixed-use-housing-development-in-new-brunswick/?utm_source=rss&utm_medium=rss&utm_campaign=njeda-approves-aspire-program-award-to-support-mixed-use-housing-development-in-new-brunswick",
       "date": "2026-11-30",
-      "source": "NJEDA",
       "type": "Duyuru",
+      "source": "NJEDA",
+      "scope": "state",
+      "counties": [],
       "c": 2
     },
     {
-      "id": "2026-23986",
-      "title": "Agency Information Collection Activities: Supplemental Nutrition Assistance Program (SNAP) Forms: Applications, Periodic Reporting, and Notices",
-      "desc": "In accordance with the Paperwork Reduction Act of 1995, this notice invites the general public and other public agencies to comment on this proposed information collection. This collection is a revision of the currently approved collection for the applications, periodic reporting, and notices burden calculations for the Supplemental Nutrition Assistance Program (SNAP).",
-      "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23986/agency-information-collection-activities-supplemental-nutrition-assistance-program-snap-forms",
+      "id": "https://www.cliftonnj.org/CivicAlerts.aspx?aid=1081",
+      "title": "Lunch Menu",
+      "desc": "",
+      "url": "https://www.cliftonnj.org/CivicAlerts.aspx?aid=1081",
+      "date": "2026-11-30",
+      "type": "Duyuru",
+      "source": "City of Clifton",
+      "scope": "county",
+      "counties": [
+        "Passaic"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://essexcountynj.org/contractor-sought-for-essex-county-home-improvement-program/",
+      "title": "Contractor Sought for Essex County Home Improvement Program",
+      "desc": "Published on November 30, 2026",
+      "url": "https://essexcountynj.org/contractor-sought-for-essex-county-home-improvement-program/",
+      "date": "2026-11-30",
+      "type": "Duyuru",
+      "source": "Essex County",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.westorange.org/CivicAlerts.aspx?aid=4666",
+      "title": "West Orange Health Department Rabies Clinic",
+      "desc": "ALL DOGS MUST BE LEASHED AND CATS MUST BE IN CARRIERS",
+      "url": "https://www.westorange.org/CivicAlerts.aspx?aid=4666",
       "date": "2026-11-25",
-      "type": "Notice",
-      "effective": null,
-      "deadline": "2027-01-25",
-      "source": "Federal Register",
-      "c": 1
+      "type": "Duyuru",
+      "source": "Township of West Orange",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.spartanj.org/CivicAlerts.aspx?aid=236",
+      "title": "Access the newest draft of Sparta's Master Plan!",
+      "desc": "Access the newest draft of Sparta's Master Plan!",
+      "url": "https://www.spartanj.org/CivicAlerts.aspx?aid=236",
+      "date": "2026-11-25",
+      "type": "Duyuru",
+      "source": "Sparta Township",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.rosenet.org/CivicAlerts.aspx?aid=739",
+      "title": "Borough of Madison & Drew University Complete Historic Purchase to Permanently Preserve Drew Forest",
+      "desc": "Landmark partnership preserves 47.6 acres, protects drinking water, and secures public access to treasured woodland—with no tax increase",
+      "url": "https://www.rosenet.org/CivicAlerts.aspx?aid=739",
+      "date": "2026-11-25",
+      "type": "Duyuru",
+      "source": "Borough of Madison",
+      "scope": "county",
+      "counties": [
+        "Morris"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cliftonnj.org/CivicAlerts.aspx?aid=822",
+      "title": "Passaic County MOVE - Microtransit Program",
+      "desc": "",
+      "url": "https://www.cliftonnj.org/CivicAlerts.aspx?aid=822",
+      "date": "2026-11-25",
+      "type": "Duyuru",
+      "source": "City of Clifton",
+      "scope": "county",
+      "counties": [
+        "Passaic"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://ucnj.org/press-releases/public-info/2026/11/25/union-county-to-host-music-of-the-american-revolution-at-trailside-on-december-5/",
+      "title": "Union County to Host “Music of the American Revolution” at Trailside on December 5",
+      "desc": "Advance registration is required at ucnj.org/250. The Union County Board of County Commissioners invites residents to experience the music and history of the American Revolution during “Music of the American Revolution,” a special program featuring renowned music historians David and Ginger Hildebrand on Saturday, Dece",
+      "url": "https://ucnj.org/press-releases/public-info/2026/11/25/union-county-to-host-music-of-the-american-revolution-at-trailside-on-december-5/",
+      "date": "2026-11-25",
+      "type": "Duyuru",
+      "source": "County of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://ucnj.org/press-releases/public-info/2026/11/25/union-county-offers-free-assistanceto-seniors-caregivers-this-december/",
+      "title": "Union County Offers Free Assistance to Seniors & Caregivers This December",
+      "desc": "The Union County Board of County Commissioners invites seniors and caregivers to attend the upcoming Aging Services Kiosk (ASK) events this December to explore the wide range of senior programs and resources available. These events allow attendees to meet face-to-face with experienced professionals who can provide expe",
+      "url": "https://ucnj.org/press-releases/public-info/2026/11/25/union-county-offers-free-assistanceto-seniors-caregivers-this-december/",
+      "date": "2026-11-25",
+      "type": "Duyuru",
+      "source": "County of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://ucnj.org/press-releases/public-info/2026/11/25/holiday-toy-distribution/",
+      "title": "Holiday Toy Distribution",
+      "desc": "",
+      "url": "https://ucnj.org/press-releases/public-info/2026/11/25/holiday-toy-distribution/",
+      "date": "2026-11-25",
+      "type": "Duyuru",
+      "source": "County of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://rosenet.org/m/NewsFlash/home/detail/739",
+      "title": "Borough of Madison & Drew University Complete Historic Purchase to Permanently Preserve Drew Forest",
+      "desc": "The Borough of Madison and Drew University have completed a historic purchase to permanently preserve 47.6 acres of Drew Forest, protect drinking water, and secure public access, all with no tax increase.",
+      "url": "https://rosenet.org/m/NewsFlash/home/detail/739",
+      "date": "2026-11-25",
+      "type": "Duyuru",
+      "source": "Borough of Madison",
+      "scope": "county",
+      "counties": [
+        "Morris"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://bergencountynj.gov/press-releases/bergen-county-officially-opens-winter-wonderland-at-van-saun-county-park-for-11th-season/",
+      "title": "BERGEN COUNTY OFFICIALLY OPENS WINTER WONDERLAND AT VAN SAUN COUNTY PARK FOR 11TH SEASON",
+      "desc": "PARAMUS, NJ – Bergen County Executive Jim Tedesco, the Board of Commissioners, and the Bergen County Parks Department will host a 4:00 PM ribbon cutting ceremony on Friday, November 27th to officially celebrate the opening of Bergen County’s Winter Wonderland, marking its 11th year as North Jersey’s premier destination",
+      "url": "https://bergencountynj.gov/press-releases/bergen-county-officially-opens-winter-wonderland-at-van-saun-county-park-for-11th-season/",
+      "date": "2026-11-25",
+      "type": "Duyuru",
+      "source": "Bergen County",
+      "scope": "county",
+      "counties": [
+        "Bergen"
+      ],
+      "c": 0
     },
     {
       "id": "2026-24000",
@@ -93,7 +1228,535 @@
       "effective": "2027-01-01",
       "deadline": null,
       "source": "Federal Register",
+      "scope": "federal",
+      "counties": [],
       "c": 1
+    },
+    {
+      "id": "2026-23986",
+      "title": "Agency Information Collection Activities: Supplemental Nutrition Assistance Program (SNAP) Forms: Applications, Periodic Reporting, and Notices",
+      "desc": "In accordance with the Paperwork Reduction Act of 1995, this notice invites the general public and other public agencies to comment on this proposed information collection. This collection is a revision of the currently approved collection for the applications, periodic reporting, and notices burden calculations for the Supplemental Nutrition Assistance Program (SNAP).",
+      "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23986/agency-information-collection-activities-supplemental-nutrition-assistance-program-snap-forms",
+      "date": "2026-11-25",
+      "type": "Notice",
+      "effective": null,
+      "deadline": "2027-01-25",
+      "source": "Federal Register",
+      "scope": "federal",
+      "counties": [],
+      "c": 1
+    },
+    {
+      "id": "https://www.westorange.org/CivicAlerts.aspx?aid=4665",
+      "title": "NJMVC Mobile Unit Visit 12/14 & 12/18",
+      "desc": "Click Here for Appointment Information",
+      "url": "https://www.westorange.org/CivicAlerts.aspx?aid=4665",
+      "date": "2026-11-24",
+      "type": "Duyuru",
+      "source": "Township of West Orange",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.westorange.org/CivicAlerts.aspx?aid=4664",
+      "title": "DPW No Longer Accepting Hazardous Waste",
+      "desc": "Residents Can Use Essex County Hazardous Waste Collection Days",
+      "url": "https://www.westorange.org/CivicAlerts.aspx?aid=4664",
+      "date": "2026-11-24",
+      "type": "Duyuru",
+      "source": "Township of West Orange",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.uniontownship.com/1176/Union-Center-Small-Business-Fire-Relief-",
+      "title": "Union Center Small Business Fire Relief Fund",
+      "desc": "All net proceeds from this fundraiser will go directly to the eight impacted Union Center businesses to help them navigate this difficult time and begin the road to recovery.",
+      "url": "https://www.uniontownship.com/1176/Union-Center-Small-Business-Fire-Relief-",
+      "date": "2026-11-24",
+      "type": "Duyuru",
+      "source": "Township of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.sussex.nj.us/DocumentCenter/View/4890/20260904-NTC-X-03-Substantial-Completion-Update-Notice-PDF",
+      "title": "Project Update Notice (9/4/26): Bridge X-03, CR 565",
+      "desc": "Bridge X-03, CR 565 over a Tributary to Papakating Creek, Wantage Township Construction of Bridge X-03 has reached Substantial Completion. CR-565 is open to vehicular traffic as of September 4, 2026. See the attached public notice for more information.",
+      "url": "https://www.sussex.nj.us/DocumentCenter/View/4890/20260904-NTC-X-03-Substantial-Completion-Update-Notice-PDF",
+      "date": "2026-11-24",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.sussex.nj.us/DocumentCenter/View/4887/20260923_NTC-A9-01-Project-Award-Notice-PDF",
+      "title": "Bridge A9-01 Rehabilitation Project Award Notice",
+      "desc": "The Rehabilitation of Bridge A9-01, which carries CR 517 over Andover Junction Brook, in Andover Boro, was awarded to Colonnelli Brothers, Inc. by the Board of Commissioners on 9/9/26. Construction is anticipated to commence late fall of 2026.",
+      "url": "https://www.sussex.nj.us/DocumentCenter/View/4887/20260923_NTC-A9-01-Project-Award-Notice-PDF",
+      "date": "2026-11-24",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.sussex.nj.us/DocumentCenter/View/4884/20260618_NTC_2025-Resurfacing-Program-Project-Update-Notice-PDF",
+      "title": "Project Update Notice (6/18/26): 2025 Sussex County Resurfacing Program",
+      "desc": "Includes the Milling, Paving, Striping, and ADA upgrades as necessary, of select distressed Sussex County Routes. Please see attached notice for details regarding progress on the 2025 Sussex County Resurfacing Program.",
+      "url": "https://www.sussex.nj.us/DocumentCenter/View/4884/20260618_NTC_2025-Resurfacing-Program-Project-Update-Notice-PDF",
+      "date": "2026-11-24",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.sussex.nj.us/DocumentCenter/View/4883/20260706_NTC_2025-Resurfacing-Program-Project-Update-Notice-PDF",
+      "title": "Project Update Notice (7/6/26): 2025 Sussex County Resurfacing Program",
+      "desc": "Includes the Milling, Paving, Striping, and ADA upgrades as necessary, of select distressed Sussex County Routes. Please see attached notice for details regarding progress on the 2025 Sussex County Resurfacing Program.",
+      "url": "https://www.sussex.nj.us/DocumentCenter/View/4883/20260706_NTC_2025-Resurfacing-Program-Project-Update-Notice-PDF",
+      "date": "2026-11-24",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.rosenet.org/CivicAlerts.aspx?aid=740",
+      "title": "Thanksgiving Weather Advisory for Madison",
+      "desc": "If you’re traveling for Thanksgiving, plan to leave early on Wednesday, November 25, if possible. Winds are expected to pick up Wednesday night, with rain and the strongest winds expected on Thanksgiving Day, Thursday, November 26.",
+      "url": "https://www.rosenet.org/CivicAlerts.aspx?aid=740",
+      "date": "2026-11-24",
+      "type": "Duyuru",
+      "source": "Borough of Madison",
+      "scope": "county",
+      "counties": [
+        "Morris"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.ridgewoodnj.net/CivicAlerts.aspx?aid=256",
+      "title": "Social Media Update",
+      "desc": "",
+      "url": "https://www.ridgewoodnj.net/CivicAlerts.aspx?aid=256",
+      "date": "2026-11-24",
+      "type": "Duyuru",
+      "source": "Village of Ridgewood",
+      "scope": "county",
+      "counties": [
+        "Bergen"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.morristwp.com/CivicAlerts.aspx?aid=2102",
+      "title": "NOTICE OF ACTIONS TAKEN BY THE BOARD OF ADJUSTMENT - NOVEMBER 23, 2026",
+      "desc": "PLEASE TAKE NOTICE, that on the 23rd day of November, 2026 the Board of Adjustment of the Township of Morris in the County of Morris took the following actions...",
+      "url": "https://www.morristwp.com/CivicAlerts.aspx?aid=2102",
+      "date": "2026-11-24",
+      "type": "Duyuru",
+      "source": "Morris Township",
+      "scope": "county",
+      "counties": [
+        "Morris"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://essexcountynj.org/notice-to-bidders-about-procurement-opportunities-november-24/",
+      "title": "Notice to Bidders about Procurement Opportunities (November 24)",
+      "desc": "Published on November 24, 2026",
+      "url": "https://essexcountynj.org/notice-to-bidders-about-procurement-opportunities-november-24/",
+      "date": "2026-11-24",
+      "type": "Duyuru",
+      "source": "Essex County",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.sussex.nj.us/DocumentCenter/View/4885/20260714-NTC-X03-Construction-Award-PDF",
+      "title": "Bridge X-03 Construction Award Notice",
+      "desc": "Construction of the project is to begin on August 10, 2026. CR-565 will be closed to vehicular traffic at the bridge site and a signed detour implemented. The project is expected to take approximately 21 days.",
+      "url": "https://www.sussex.nj.us/DocumentCenter/View/4885/20260714-NTC-X03-Construction-Award-PDF",
+      "date": "2026-11-23",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.sussex.nj.us/DocumentCenter/View/4882/20261118-NTC-B04-Closure-Public-Notice-PDF",
+      "title": "Public Notice: Bridge B-04 Closure (Mill Street over Dry Brook, Branchville Borough)",
+      "desc": "Please be advised that as of 11/18/2026 Bridge B-04 on Mill Street over Dry Creek in Branchville Borough has been CLOSED to thru traffic until further notice. Only local traffic is permitted on Mill Street. Please see attached notice for more information.",
+      "url": "https://www.sussex.nj.us/DocumentCenter/View/4882/20261118-NTC-B04-Closure-Public-Notice-PDF",
+      "date": "2026-11-23",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.sussex.nj.us/CivicAlerts.aspx?aid=282",
+      "title": "Building Hope Together: A Podcast About Resources in the Community (Episode 3)",
+      "desc": "On Building Hope Together in December, Lorraine Hentz, Director of Sussex County Senior Services and Meg Biemesderfer, Prevention Specialist from the Center for Prevention and Counseling, discuss finding joy amidst the challenges of the holidays.",
+      "url": "https://www.sussex.nj.us/CivicAlerts.aspx?aid=282",
+      "date": "2026-11-23",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.sussex.nj.us/CivicAlerts.aspx?aid=281",
+      "title": "Building Hope Together: A Podcast About Resources in the Community (Episode 2)",
+      "desc": "On Building Hope Together in November, learn about the Opioid Settlement Fund and some of the ways Sussex County is using these funds to help prevent Opioid Use Disorder and substance misuse.",
+      "url": "https://www.sussex.nj.us/CivicAlerts.aspx?aid=281",
+      "date": "2026-11-23",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.sussex.nj.us/CivicAlerts.aspx?aid=253",
+      "title": "Building Hope Together: A Podcast About Resources in the Community (Episode 1)",
+      "desc": "The County of Sussex Opioid Settlement Fund in Cooperation with the Center for Prevention and Counseling will address hazards in our community and how to address them with resources available right here in Sussex County.",
+      "url": "https://www.sussex.nj.us/CivicAlerts.aspx?aid=253",
+      "date": "2026-11-23",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.njoag.gov/new-jersey-division-of-gaming-enforcement-announces-3rd-quarter-2026-total-gaming-revenue-results/",
+      "title": "New Jersey Division of Gaming Enforcement Announces 3rd Quarter 2026 Total Gaming Revenue Results",
+      "desc": "The post New Jersey Division of Gaming Enforcement Announces 3rd Quarter 2026 Total Gaming Revenue Results appeared first on New Jersey Office of Attorney General .",
+      "url": "https://www.njoag.gov/new-jersey-division-of-gaming-enforcement-announces-3rd-quarter-2026-total-gaming-revenue-results/",
+      "date": "2026-11-23",
+      "type": "Duyuru",
+      "source": "NJ Office of the Attorney General",
+      "scope": "state",
+      "counties": [],
+      "c": 4
+    },
+    {
+      "id": "https://www.njoag.gov/attorney-general-davenport-sues-to-protect-housing-assistance-for-families-with-mixed-immigration-status/",
+      "title": "Attorney General Davenport Sues to Protect Housing Assistance for Families With Mixed Immigration Status",
+      "desc": "Attorney General Jennifer Davenport joined 21 other attorneys general and the governor of Pennsylvania in challenging a new U.S. Department of Housing and Urban Development (HUD) rule that would strip federal housing assistance from families with mixed immigration status. The post Attorney General Davenport Sues to Pro",
+      "url": "https://www.njoag.gov/attorney-general-davenport-sues-to-protect-housing-assistance-for-families-with-mixed-immigration-status/",
+      "date": "2026-11-23",
+      "type": "Duyuru",
+      "source": "NJ Office of the Attorney General",
+      "scope": "state",
+      "counties": [],
+      "c": 1
+    },
+    {
+      "id": "https://www.njoag.gov/ag-davenport-roxbury-township-ask-court-to-stop-ice-from-violating-a-court-order-and-moving-forward-with-warehouse-work/",
+      "title": "AG Davenport, Roxbury Township Ask Court to Stop ICE From Violating a Court Order and Moving Forward With Warehouse Work",
+      "desc": "Attorney General Jennifer Davenport and the Township of Roxbury asked a federal district court to stop ICE from violating a court order that bars the Trump Administration from undertaking any work to convert a warehouse to a large-scale immigration detention center unless an environmental assessment is completed. The p",
+      "url": "https://www.njoag.gov/ag-davenport-roxbury-township-ask-court-to-stop-ice-from-violating-a-court-order-and-moving-forward-with-warehouse-work/",
+      "date": "2026-11-23",
+      "type": "Duyuru",
+      "source": "NJ Office of the Attorney General",
+      "scope": "state",
+      "counties": [],
+      "c": 4
+    },
+    {
+      "id": "https://www.newtontownhall.com/CivicAlerts.aspx?aid=1802",
+      "title": "FREE 32 GALLON RECYCLE CAN FOR NEWTON RESIDENTS",
+      "desc": "",
+      "url": "https://www.newtontownhall.com/CivicAlerts.aspx?aid=1802",
+      "date": "2026-11-23",
+      "type": "Duyuru",
+      "source": "Town of Newton",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.newarknj.gov/CivicAlerts.aspx?aid=278",
+      "title": "MAYOR BARAKA DISTRIBUTES THANKSGIVING MEALS TO 4,000 NEWARK RESIDENTS IN PARTNERSHIP WITH HELLOFRESH",
+      "desc": "Dignitaries were joined by Hip Hop Legends LL Cool J, Fabolous and others; Bindi NA provides additional generous Italian dessert donations",
+      "url": "https://www.newarknj.gov/CivicAlerts.aspx?aid=278",
+      "date": "2026-11-23",
+      "type": "Duyuru",
+      "source": "City of Newark",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.hcnj.us/blog/2026/11/23/hudson-county-executive-craig-guy-applauds-advancement-of-shared-use-path-on-14th-street-viaduct-with-awarding-of-contract-for-the-projects-construction/",
+      "title": "Hudson County Executive Craig Guy Applauds Advancement of Shared Use Path on 14th Street Viaduct with Awarding of Contract for the Project’s Construction",
+      "desc": "FOR IMMEDIATE RELEASE: November 23, 2026 CONTACT: Karina Diaz, Hudson County Executive’s Office PHONE: 201-795-6200 JERSEY CITY, NJ – Hudson County Executive Craig Guy applauded the Board of County Commissioners’ unanimous […] The post Hudson County Executive Craig Guy Applauds Advancement of Shared Use Path on 14th St",
+      "url": "https://www.hcnj.us/blog/2026/11/23/hudson-county-executive-craig-guy-applauds-advancement-of-shared-use-path-on-14th-street-viaduct-with-awarding-of-contract-for-the-projects-construction/",
+      "date": "2026-11-23",
+      "type": "Duyuru",
+      "source": "Hudson County",
+      "scope": "county",
+      "counties": [
+        "Hudson"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2757",
+      "title": "Package Theft Safety Tips",
+      "desc": "With an increase in e-commerce transactions during the holiday season, it is important for residents and businesses to ensure the safe delivery of packages. Click on the link below to view safety tips from the Summit Police Department.",
+      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2757",
+      "date": "2026-11-23",
+      "type": "Duyuru",
+      "source": "City of Summit",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2746",
+      "title": "Toys for Tots Holiday Toy Drive",
+      "desc": "The Summit PBA #55 and Summit FMBA #54 are hosting the annual Toys for Tots holiday toy drive from November 9 to December 15.",
+      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2746",
+      "date": "2026-11-23",
+      "type": "Duyuru",
+      "source": "City of Summit",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://essexcountynj.org/essex-county-executive-divincenzo-announces-plans-to-provide-comprehensive-facelift-to-essex-county-minigolf-safari/",
+      "title": "ESSEX COUNTY EXECUTIVE DIVINCENZO ANNOUNCES PLANS TO PROVIDE COMPREHENSIVE FACELIFT TO ESSEX COUNTY MINIGOLF SAFARI",
+      "desc": "Published on November 23, 2026 West Orange, NJ – Essex County Executive Joseph N. DiVincenzo, Jr. announced plans to provide a comprehensive facelift to the Essex County MiniGolf Safari in the Essex County South Mountain Recreation Complex in West Orange on Monday, November 23rd. The...",
+      "url": "https://essexcountynj.org/essex-county-executive-divincenzo-announces-plans-to-provide-comprehensive-facelift-to-essex-county-minigolf-safari/",
+      "date": "2026-11-23",
+      "type": "Duyuru",
+      "source": "Essex County",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.uniontownship.com/CivicAlerts.aspx?aid=2037",
+      "title": "Spotlight on NJ: Play Reading Series - an ATG Production",
+      "desc": "Join American Theater Group (ATG) and the Union Arts Center for an in-person, three-day play reading series featuring works by New Jersey playwrights.",
+      "url": "https://www.uniontownship.com/CivicAlerts.aspx?aid=2037",
+      "date": "2026-11-20",
+      "type": "Duyuru",
+      "source": "Township of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.uniontownship.com/CivicAlerts.aspx?aid=2036",
+      "title": "UGT 2026 celebrates sold out finale and announces this year's winners",
+      "desc": "The Township of Union and its community partners proudly celebrate the monumental success of the Union’s Got Talent 2026 live finale, which drew a completely sold-out crowd to the DMK Black Box Theater on Saturday, Nov. 14.",
+      "url": "https://www.uniontownship.com/CivicAlerts.aspx?aid=2036",
+      "date": "2026-11-20",
+      "type": "Duyuru",
+      "source": "Township of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.newarknj.gov/CivicAlerts.aspx?aid=277",
+      "title": "MAYOR RAS J. BARAKA STATEMENT ON HUD ASSUMING CONTROL OF NEWARK HOUSING AUTHORITY",
+      "desc": "",
+      "url": "https://www.newarknj.gov/CivicAlerts.aspx?aid=277",
+      "date": "2026-11-20",
+      "type": "Duyuru",
+      "source": "City of Newark",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.newarknj.gov/CivicAlerts.aspx?aid=276",
+      "title": "CITY HALL WILL BE CLOSED THURSDAY, NOVEMBER 26, AND FRIDAY, NOVEMBER 27, FOR THANKSGIVING",
+      "desc": "Police, fire, and other uniformed emergency services will be unaffected There will be no pick-up on Thanksgiving Day and trash only on Friday",
+      "url": "https://www.newarknj.gov/CivicAlerts.aspx?aid=276",
+      "date": "2026-11-20",
+      "type": "Duyuru",
+      "source": "City of Newark",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofpassaic.com/CivicAlerts.aspx?aid=306",
+      "title": "Passaic Vision Zero",
+      "desc": "",
+      "url": "https://www.cityofpassaic.com/CivicAlerts.aspx?aid=306",
+      "date": "2026-11-20",
+      "type": "Duyuru",
+      "source": "City of Passaic",
+      "scope": "county",
+      "counties": [
+        "Passaic"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofpassaic.com/CivicAlerts.aspx?aid=301",
+      "title": "Construction Notice Flyer (PDF)",
+      "desc": "",
+      "url": "https://www.cityofpassaic.com/CivicAlerts.aspx?aid=301",
+      "date": "2026-11-20",
+      "type": "Duyuru",
+      "source": "City of Passaic",
+      "scope": "county",
+      "counties": [
+        "Passaic"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://ucnj.org/press-releases/public-info/2026/11/20/help-spread-holiday-cheer-across-union-county/",
+      "title": "Help Spread Holiday Cheer Across Union County",
+      "desc": "",
+      "url": "https://ucnj.org/press-releases/public-info/2026/11/20/help-spread-holiday-cheer-across-union-county/",
+      "date": "2026-11-20",
+      "type": "Duyuru",
+      "source": "County of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://ucnj.org/press-releases/public-info/2026/11/20/five-new-forever-families-recognized-at-union-countys-18th-annual-adoption-ceremony/",
+      "title": "Five New “Forever Families” Recognized At Union County’s 18th Annual Adoption Ceremony",
+      "desc": "On Wednesday, November 18, 2026, the Union County Surrogate Court celebrated its 18th Annual Adoption Day, officially uniting five children with their “forever families.” The ceremony was held ahead of National Adoption Day, which will be celebrated nationwide on Saturday, November 21. “As Surrogate, I am honored to ce",
+      "url": "https://ucnj.org/press-releases/public-info/2026/11/20/five-new-forever-families-recognized-at-union-countys-18th-annual-adoption-ceremony/",
+      "date": "2026-11-20",
+      "type": "Duyuru",
+      "source": "County of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://essexcountynj.org/essex-county-recreation-open-space-trust-fund-advisory-board-meeting-dec-1/",
+      "title": "Essex County Recreation & Open Space Trust Fund Advisory Board Meeting: Dec. 1",
+      "desc": "Published on November 20, 2026",
+      "url": "https://essexcountynj.org/essex-county-recreation-open-space-trust-fund-advisory-board-meeting-dec-1/",
+      "date": "2026-11-20",
+      "type": "Duyuru",
+      "source": "Essex County",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://cityofpassaic.com/DocumentCenter/View/13458/2026-General-Election-Results",
+      "title": "2026 General Election UNOFFICIAL RESULTS",
+      "desc": "Unofficial LIVE RESULTS",
+      "url": "https://cityofpassaic.com/DocumentCenter/View/13458/2026-General-Election-Results",
+      "date": "2026-11-20",
+      "type": "Duyuru",
+      "source": "City of Passaic",
+      "scope": "county",
+      "counties": [
+        "Passaic"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.paramusborough.gov/CivicAlerts.aspx?aid=1150",
+      "title": "Sale of 2025 Delinquent Taxes & Municipal Charges",
+      "desc": "Please see the Borough of Paramus announcement regarding the sale of 2025 delinquent taxes and other municipal charges:",
+      "url": "https://www.paramusborough.gov/CivicAlerts.aspx?aid=1150",
+      "date": "2026-11-19",
+      "type": "Duyuru",
+      "source": "Borough of Paramus",
+      "scope": "county",
+      "counties": [
+        "Bergen"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofpassaic.com/DocumentCenter/View/13563/2026-11-19-OSF-Application",
+      "title": "Opioid Settlement Funds Program - Application",
+      "desc": "Through opioid settlements with manufacturers, distributors, and retailers, New Jersey and local governments will receive over $1.1 billion through 2038 (plus ongoing litigation) to fund treatment and prevention programs.",
+      "url": "https://www.cityofpassaic.com/DocumentCenter/View/13563/2026-11-19-OSF-Application",
+      "date": "2026-11-19",
+      "type": "Duyuru",
+      "source": "City of Passaic",
+      "scope": "county",
+      "counties": [
+        "Passaic"
+      ],
+      "c": 0
     },
     {
       "id": "2026-23461",
@@ -105,7 +1768,23 @@
       "effective": null,
       "deadline": "2027-01-19",
       "source": "Federal Register",
+      "scope": "federal",
+      "counties": [],
       "c": 1
+    },
+    {
+      "id": "https://www.newarknj.gov/CivicAlerts.aspx?aid=274",
+      "title": "MAYOR BARAKA ANNOUNCES ACCESSORY DWELLING UNIT PROGRAM FOR INCOME-QUALIFIED HOMEOWNERS",
+      "desc": "Forgivable loans cover design, permit and fee costs of secondary housing with shared lots; Expand housing opportunities under Keeping Newark Affordable legislation",
+      "url": "https://www.newarknj.gov/CivicAlerts.aspx?aid=274",
+      "date": "2026-11-18",
+      "type": "Duyuru",
+      "source": "City of Newark",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
     },
     {
       "id": "2026-23514",
@@ -117,7 +1796,205 @@
       "effective": null,
       "deadline": null,
       "source": "Federal Register",
+      "scope": "federal",
+      "counties": [],
       "c": 4
+    },
+    {
+      "id": "https://www.westorange.org/CivicAlerts.aspx?aid=4659",
+      "title": "Public Records Request Online Portal Open",
+      "desc": "Click Here for Details",
+      "url": "https://www.westorange.org/CivicAlerts.aspx?aid=4659",
+      "date": "2026-11-17",
+      "type": "Duyuru",
+      "source": "Township of West Orange",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.newarknj.gov/CivicAlerts.aspx?aid=273",
+      "title": "MAYOR RAS J. BARAKA STATEMENT ON THE PASSING OF FORMER NEWARK CENTRAL WARD COUNCIL MEMBER",
+      "desc": "",
+      "url": "https://www.newarknj.gov/CivicAlerts.aspx?aid=273",
+      "date": "2026-11-17",
+      "type": "Duyuru",
+      "source": "City of Newark",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.newarknj.gov/CivicAlerts.aspx?aid=272",
+      "title": "CITY OF NEWARK HONORED AS FIRST PLACE WINNER IN SUSTAINABLE JERSEY’S SUCCESS STORIES CONTEST",
+      "desc": "‘Rooted in Newark’ urban spaces revitalization excels in environmental efforts; Awarded $2000 for tree planting milestone",
+      "url": "https://www.newarknj.gov/CivicAlerts.aspx?aid=272",
+      "date": "2026-11-17",
+      "type": "Duyuru",
+      "source": "City of Newark",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.newarknj.gov/CivicAlerts.aspx?aid=271",
+      "title": "MAYOR BARAKA ANNOUNCES $25,000 AWARD TO NEWARK'S OFFICE OF SUSTAINABILITY",
+      "desc": "National Oceanic and Atmospheric Administration to fund Newark's safety exercise; Newark is the only New Jersey community among the 40 awardees",
+      "url": "https://www.newarknj.gov/CivicAlerts.aspx?aid=271",
+      "date": "2026-11-17",
+      "type": "Duyuru",
+      "source": "City of Newark",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.newarknj.gov/CivicAlerts.aspx?aid=269",
+      "title": "CITY HALL WILL BE CLOSED ON VETERANS DAY, WEDNESDAY, NOVEMBER 11",
+      "desc": "Police, fire, and other uniformed emergency services will be unaffected Trash and recycling pick-ups WILL take place",
+      "url": "https://www.newarknj.gov/CivicAlerts.aspx?aid=269",
+      "date": "2026-11-17",
+      "type": "Duyuru",
+      "source": "City of Newark",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.morristwp.com/CivicAlerts.aspx?aid=2101",
+      "title": "NOTICE OF ACTIONS TAKEN BY THE PLANNING BOARD- NOVEMBER 16, 2026",
+      "desc": "PLEASE TAKE NOTICE that the Planning Board of the Township of Morris held its regular meeting on Monday, November 16, 2026, at 7:00 P.M. in the Municipal Building, 50 Woodland Avenue, Convent Station, New Jersey, and took the following action...",
+      "url": "https://www.morristwp.com/CivicAlerts.aspx?aid=2101",
+      "date": "2026-11-17",
+      "type": "Duyuru",
+      "source": "Morris Township",
+      "scope": "county",
+      "counties": [
+        "Morris"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://ucnj.org/press-releases/public-info/2026/11/17/rutgers-master-gardeners-of-union-county-announce-successful-growing-season/",
+      "title": "Rutgers Master Gardeners of Union County Announce Successful Growing Season",
+      "desc": "Over 32,000 Pounds of Fresh Vegetables Donated to Local Residents Since 2002 The Rutgers Master Gardeners of Union County are celebrating another successful growing season at the Sharing Garden and Annex, located within the Demonstration Gardens at the Watchung Reservation in Mountainside. Through mid- September 2026,",
+      "url": "https://ucnj.org/press-releases/public-info/2026/11/17/rutgers-master-gardeners-of-union-county-announce-successful-growing-season/",
+      "date": "2026-11-17",
+      "type": "Duyuru",
+      "source": "County of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://ucnj.org/press-releases/public-info/2026/11/17/rideuc-now-available-on-apple-android-connecting-westfield-residents-to-on-demand-rides/",
+      "title": "RideUC Now Available on Apple & Android, Connecting Westfield Residents to On-Demand Rides",
+      "desc": "The Union County Board of County Commissioners announces that RideUC, the County’s new on-demand transportation service in Westfield, is now available for download on both Apple and Android devices. Residents and visitors can book a ride through the RideUC app or by calling 908-304-9138, with free rides available throu",
+      "url": "https://ucnj.org/press-releases/public-info/2026/11/17/rideuc-now-available-on-apple-android-connecting-westfield-residents-to-on-demand-rides/",
+      "date": "2026-11-17",
+      "type": "Duyuru",
+      "source": "County of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://essexcountynj.org/notice-to-bidders-about-procurement-opportunities-november-17/",
+      "title": "Notice to Bidders About Procurement Opportunities (November 17)",
+      "desc": "Published on November 17, 2026",
+      "url": "https://essexcountynj.org/notice-to-bidders-about-procurement-opportunities-november-17/",
+      "date": "2026-11-17",
+      "type": "Duyuru",
+      "source": "Essex County",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://bergencountynj.gov/press-releases/bergen-countys-winter-wonderland-at-van-saun-park-returns-november-27-2/",
+      "title": "BERGEN 250 INVITES PUBLIC TO COMMEMORATE 250TH ANNIVERSARY OF WASHINGTON’S HISTORIC RETREAT THROUGH BERGEN COUNTY",
+      "desc": "Bergen250, Bergen County’s initiative commemorating the 250th anniversary of the American Revolution, invites residents, families, and members of the media to experience a defining chapter in American history during Retreat Weekend, November 20–22, 2026, marking 250 years since General George Washington and the Contine",
+      "url": "https://bergencountynj.gov/press-releases/bergen-countys-winter-wonderland-at-van-saun-park-returns-november-27-2/",
+      "date": "2026-11-17",
+      "type": "Duyuru",
+      "source": "Bergen County",
+      "scope": "county",
+      "counties": [
+        "Bergen"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.uniontownship.com/CivicAlerts.aspx?aid=2034",
+      "title": "Broadway Babies Theater Company: Disney's The Little Mermaid Jr.",
+      "desc": "Open to students in Grades K–8, this exciting musical theater program gives young performers the opportunity to explore acting, singing, dancing, and storytelling while building confidence, creativity, teamwork, and lasting friendships.",
+      "url": "https://www.uniontownship.com/CivicAlerts.aspx?aid=2034",
+      "date": "2026-11-16",
+      "type": "Duyuru",
+      "source": "Township of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.sussex.nj.us/CivicAlerts.aspx?aid=280",
+      "title": "Sussex County Commissioners Host 4th Mayors' Meeting of 2026",
+      "desc": "On Saturday, November 14, 2026, Sussex County Commissioner Director Jill Space and Commissioner Alan Henderson hosted the fourth and final Mayors’ Meeting of 2026 at the Hampton Diner in Hampton, New Jersey.",
+      "url": "https://www.sussex.nj.us/CivicAlerts.aspx?aid=280",
+      "date": "2026-11-16",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.sussex.nj.us/CivicAlerts.aspx?aid=268",
+      "title": "Sussex County Commissioners Recognize One of Sussex County's Newest Eagle Scouts",
+      "desc": "The Sussex County Board of County Commissioners has issued a proclamation recognizing Trevor P. Lake of Scouting America Troop 92 in Fredon Township for earning the prestigious Eagle Scout Award, the highest achievement in Scouting.",
+      "url": "https://www.sussex.nj.us/CivicAlerts.aspx?aid=268",
+      "date": "2026-11-16",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.hackettstown.net/CivicAlerts.aspx?aid=244",
+      "title": "Hackettstown and Newton Medical Centers President Robert Adams named 2027 NYE Blast honoree",
+      "desc": "",
+      "url": "https://www.hackettstown.net/CivicAlerts.aspx?aid=244",
+      "date": "2026-11-16",
+      "type": "Duyuru",
+      "source": "Town of Hackettstown",
+      "scope": "county",
+      "counties": [
+        "Warren"
+      ],
+      "c": 0
     },
     {
       "id": "2026-23279",
@@ -129,7 +2006,163 @@
       "effective": "2027-01-15",
       "deadline": null,
       "source": "Federal Register",
+      "scope": "federal",
+      "counties": [],
       "c": 1
+    },
+    {
+      "id": "https://www.paramusborough.gov/CivicAlerts.aspx?aid=1147",
+      "title": "NOTICE OF 2027 REORGANIZATION MEETING OF THE MAYOR AND COUNCIL",
+      "desc": "Please take notice of the Reorganization Meeting of the Mayor and Council details:",
+      "url": "https://www.paramusborough.gov/CivicAlerts.aspx?aid=1147",
+      "date": "2026-11-13",
+      "type": "Duyuru",
+      "source": "Borough of Paramus",
+      "scope": "county",
+      "counties": [
+        "Bergen"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.hcnj.us/blog/2026/11/13/hudson-county-executive-craig-guy-announces-opening-of-hudson-county-warming-center-for-2026-2027-winter-season/",
+      "title": "Hudson County Executive Craig Guy Announces Opening of Hudson County Warming Center for 2026-2027 Winter Season",
+      "desc": "FOR IMMEDIATE RELEASE: November 13, 2026 CONTACT: Karina Diaz, Hudson County Executive’s Office PHONE: 201-795-6200 Warming Center in Kearny opens Sunday, November 15, with free transportation available from Jersey City, […] The post Hudson County Executive Craig Guy Announces Opening of Hudson County Warming Center fo",
+      "url": "https://www.hcnj.us/blog/2026/11/13/hudson-county-executive-craig-guy-announces-opening-of-hudson-county-warming-center-for-2026-2027-winter-season/",
+      "date": "2026-11-13",
+      "type": "Duyuru",
+      "source": "Hudson County",
+      "scope": "county",
+      "counties": [
+        "Hudson"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.hackettstown.net/CivicAlerts.aspx?aid=243",
+      "title": "2027 Fair and Open Resolution",
+      "desc": "",
+      "url": "https://www.hackettstown.net/CivicAlerts.aspx?aid=243",
+      "date": "2026-11-13",
+      "type": "Duyuru",
+      "source": "Town of Hackettstown",
+      "scope": "county",
+      "counties": [
+        "Warren"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://ucnj.org/press-releases/public-info/2026/11/13/union-county-to-host-thanksgiving-food-distribution-onnovember-19th-at-warinanco-sports-center/",
+      "title": "Union County to Host Thanksgiving Food Distribution on November 19th at Warinanco Sports Center",
+      "desc": "The Union County Board of County Commissioners will host a Thanksgiving Food Distribution on Thursday, November 19, 2026, beginning at 1:30 p.m. in the parking lot next to Warinanco Sports Center, located at 1 Park Drive in Roselle. The event will take place rain or shine and is open to all Union County residents in…",
+      "url": "https://ucnj.org/press-releases/public-info/2026/11/13/union-county-to-host-thanksgiving-food-distribution-onnovember-19th-at-warinanco-sports-center/",
+      "date": "2026-11-13",
+      "type": "Duyuru",
+      "source": "County of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://ucnj.org/press-releases/public-info/2026/11/13/union-county-sheriff-warns-residents-of-phone-scam-impersonating-sheriffs-officers/",
+      "title": "Union County Sheriff Warns Residents of Phone Scam Impersonating Sheriff’s Officers",
+      "desc": "Union County Sheriff Peter Corvelli is warning residents about an ongoing phone scam in which callers impersonate Sheriff’s Officers and demand payment for “service of process” or “missed jury duty.” Versions of this scam have circulated for several years. In the latest reports, callers have used the names of current a",
+      "url": "https://ucnj.org/press-releases/public-info/2026/11/13/union-county-sheriff-warns-residents-of-phone-scam-impersonating-sheriffs-officers/",
+      "date": "2026-11-13",
+      "type": "Duyuru",
+      "source": "County of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://bergencountynj.gov/press-releases/bergen-countys-winter-wonderland-at-van-saun-park-returns-november-27/",
+      "title": "BERGEN COUNTY’S WINTER WONDERLAND AT VAN SAUN PARK RETURNS NOVEMBER 27",
+      "desc": "Bergen County Executive James J. Tedesco, III, the Board of Commissioners, the Bergen County Parks Department, and presenting sponsor Bergen New Bridge Medical Center are excited to announce that Bergen County’s Winter Wonderland will return to Van Saun County Park on Friday, November 27th for it’s 11th annual year of",
+      "url": "https://bergencountynj.gov/press-releases/bergen-countys-winter-wonderland-at-van-saun-park-returns-november-27/",
+      "date": "2026-11-13",
+      "type": "Duyuru",
+      "source": "Bergen County",
+      "scope": "county",
+      "counties": [
+        "Bergen"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.sussex.nj.us/CivicAlerts.aspx?aid=269",
+      "title": "Sussex County Commissioners Recognize the Great American Smokeout",
+      "desc": "The Sussex County Commissioners issued a proclamation recognizing November 19, 2026, as the Great American Smokeout, an annual initiative that encourages individuals to quit smoking and take meaningful steps toward living smoke-free lives.",
+      "url": "https://www.sussex.nj.us/CivicAlerts.aspx?aid=269",
+      "date": "2026-11-12",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.sussex.nj.us/CivicAlerts.aspx?aid=267",
+      "title": "Board of County Commissioners Issue Proclamation for German Christmas Market's 25th Anniversary",
+      "desc": "The Sussex County Commissioners has issued a proclamation recognizing the German Christmas Market of New Jersey in celebration of its upcoming 25th anniversary, honoring a quarter-century of cultural tradition and charitable giving.",
+      "url": "https://www.sussex.nj.us/CivicAlerts.aspx?aid=267",
+      "date": "2026-11-12",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://essexcountynj.org/board-of-elections-counting-of-provisional-ballots-november-12/",
+      "title": "Board of Elections: Counting of Provisional Ballots – November 12",
+      "desc": "Published on November 12, 2026",
+      "url": "https://essexcountynj.org/board-of-elections-counting-of-provisional-ballots-november-12/",
+      "date": "2026-11-12",
+      "type": "Duyuru",
+      "source": "Essex County",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://essexcountynj.org/board-of-elections-audit-of-november-3-general-election-november-15/",
+      "title": "Board of Elections: Audit of November 3 General Election – November 15",
+      "desc": "Published on November 12, 2026",
+      "url": "https://essexcountynj.org/board-of-elections-audit-of-november-3-general-election-november-15/",
+      "date": "2026-11-12",
+      "type": "Duyuru",
+      "source": "Essex County",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://bergencountynj.gov/press-releases/bergen-county-to-host-thanksgiving-produce-distribution-with-community-foodbank-of-new-jersey/",
+      "title": "BERGEN COUNTY TO HOST THANKSGIVING PRODUCE DISTRIBUTION WITH COMMUNITY FOODBANK OF NEW JERSEY",
+      "desc": "With the Thanksgiving holiday approaching, the Bergen County Office of Food Security under the Bergen County Department of Human Services, in partnership with the Community FoodBank of New Jersey, will host a large-scale fresh produce distribution event on Monday, November 16th at Overpeck County Park in Ridgefield Par",
+      "url": "https://bergencountynj.gov/press-releases/bergen-county-to-host-thanksgiving-produce-distribution-with-community-foodbank-of-new-jersey/",
+      "date": "2026-11-12",
+      "type": "Duyuru",
+      "source": "Bergen County",
+      "scope": "county",
+      "counties": [
+        "Bergen"
+      ],
+      "c": 0
     },
     {
       "id": "2026-22989",
@@ -141,29 +2174,119 @@
       "effective": null,
       "deadline": null,
       "source": "Federal Register",
+      "scope": "federal",
+      "counties": [],
       "c": 2
     },
     {
-      "id": "2026-22812",
-      "title": "Medicare and Medicaid Programs; Cutting Administrative Requirements for Excellence in Patient Care",
-      "desc": "This proposed rule would reform Medicare and Medicaid regulations deemed obsolete or excessively burdensome on healthcare providers and suppliers, with the objective of reducing costs, enhancing flexibility in delivering innovative care, and streamlining existing regulations. This reform seeks to enable healthcare professionals to devote more resources to improving patient care by eliminating or minimizing requirements that impede quality patient care or that divert resources away from furnishing high quality patient care.",
-      "url": "https://www.federalregister.gov/documents/2026/11/10/2026-22812/medicare-and-medicaid-programs-cutting-administrative-requirements-for-excellence-in-patient-care",
+      "id": "https://www.morristwp.com/CivicAlerts.aspx?aid=2099",
+      "title": "ORDINANCE 32-26 Construction Codes",
+      "desc": "The ordinance will be further considered for final passage, following a public hearing thereon, at a regular meeting of the Township Committee to be held on Wednesday, December 16, 2026, at 7:00 PM, at the Municipal Building, 50 Woodland Avenue",
+      "url": "https://www.morristwp.com/CivicAlerts.aspx?aid=2099",
+      "date": "2026-11-11",
+      "type": "Duyuru",
+      "source": "Morris Township",
+      "scope": "county",
+      "counties": [
+        "Morris"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.morristwp.com/CivicAlerts.aspx?aid=2098",
+      "title": "ORDINANCE 29-26 Introduction DOGS AND OTHER ANIMALS",
+      "desc": "The ordinance will be further considered for final passage, following a public hearing thereon, at a regular meeting of the Township Committee to be held on Wednesday, December 16, 2026, at 7:00 PM, at the Municipal Building, 50 Woodland Avenue",
+      "url": "https://www.morristwp.com/CivicAlerts.aspx?aid=2098",
+      "date": "2026-11-11",
+      "type": "Duyuru",
+      "source": "Morris Township",
+      "scope": "county",
+      "counties": [
+        "Morris"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.morristwp.com/CivicAlerts.aspx?aid=2097",
+      "title": "ORDINANCE 30-26 Introduction Cats",
+      "desc": "The ordinance will be further considered for final passage, following a public hearing thereon, at a regular meeting of the Township Committee to be held on Wednesday, December 16, 2026, at 7:00 PM, at the Municipal Building, 50 Woodland Avenue",
+      "url": "https://www.morristwp.com/CivicAlerts.aspx?aid=2097",
+      "date": "2026-11-11",
+      "type": "Duyuru",
+      "source": "Morris Township",
+      "scope": "county",
+      "counties": [
+        "Morris"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.morristwp.com/CivicAlerts.aspx?aid=2096",
+      "title": "ORDINANCE 31-26 Introduction Code of Ethics",
+      "desc": "The ordinance will be further considered for final passage, following a public hearing thereon, at a regular meeting of the Township Committee to be held on Wednesday, December 16, 2026",
+      "url": "https://www.morristwp.com/CivicAlerts.aspx?aid=2096",
+      "date": "2026-11-11",
+      "type": "Duyuru",
+      "source": "Morris Township",
+      "scope": "county",
+      "counties": [
+        "Morris"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.ridgewoodnj.net/CivicAlerts.aspx?aid=254",
+      "title": "2026 Village of Ridgewood Calendar",
+      "desc": "",
+      "url": "https://www.ridgewoodnj.net/CivicAlerts.aspx?aid=254",
       "date": "2026-11-10",
-      "type": "Proposed Rule",
-      "effective": null,
-      "deadline": "2027-01-11",
-      "source": "Federal Register",
-      "c": 1
+      "type": "Duyuru",
+      "source": "Village of Ridgewood",
+      "scope": "county",
+      "counties": [
+        "Bergen"
+      ],
+      "c": 0
     },
     {
       "id": "https://www.njeda.gov/governor-sherrill-launches-new-jersey-means-business-economic-development-strategy-to-boost-the-states-business-competitiveness-grow-the-economy-and-create-quality-jobs/?utm_source=rss&utm_medium=rss&utm_campaign=governor-sherrill-launches-new-jersey-means-business-economic-development-strategy-to-boost-the-states-business-competitiveness-grow-the-economy-and-create-quality-jobs",
       "title": "Governor Sherrill Launches “New Jersey Means Business” Economic Development Strategy to Boost the State’s Business Competitiveness, Grow the Economy, and Create Quality Jobs",
-      "desc": "",
+      "desc": "TRENTON – Governor Mikie Sherrill today signed Executive Order No. 28, establishing the New Jersey Means Business Economic Development Strategy, a coordinated, whole-of-government effort to strengthen New Jersey’s economic competitiveness and business friendliness, attract investment, support existing employers, and cr",
       "url": "https://www.njeda.gov/governor-sherrill-launches-new-jersey-means-business-economic-development-strategy-to-boost-the-states-business-competitiveness-grow-the-economy-and-create-quality-jobs/?utm_source=rss&utm_medium=rss&utm_campaign=governor-sherrill-launches-new-jersey-means-business-economic-development-strategy-to-boost-the-states-business-competitiveness-grow-the-economy-and-create-quality-jobs",
       "date": "2026-11-10",
-      "source": "NJEDA",
       "type": "Duyuru",
+      "source": "NJEDA",
+      "scope": "state",
+      "counties": [],
       "c": 2
+    },
+    {
+      "id": "https://ucnj.org/press-releases/public-info/2026/11/10/train-enthusiasts-invited-to-explore-union-countys-rich-locomotive-history-at-annual-model-train-show-nov-27-dec-13/",
+      "title": "Train Enthusiasts Invited to Explore Union County’s Rich Locomotive History At Annual Model Train Show, Nov. 27–Dec. 13",
+      "desc": "Please note corrected dates The Union County Board of County Commissioners is pleased to announce the return of Union County’s Model Train Show and Open House this holiday season. For three consecutive weekends, from Friday, November 27th to Sunday, December 13th, this family-friendly event welcomes visitors and train",
+      "url": "https://ucnj.org/press-releases/public-info/2026/11/10/train-enthusiasts-invited-to-explore-union-countys-rich-locomotive-history-at-annual-model-train-show-nov-27-dec-13/",
+      "date": "2026-11-10",
+      "type": "Duyuru",
+      "source": "County of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://bergencountynj.gov/press-releases/bergen-county-to-host-first-ever-veterans-of-the-year-assembly/",
+      "title": "BERGEN COUNTY TO HOST FIRST-EVER VETERANS OF THE YEAR ASSEMBLY",
+      "desc": "On Friday, November 13, Bergen County Commissioner Chairman Steven A. Tanelli will host the County's first-ever Veterans of the Year Assembly at Bergen County Technical Schools' Teterboro Campus, bringing together local veterans and students for a special program honoring military service and continued community involv",
+      "url": "https://bergencountynj.gov/press-releases/bergen-county-to-host-first-ever-veterans-of-the-year-assembly/",
+      "date": "2026-11-10",
+      "type": "Duyuru",
+      "source": "Bergen County",
+      "scope": "county",
+      "counties": [
+        "Bergen"
+      ],
+      "c": 0
     },
     {
       "id": "2026-22936",
@@ -175,7 +2298,91 @@
       "effective": null,
       "deadline": "2026-12-10",
       "source": "Federal Register",
+      "scope": "federal",
+      "counties": [],
       "c": 1
+    },
+    {
+      "id": "2026-22812",
+      "title": "Medicare and Medicaid Programs; Cutting Administrative Requirements for Excellence in Patient Care",
+      "desc": "This proposed rule would reform Medicare and Medicaid regulations deemed obsolete or excessively burdensome on healthcare providers and suppliers, with the objective of reducing costs, enhancing flexibility in delivering innovative care, and streamlining existing regulations. This reform seeks to enable healthcare professionals to devote more resources to improving patient care by eliminating or minimizing requirements that impede quality patient care or that divert resources away from furnishing high quality patient care.",
+      "url": "https://www.federalregister.gov/documents/2026/11/10/2026-22812/medicare-and-medicaid-programs-cutting-administrative-requirements-for-excellence-in-patient-care",
+      "date": "2026-11-10",
+      "type": "Proposed Rule",
+      "effective": null,
+      "deadline": "2027-01-11",
+      "source": "Federal Register",
+      "scope": "federal",
+      "counties": [],
+      "c": 1
+    },
+    {
+      "id": "https://www.uniontownship.com/CivicAlerts.aspx?aid=2032",
+      "title": "Union Police Department accounces increased Traffic Enforcement",
+      "desc": "UPD stepped up traffic enforcement last month to boost road safety, resulting in a spike in tickets and arrests. This targeted crackdown on dangerous driving led to a 98% increase in summonses issued for six major traffic categories.",
+      "url": "https://www.uniontownship.com/CivicAlerts.aspx?aid=2032",
+      "date": "2026-11-09",
+      "type": "Duyuru",
+      "source": "Township of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.njeda.gov/notice-of-njeda-board-meeting-11-16-2026/?utm_source=rss&utm_medium=rss&utm_campaign=notice-of-njeda-board-meeting-11-16-2026",
+      "title": "NOTICE OF NJEDA BOARD MEETING – 11/16/2026",
+      "desc": "The New Jersey Economic Development Authority's next public Board Meeting will be held in person, via conference call, and via Microsoft Teams on Monday, November 16, 2026, at 10:00 am. The post NOTICE OF NJEDA BOARD MEETING – 11/16/2026 appeared first on NJEDA .",
+      "url": "https://www.njeda.gov/notice-of-njeda-board-meeting-11-16-2026/?utm_source=rss&utm_medium=rss&utm_campaign=notice-of-njeda-board-meeting-11-16-2026",
+      "date": "2026-11-09",
+      "type": "Duyuru",
+      "source": "NJEDA",
+      "scope": "state",
+      "counties": [],
+      "c": 2
+    },
+    {
+      "id": "https://www.newtontownhall.com/CivicAlerts.aspx?aid=1722",
+      "title": "SENIOR SOCIAL",
+      "desc": "",
+      "url": "https://www.newtontownhall.com/CivicAlerts.aspx?aid=1722",
+      "date": "2026-11-09",
+      "type": "Duyuru",
+      "source": "Town of Newton",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2749",
+      "title": "Summit Fire Department Offers Free Home Fire Safety Inspections",
+      "desc": "The program is open to all Summit residents and provides an opportunity to receive personalized safety guidance from a certified fire prevention official and ask questions about how to reduce fire risk in the home.",
+      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2749",
+      "date": "2026-11-09",
+      "type": "Duyuru",
+      "source": "City of Summit",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://ucnj.org/press-releases/public-info/2026/11/09/union-countys-final-scrap-metal-recycling-event-scheduled-for-november-21/",
+      "title": "Union County’s Final Scrap Metal Recycling Event Scheduled for November 21",
+      "desc": "The Union County Board of County Commissioners is pleased to announce the final scrap metal drop-off event of the 2026 season will take place on Saturday, November 21, 2026 from 9:00 a.m. to 12:00 p.m., rain or shine. The program is offered free of charge to all Union County residents. “As we prepare for the…",
+      "url": "https://ucnj.org/press-releases/public-info/2026/11/09/union-countys-final-scrap-metal-recycling-event-scheduled-for-november-21/",
+      "date": "2026-11-09",
+      "type": "Duyuru",
+      "source": "County of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
     },
     {
       "id": "2026-22743",
@@ -187,16 +2394,20 @@
       "effective": "2027-01-01",
       "deadline": null,
       "source": "Federal Register",
+      "scope": "federal",
+      "counties": [],
       "c": 1
     },
     {
-      "id": "https://www.njeda.gov/notice-of-njeda-board-meeting-11-16-2026/?utm_source=rss&utm_medium=rss&utm_campaign=notice-of-njeda-board-meeting-11-16-2026",
-      "title": "NOTICE OF NJEDA BOARD MEETING – 11/16/2026",
-      "desc": "",
-      "url": "https://www.njeda.gov/notice-of-njeda-board-meeting-11-16-2026/?utm_source=rss&utm_medium=rss&utm_campaign=notice-of-njeda-board-meeting-11-16-2026",
-      "date": "2026-11-09",
-      "source": "NJEDA",
+      "id": "https://www.njeda.gov/notice-of-csit-board-meeting-11-13-2026-virtual-only/?utm_source=rss&utm_medium=rss&utm_campaign=notice-of-csit-board-meeting-11-13-2026-virtual-only",
+      "title": "NOTICE OF CSIT BOARD MEETING – 11/13/2026 – VIRTUAL ONLY",
+      "desc": "A meeting of the Commission of Science, Innovation and Technology (CSIT) Board has been scheduled for Friday, November 13, 2026, at 10:00 am. The post NOTICE OF CSIT BOARD MEETING – 11/13/2026 – VIRTUAL ONLY appeared first on NJEDA .",
+      "url": "https://www.njeda.gov/notice-of-csit-board-meeting-11-13-2026-virtual-only/?utm_source=rss&utm_medium=rss&utm_campaign=notice-of-csit-board-meeting-11-13-2026-virtual-only",
+      "date": "2026-11-06",
       "type": "Duyuru",
+      "source": "NJEDA",
+      "scope": "state",
+      "counties": [],
       "c": 2
     },
     {
@@ -209,27 +2420,77 @@
       "effective": "2027-01-05",
       "deadline": null,
       "source": "Federal Register",
+      "scope": "federal",
+      "counties": [],
       "c": 3
-    },
-    {
-      "id": "https://www.njeda.gov/notice-of-csit-board-meeting-11-13-2026-virtual-only/?utm_source=rss&utm_medium=rss&utm_campaign=notice-of-csit-board-meeting-11-13-2026-virtual-only",
-      "title": "NOTICE OF CSIT BOARD MEETING – 11/13/2026 – VIRTUAL ONLY",
-      "desc": "",
-      "url": "https://www.njeda.gov/notice-of-csit-board-meeting-11-13-2026-virtual-only/?utm_source=rss&utm_medium=rss&utm_campaign=notice-of-csit-board-meeting-11-13-2026-virtual-only",
-      "date": "2026-11-06",
-      "source": "NJEDA",
-      "type": "Duyuru",
-      "c": 2
     },
     {
       "id": "https://www.njeda.gov/notice-of-public-hearing-tefra-11/?utm_source=rss&utm_medium=rss&utm_campaign=notice-of-public-hearing-tefra-11",
       "title": "Notice of Public Hearing (TEFRA)",
-      "desc": "",
+      "desc": "NOTICE OF PUBLIC HEARING (TEFRA) (Posted November 5, 2026 at 10:00 AM) NEW JERSEY ECONOMIC DEVELOPMENT AUTHORITY NOTICE OF PUBLIC HEARING TEFRA NOTICE NEW JERSEY ECONOMIC DEVELOPMENT AUTHORITY NOTICE OF PUBLIC HEARING The New Jersey Economic Development Authority (the “Authority”) will hold a public hearing at its regu",
       "url": "https://www.njeda.gov/notice-of-public-hearing-tefra-11/?utm_source=rss&utm_medium=rss&utm_campaign=notice-of-public-hearing-tefra-11",
       "date": "2026-11-05",
-      "source": "NJEDA",
       "type": "Duyuru",
+      "source": "NJEDA",
+      "scope": "state",
+      "counties": [],
       "c": 2
+    },
+    {
+      "id": "https://bergencountynj.gov/press-releases/bergen-county-to-host-diwali-celebration/",
+      "title": "BERGEN COUNTY TO HOST DIWALI CELEBRATION",
+      "desc": "Bergen County Executive James J. Tedesco III and the Bergen County Board of Commissioners invite members of the public and media to attend the County's annual Diwali Celebration on Thursday, November 5, at 5:30 p.m. Diwali, known as the Festival of Lights, is one of the most significant holidays in Indian culture, symb",
+      "url": "https://bergencountynj.gov/press-releases/bergen-county-to-host-diwali-celebration/",
+      "date": "2026-11-05",
+      "type": "Duyuru",
+      "source": "Bergen County",
+      "scope": "county",
+      "counties": [
+        "Bergen"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://ucnj.org/press-releases/public-info/2026/11/04/union-county-2026-expungement-clinic/",
+      "title": "Union County 2026 Expungement Clinic",
+      "desc": "",
+      "url": "https://ucnj.org/press-releases/public-info/2026/11/04/union-county-2026-expungement-clinic/",
+      "date": "2026-11-04",
+      "type": "Duyuru",
+      "source": "County of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://ucnj.org/press-releases/public-info/2026/11/04/important-notice-regarding-ebt-services/",
+      "title": "Important Notice Regarding EBT Services",
+      "desc": "Union County is aware of the long lines and increased wait times at the Elizabeth Social Services office due to a State system error. We understand how frustrating this situation is, especially for residents who rely on these benefits to meet their everyday needs. Our staff is working as quickly as possible to assist e",
+      "url": "https://ucnj.org/press-releases/public-info/2026/11/04/important-notice-regarding-ebt-services/",
+      "date": "2026-11-04",
+      "type": "Duyuru",
+      "source": "County of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://ucnj.org/press-releases/public-info/2026/11/03/today-is-election-day-polls-are-open-until-800-pm/",
+      "title": "November 3, 2026 General Election Unofficial Results",
+      "desc": "",
+      "url": "https://ucnj.org/press-releases/public-info/2026/11/03/today-is-election-day-polls-are-open-until-800-pm/",
+      "date": "2026-11-03",
+      "type": "Duyuru",
+      "source": "County of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
     },
     {
       "id": "2026-22381",
@@ -241,16 +2502,88 @@
       "effective": "2027-01-04",
       "deadline": null,
       "source": "Federal Register",
+      "scope": "federal",
+      "counties": [],
       "c": 1
+    },
+    {
+      "id": "https://ucnj.org/press-releases/public-info/2026/11/02/union-county-kicks-off-the-holiday-season-at-warinanco-with-celebrate-the-season-on-december-6/",
+      "title": "Union County Kicks Off the Holiday Season at Warinanco With “Celebrate the Season” on December 6",
+      "desc": "The Union County Board of County Commissioners, along with the Union County Department of Parks and Recreation, invites residents to enjoy ice skating, hot chocolate and a visit with Santa Claus at “Celebrate the Season,” the County’s annual holiday celebration at Warinanco Sports Center on Sunday, December 6. “Celebra",
+      "url": "https://ucnj.org/press-releases/public-info/2026/11/02/union-county-kicks-off-the-holiday-season-at-warinanco-with-celebrate-the-season-on-december-6/",
+      "date": "2026-11-02",
+      "type": "Duyuru",
+      "source": "County of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://ucnj.org/press-releases/public-info/2026/11/02/give-your-halloween-pumpkins-a-second-life-with-union-countys-pumpkin-recycling-program/",
+      "title": "Give Your Halloween Pumpkins a Second Life With Union County’s Pumpkin Recycling Program",
+      "desc": "The Union County Board of County Commissioners, in coordination with the Union County Bureau of Recycling and Planning, is encouraging all Union County residents to join in and make this traditionally orange holiday season a little greener! Union County residents can recycle their Jack o’ Lanterns after Halloween by pa",
+      "url": "https://ucnj.org/press-releases/public-info/2026/11/02/give-your-halloween-pumpkins-a-second-life-with-union-countys-pumpkin-recycling-program/",
+      "date": "2026-11-02",
+      "type": "Duyuru",
+      "source": "County of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
     },
     {
       "id": "https://www.njeda.gov/njeda-cafe-program-will-support-renovations-to-lucy-the-elephant/?utm_source=rss&utm_medium=rss&utm_campaign=njeda-cafe-program-will-support-renovations-to-lucy-the-elephant",
       "title": "NJEDA CAFE Program Will Support Renovations to Lucy the Elephant",
-      "desc": "",
+      "desc": "TRENTON, N.J. (October 30, 2026) – Recently, the New Jersey Economic Development Authority (NJEDA) Board approved a Cultural Arts Facilities Expansion (CAFE) Program award to support Lucy the Elephant in Margate City. The post NJEDA CAFE Program Will Support Renovations to Lucy the Elephant appeared first on NJEDA .",
       "url": "https://www.njeda.gov/njeda-cafe-program-will-support-renovations-to-lucy-the-elephant/?utm_source=rss&utm_medium=rss&utm_campaign=njeda-cafe-program-will-support-renovations-to-lucy-the-elephant",
       "date": "2026-10-30",
-      "source": "NJEDA",
       "type": "Duyuru",
+      "source": "NJEDA",
+      "scope": "state",
+      "counties": [],
+      "c": 2
+    },
+    {
+      "id": "https://www.hcnj.us/blog/2026/10/27/hudson-county-executive-craig-guy-brings-vision-zero-to-life-through-community-led-street-safety-demonstration-project/",
+      "title": "Hudson County Executive Craig Guy Brings Vision Zero to Life Through Community-Led Street Safety Demonstration Project",
+      "desc": "FOR IMMEDIATE RELEASE: October 27, 2026 CONTACT: Karina Diaz, Hudson County Executive’s Office PHONE: 201-795-6200 Residents joined County Executive Guy, Mayor Doyle, the Town of Kearny and local partners to […] The post Hudson County Executive Craig Guy Brings Vision Zero to Life Through Community-Led Street Safety De",
+      "url": "https://www.hcnj.us/blog/2026/10/27/hudson-county-executive-craig-guy-brings-vision-zero-to-life-through-community-led-street-safety-demonstration-project/",
+      "date": "2026-10-27",
+      "type": "Duyuru",
+      "source": "Hudson County",
+      "scope": "county",
+      "counties": [
+        "Hudson"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://ucnj.org/press-releases/public-info/2026/10/27/union-county-invites-residents-to-celebrate-diwali-on-november-14/",
+      "title": "Union County Invites Residents to Celebrate Diwali on November 14",
+      "desc": "The Union County Board of County Commissioners invites residents to celebrate Diwali on Saturday, November 14, 2026, at 2:00 p.m. at Hamilton Stage, located at 360 Hamilton Street in Rahway. This free event will bring the community together for an afternoon of cultural traditions, entertainment, and celebration, welcom",
+      "url": "https://ucnj.org/press-releases/public-info/2026/10/27/union-county-invites-residents-to-celebrate-diwali-on-november-14/",
+      "date": "2026-10-27",
+      "type": "Duyuru",
+      "source": "County of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.njeda.gov/njeda-approves-next-new-jersey-manufacturing-award-to-support-amneal-pharmaceuticals-new-jersey-expansion/?utm_source=rss&utm_medium=rss&utm_campaign=njeda-approves-next-new-jersey-manufacturing-award-to-support-amneal-pharmaceuticals-new-jersey-expansion",
+      "title": "NJEDA Approves Next New Jersey Manufacturing Award to Support Amneal Pharmaceuticals’ New Jersey Expansion",
+      "desc": "TRENTON, N.J. (October 26, 2026) – The New Jersey Economic Development Authority (NJEDA) Board recently approved approximately $60 million in tax credits under the Next New Jersey Manufacturing Program to support a planned manufacturing expansion by Amneal Pharmaceuticals, a global biopharmaceutical company focused on",
+      "url": "https://www.njeda.gov/njeda-approves-next-new-jersey-manufacturing-award-to-support-amneal-pharmaceuticals-new-jersey-expansion/?utm_source=rss&utm_medium=rss&utm_campaign=njeda-approves-next-new-jersey-manufacturing-award-to-support-amneal-pharmaceuticals-new-jersey-expansion",
+      "date": "2026-10-26",
+      "type": "Duyuru",
+      "source": "NJEDA",
+      "scope": "state",
+      "counties": [],
       "c": 2
     },
     {
@@ -266,34 +2599,154 @@
       "source": "Federal Register"
     },
     {
-      "id": "https://www.njeda.gov/njeda-approves-next-new-jersey-manufacturing-award-to-support-amneal-pharmaceuticals-new-jersey-expansion/?utm_source=rss&utm_medium=rss&utm_campaign=njeda-approves-next-new-jersey-manufacturing-award-to-support-amneal-pharmaceuticals-new-jersey-expansion",
-      "title": "NJEDA Approves Next New Jersey Manufacturing Award to Support Amneal Pharmaceuticals’ New Jersey Expansion",
-      "desc": "",
-      "url": "https://www.njeda.gov/njeda-approves-next-new-jersey-manufacturing-award-to-support-amneal-pharmaceuticals-new-jersey-expansion/?utm_source=rss&utm_medium=rss&utm_campaign=njeda-approves-next-new-jersey-manufacturing-award-to-support-amneal-pharmaceuticals-new-jersey-expansion",
-      "date": "2026-10-26",
-      "source": "NJEDA",
+      "id": "https://www.njeda.gov/njeda-aspire-program-advances-affordable-residential-projects-in-newark/?utm_source=rss&utm_medium=rss&utm_campaign=njeda-aspire-program-advances-affordable-residential-projects-in-newark",
+      "title": "NJEDA Aspire Program Advances Affordable Residential Projects in Newark",
+      "desc": "TRENTON, N.J. (October 23, 2026) – Yesterday, the New Jersey Economic Development Authority (NJEDA) Board approved three awards under the Aspire Program to support affordable residential development projects in Newark. The post NJEDA Aspire Program Advances Affordable Residential Projects in Newark appeared first on NJ",
+      "url": "https://www.njeda.gov/njeda-aspire-program-advances-affordable-residential-projects-in-newark/?utm_source=rss&utm_medium=rss&utm_campaign=njeda-aspire-program-advances-affordable-residential-projects-in-newark",
+      "date": "2026-10-23",
       "type": "Duyuru",
+      "source": "NJEDA",
+      "scope": "state",
+      "counties": [],
       "c": 2
     },
     {
-      "id": "https://www.njeda.gov/njeda-aspire-program-advances-affordable-residential-projects-in-newark/?utm_source=rss&utm_medium=rss&utm_campaign=njeda-aspire-program-advances-affordable-residential-projects-in-newark",
-      "title": "NJEDA Aspire Program Advances Affordable Residential Projects in Newark",
-      "desc": "",
-      "url": "https://www.njeda.gov/njeda-aspire-program-advances-affordable-residential-projects-in-newark/?utm_source=rss&utm_medium=rss&utm_campaign=njeda-aspire-program-advances-affordable-residential-projects-in-newark",
+      "id": "https://ucnj.org/press-releases/public-info/2026/10/23/union-county-board-of-elections-reminds-residents-early-voting-starts-tomorrow-october-24/",
+      "title": "Union County Board Of Elections Reminds Residents Early Voting Starts Tomorrow, October 24",
+      "desc": "The Union County Board of Elections reminds voters that early voting for the upcoming General Election begins tomorrow, October 24, 2026 through November 1, 2026. Election Day is Tuesday, November 3, 2026. Voters can vote in person during Early Voting, in person on Election Day, or via Mail-In Ballot. There are 10 loca",
+      "url": "https://ucnj.org/press-releases/public-info/2026/10/23/union-county-board-of-elections-reminds-residents-early-voting-starts-tomorrow-october-24/",
       "date": "2026-10-23",
-      "source": "NJEDA",
       "type": "Duyuru",
-      "c": 2
+      "source": "County of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://ucnj.org/press-releases/public-info/2026/10/22/union-countys-senior-asl-program-coming-to-local-libraries-this-november/",
+      "title": "Union County’s Senior ASK Program coming to Local Libraries this November",
+      "desc": "The Union County Board of County Commissioners invites seniors and caregivers to attend the upcoming Aging Services Kiosk (ASK) events this November to explore the wide range of senior programs and resources available. These events allow attendees to meet face-to-face with experienced professionals who can provide expe",
+      "url": "https://ucnj.org/press-releases/public-info/2026/10/22/union-countys-senior-asl-program-coming-to-local-libraries-this-november/",
+      "date": "2026-10-22",
+      "type": "Duyuru",
+      "source": "County of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://bergencountynj.gov/press-releases/free-golf-for-bergen-veterans-service-members-in-honor-of-veterans-day-3/",
+      "title": "FREE GOLF FOR BERGEN VETERANS & SERVICE MEMBERS IN HONOR OF VETERANS DAY",
+      "desc": "Bergen County Executive Jim Tedesco, the Board of County Commissioners, the County Parks Department, and the County’s Division of Veteran Services announce that all Bergen County veterans and active-duty service members can enjoy a free round of golf at any of the County’s six golf courses from Monday, November 9th to",
+      "url": "https://bergencountynj.gov/press-releases/free-golf-for-bergen-veterans-service-members-in-honor-of-veterans-day-3/",
+      "date": "2026-10-20",
+      "type": "Duyuru",
+      "source": "Bergen County",
+      "scope": "county",
+      "counties": [
+        "Bergen"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://bergencountynj.gov/press-releases/16th-annual-cider-barn-band-bluegrass-show-at-wortendyke-barn/",
+      "title": "16th ANNUAL CIDER BARN BAND BLUEGRASS SHOW AT WORTENDYKE BARN",
+      "desc": "Bergen County Executive Jim Tedesco, III and the Board of Commissioners invite the public to the final Music at the Barn concert for the 2026 season on Sunday, October 25, from 1pm– 3:30pm at the Wortendyke Barn Museum, a County Historic Site (13 Pascack Rd, Park Ridge, NJ).",
+      "url": "https://bergencountynj.gov/press-releases/16th-annual-cider-barn-band-bluegrass-show-at-wortendyke-barn/",
+      "date": "2026-10-20",
+      "type": "Duyuru",
+      "source": "Bergen County",
+      "scope": "county",
+      "counties": [
+        "Bergen"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.hcnj.us/blog/2026/10/19/hudson-county-celebrates-halloween-with-free-fall-festival-for-families/",
+      "title": "Hudson County Celebrates Halloween with Free Fall Festival for Families",
+      "desc": "FOR IMMEDIATE RELEASE: October 19, 2026 CONTACT: Karina Diaz, Hudson County Executive’s Office PHONE: 201-795-6200 Hudson County Celebrates Halloween with Free Fall Festival for Families County Executive Craig Guy invites […] The post Hudson County Celebrates Halloween with Free Fall Festival for Families appeared firs",
+      "url": "https://www.hcnj.us/blog/2026/10/19/hudson-county-celebrates-halloween-with-free-fall-festival-for-families/",
+      "date": "2026-10-19",
+      "type": "Duyuru",
+      "source": "Hudson County",
+      "scope": "county",
+      "counties": [
+        "Hudson"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://ucnj.org/press-releases/public-info/2026/10/19/social-60-is-back-union-county-brings-back-popular-restaurant-voucher-program-for-the-holiday-season/",
+      "title": "Social 60+ Is Back! Union County Brings Back Popular Restaurant Voucher Program for the Holiday Season",
+      "desc": "Good food, great company and a reason to get together! The Union County Board of County Commissioners is excited to announce the return of Social 60+, the County’s restaurant voucher program for residents age 60 and older. Returning for a special holiday edition through the end of 2026, the program offers older adults",
+      "url": "https://ucnj.org/press-releases/public-info/2026/10/19/social-60-is-back-union-county-brings-back-popular-restaurant-voucher-program-for-the-holiday-season/",
+      "date": "2026-10-19",
+      "type": "Duyuru",
+      "source": "County of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://ucnj.org/press-releases/public-info/2026/10/19/discover-something-extraordinary-at-the-mineral-gem-jewelry-show/",
+      "title": "Discover something extraordinary at the Mineral, Gem & Jewelry Show",
+      "desc": "Join the Union County Board of County Commissioners at Trailside Nature & Science Center on Saturday, November 7 and Sunday, November 8, from 10:00 a.m. to 4:00 p.m. for a fascinating showcase of rocks, minerals, fossils, gemstones and jewelry from around the world. More than 15 vendors will feature everything from chi",
+      "url": "https://ucnj.org/press-releases/public-info/2026/10/19/discover-something-extraordinary-at-the-mineral-gem-jewelry-show/",
+      "date": "2026-10-19",
+      "type": "Duyuru",
+      "source": "County of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
     },
     {
       "id": "https://www.njeda.gov/njeda-invests-16-5m-to-support-8-innovative-nj-startups/?utm_source=rss&utm_medium=rss&utm_campaign=njeda-invests-16-5m-to-support-8-innovative-nj-startups",
       "title": "NJEDA Invests $16.5M to Support 8 Innovative NJ Startups",
-      "desc": "",
+      "desc": "TRENTON, N.J. (October 16, 2026) – Since February, the New Jersey Economic Development Authority (NJEDA) approved a total of $16.5 million to support eight cutting-edge businesses through the New Jersey Innovation Evergreen Fund (NJIEF). The post NJEDA Invests $16.5M to Support 8 Innovative NJ Startups appeared first o",
       "url": "https://www.njeda.gov/njeda-invests-16-5m-to-support-8-innovative-nj-startups/?utm_source=rss&utm_medium=rss&utm_campaign=njeda-invests-16-5m-to-support-8-innovative-nj-startups",
       "date": "2026-10-16",
-      "source": "NJEDA",
       "type": "Duyuru",
+      "source": "NJEDA",
+      "scope": "state",
+      "counties": [],
       "c": 2
+    },
+    {
+      "id": "https://ucnj.org/press-releases/public-info/2026/10/15/union-county-awards-nearly-24000-to-support-local-history-projects-celebrating-americas-250th-anniversary/",
+      "title": "Union County Awards Nearly $24,000 to Support Local History Projects Celebrating America’s 250th Anniversary",
+      "desc": "The Union County Board of County Commissioners, through the Office of Cultural and Heritage Affairs, is awarding nearly $24,000 in special project grants to 26 historic sites and organizations to support programs and projects commemorating the nation’s 250th anniversary. Established as part of Commissioner Chairman Jos",
+      "url": "https://ucnj.org/press-releases/public-info/2026/10/15/union-county-awards-nearly-24000-to-support-local-history-projects-celebrating-americas-250th-anniversary/",
+      "date": "2026-10-15",
+      "type": "Duyuru",
+      "source": "County of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://ucnj.org/press-releases/public-info/2026/10/15/ben-franklin-and-colonial-soldiers-will-visit-the-deserted-village-during-union-countys-four-centuries-in-a-weekend-event-october-17th-18th/",
+      "title": "Ben Franklin and Colonial Soldiers Will Visit the Deserted Village During Union County’s “Four Centuries in a Weekend” Event, October 17th & 18th",
+      "desc": "The Union County Board of County Commissioners announces that the Deserted Village of Feltville will once again host an annual open house featuring old-fashioned children’s games, apple cider pressing, an archaeological activity, and guided tours as part of Union County’s Four Centuries in a Weekend event this Saturday",
+      "url": "https://ucnj.org/press-releases/public-info/2026/10/15/ben-franklin-and-colonial-soldiers-will-visit-the-deserted-village-during-union-countys-four-centuries-in-a-weekend-event-october-17th-18th/",
+      "date": "2026-10-15",
+      "type": "Duyuru",
+      "source": "County of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
     },
     {
       "id": "2026-21056",
@@ -305,7 +2758,51 @@
       "effective": null,
       "deadline": "2026-11-30",
       "source": "Federal Register",
+      "scope": "federal",
+      "counties": [],
       "c": 2
+    },
+    {
+      "id": "https://www.hcnj.us/blog/2026/10/14/icymi-hudson-county-celebrates-local-sports-legends-at-2026-sports-hall-of-fame-induction-ceremony/",
+      "title": "Hudson County Celebrates Local Sports Legends at 2026 Sports Hall of Fame Induction Ceremony",
+      "desc": "FOR IMMEDIATE RELEASE: October 14, 2026 CONTACT: Karina Diaz, Hudson County Executive’s Office PHONE: 201-795-6200 The induction ceremony included a celebration of six decades of Hudson County Little League history, […] The post Hudson County Celebrates Local Sports Legends at 2026 Sports Hall of Fame Induction Ceremon",
+      "url": "https://www.hcnj.us/blog/2026/10/14/icymi-hudson-county-celebrates-local-sports-legends-at-2026-sports-hall-of-fame-induction-ceremony/",
+      "date": "2026-10-14",
+      "type": "Duyuru",
+      "source": "Hudson County",
+      "scope": "county",
+      "counties": [
+        "Hudson"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://ucnj.org/press-releases/public-info/2026/10/14/discover-union-countys-revolutionary-stories-during-four-centuries-in-a-weekend-this-weekend-october-17-18/",
+      "title": "Discover Union County’s Revolutionary Stories During Four Centuries in a Weekend, This Weekend, October 17–18",
+      "desc": "The Union County Board of County Commissioners invites residents and visitors to explore the people, places and stories that shaped our communities during Four Centuries in a Weekend on Saturday, October 17, and Sunday, October 18, 2026. This popular annual tradition brings history to life at sites throughout Union Cou",
+      "url": "https://ucnj.org/press-releases/public-info/2026/10/14/discover-union-countys-revolutionary-stories-during-four-centuries-in-a-weekend-this-weekend-october-17-18/",
+      "date": "2026-10-14",
+      "type": "Duyuru",
+      "source": "County of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.hcnj.us/blog/2026/10/08/hudson-county-executive-craig-guy-hosts-affordable-housing-roundtable-with-senator-andy-kim-and-congressman-rob-menendez/",
+      "title": "Hudson County Executive Craig Guy Hosts Affordable Housing Roundtable with Senator Andy Kim and Congressman Rob Menendez",
+      "desc": "FOR IMMEDIATE RELEASE: October 8, 2026 CONTACT: Karina Diaz, Hudson County Executive’s Office PHONE: 201-795-6200 JERSEY CITY, NJ - On Wednesday, Hudson County Executive Craig Guy hosted an affordable housing roundtable […] The post Hudson County Executive Craig Guy Hosts Affordable Housing Roundtable with Senator Andy",
+      "url": "https://www.hcnj.us/blog/2026/10/08/hudson-county-executive-craig-guy-hosts-affordable-housing-roundtable-with-senator-andy-kim-and-congressman-rob-menendez/",
+      "date": "2026-10-08",
+      "type": "Duyuru",
+      "source": "Hudson County",
+      "scope": "county",
+      "counties": [
+        "Hudson"
+      ],
+      "c": 1
     },
     {
       "id": "2026-20277",
@@ -317,7 +2814,51 @@
       "effective": null,
       "deadline": "2026-12-01",
       "source": "Federal Register",
+      "scope": "federal",
+      "counties": [],
       "c": 2
+    },
+    {
+      "id": "https://www.hcnj.us/blog/2026/09/30/hudson-county-joins-bayonne-hoboken-jersey-city-kearny-and-union-city-in-filing-superior-court-lawsuit-against-heliport-operator/",
+      "title": "Hudson County Joins Bayonne, Hoboken, Jersey City, Kearny, and Union City in Filing Superior Court Lawsuit Against Heliport Operator",
+      "desc": "FOR IMMEDIATE RELEASE: September 29, 2026 CONTACT: Karina Diaz, Hudson County Executive’s Office PHONE: 201-795-6200 Jersey City, NJ – Today, Hudson County Executive Craig Guy applauded the Town of Kearny’s […] The post Hudson County Joins Bayonne, Hoboken, Jersey City, Kearny, and Union City in Filing Superior Court L",
+      "url": "https://www.hcnj.us/blog/2026/09/30/hudson-county-joins-bayonne-hoboken-jersey-city-kearny-and-union-city-in-filing-superior-court-lawsuit-against-heliport-operator/",
+      "date": "2026-09-30",
+      "type": "Duyuru",
+      "source": "Hudson County",
+      "scope": "county",
+      "counties": [
+        "Hudson"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.hcnj.us/blog/2026/09/22/hudson-county-executive-craig-guy-announces-appointment-of-desiree-grace-to-lead-countys-first-ever-office-of-inspector-general/",
+      "title": "Hudson County Executive Craig Guy Announces Appointment of Desiree Grace to Lead County’s First-Ever Office of Inspector General",
+      "desc": "FOR IMMEDIATE RELEASE: September 22, 2026 CONTACT: Karina Diaz, Hudson County Executive’s Office PHONE: 201-795-6200 Jersey City, NJ - Today, Hudson County Executive Craig Guy appointed Desiree Grace, Esq. to lead […] The post Hudson County Executive Craig Guy Announces Appointment of Desiree Grace to Lead County’s Fir",
+      "url": "https://www.hcnj.us/blog/2026/09/22/hudson-county-executive-craig-guy-announces-appointment-of-desiree-grace-to-lead-countys-first-ever-office-of-inspector-general/",
+      "date": "2026-09-22",
+      "type": "Duyuru",
+      "source": "Hudson County",
+      "scope": "county",
+      "counties": [
+        "Hudson"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.hcnj.us/blog/2026/09/16/hudson-county-executive-craig-guy-encourages-hudson-county-residents-to-register-for-saturdays-5th-annual-strides-for-safety-5k/",
+      "title": "Hudson County Executive Craig Guy Encourages Hudson County Residents to Register for Saturday’s 5th Annual Strides for Safety 5K",
+      "desc": "FOR IMMEDIATE RELEASE: September 16, 2026 CONTACT: Karina Diaz, Hudson County Executive’s Office PHONE: 201-795-6200 Annual race against gun violence returns this Saturday with Free Kids Fun Run and Waived […] The post Hudson County Executive Craig Guy Encourages Hudson County Residents to Register for Saturday’s 5th A",
+      "url": "https://www.hcnj.us/blog/2026/09/16/hudson-county-executive-craig-guy-encourages-hudson-county-residents-to-register-for-saturdays-5th-annual-strides-for-safety-5k/",
+      "date": "2026-09-16",
+      "type": "Duyuru",
+      "source": "Hudson County",
+      "scope": "county",
+      "counties": [
+        "Hudson"
+      ],
+      "c": 0
     }
   ]
 }

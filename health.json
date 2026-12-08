@@ -1,0 +1,141 @@
+{
+  "checked_at": "2026-12-08T11:54:34.315933+00:00",
+  "last_successful_update": "2026-12-08T11:54:31.572978+00:00",
+  "status": "degraded",
+  "active_sources": 22,
+  "sources": {
+    "Bergen County": {
+      "ok": true,
+      "count": 10
+    },
+    "Borough of Madison": {
+      "ok": true,
+      "count": 4
+    },
+    "Borough of Paramus": {
+      "ok": true,
+      "count": 2
+    },
+    "City of Clifton": {
+      "ok": true,
+      "count": 2
+    },
+    "City of Englewood": {
+      "ok": true,
+      "count": 2
+    },
+    "City of Newark": {
+      "ok": true,
+      "count": 8
+    },
+    "City of Passaic": {
+      "ok": true,
+      "count": 4
+    },
+    "City of Summit": {
+      "ok": true,
+      "count": 7
+    },
+    "Consumer Financial Protection Bureau": {
+      "ok": false,
+      "count": 0,
+      "reason": "Son kontrolde kaynağa erişilemedi veya veri geçersiz."
+    },
+    "County of Union": {
+      "ok": true,
+      "count": 25
+    },
+    "Essex County": {
+      "ok": true,
+      "count": 10
+    },
+    "Federal Register": {
+      "ok": true,
+      "count": 13
+    },
+    "Federal Trade Commission": {
+      "ok": false,
+      "count": 0,
+      "reason": "Son kontrolde kaynağa erişilemedi veya veri geçersiz."
+    },
+    "Hudson County": {
+      "ok": true,
+      "count": 10
+    },
+    "Morris Township": {
+      "ok": true,
+      "count": 11
+    },
+    "NJ Office of the Attorney General": {
+      "ok": true,
+      "count": 10
+    },
+    "NJEDA": {
+      "ok": true,
+      "count": 10
+    },
+    "Sparta Township": {
+      "ok": true,
+      "count": 4
+    },
+    "Sussex County": {
+      "ok": true,
+      "count": 18
+    },
+    "Town of Hackettstown": {
+      "ok": true,
+      "count": 6
+    },
+    "Town of Newton": {
+      "ok": true,
+      "count": 5
+    },
+    "Township of Union": {
+      "ok": true,
+      "count": 10
+    },
+    "Township of West Orange": {
+      "ok": true,
+      "count": 13
+    },
+    "U.S. Department of Labor": {
+      "ok": false,
+      "count": 0,
+      "reason": "Son kontrolde kaynağa erişilemedi veya veri geçersiz."
+    },
+    "Village of Ridgewood": {
+      "ok": true,
+      "count": 3
+    }
+  },
+  "checks": {
+    "data_integrity": {
+      "ok": true,
+      "label": "Duyuru verisi biçimi ve HTTPS bağlantıları"
+    },
+    "freshness": {
+      "ok": true,
+      "label": "Son geçerli veri 48 saatten yeni"
+    },
+    "payload_budget": {
+      "ok": true,
+      "label": "Dosya boyutu eşikleri"
+    },
+    "collection": {
+      "ok": true,
+      "label": "Son haber toplama girişimi"
+    },
+    "public_site": {
+      "ok": true,
+      "label": "Canlı sayfaya erişim"
+    },
+    "github_quota": {
+      "ok": null,
+      "label": "GitHub kota ölçümü bu panelde yok"
+    },
+    "netlify_quota": {
+      "ok": null,
+      "label": "Netlify kota ölçümü giriş gerektirir"
+    }
+  }
+}
