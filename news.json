@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T11:54:31.572978+00:00",
+  "updated": "2026-12-09T12:28:10.089793+00:00",
   "sources": {
     "housing assistance": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "small business grants": {
       "ok": true,
-      "count": 1
+      "count": 0
     },
     "apprenticeship": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "employment authorization": {
       "ok": true,
-      "count": 6
+      "count": 5
     },
     "adjustment of status": {
       "ok": true,
@@ -75,7 +75,7 @@
     },
     "Sparta Township": {
       "ok": true,
-      "count": 4
+      "count": 3
     },
     "City of Passaic": {
       "ok": true,
@@ -87,15 +87,15 @@
     },
     "City of Newark": {
       "ok": true,
-      "count": 8
+      "count": 9
     },
     "Township of West Orange": {
       "ok": true,
-      "count": 13
+      "count": 11
     },
     "Morris Township": {
       "ok": true,
-      "count": 11
+      "count": 13
     },
     "Borough of Madison": {
       "ok": true,
@@ -111,7 +111,7 @@
     },
     "Village of Ridgewood": {
       "ok": true,
-      "count": 3
+      "count": 2
     },
     "County of Union": {
       "ok": true,
@@ -119,7 +119,7 @@
     },
     "City of Summit": {
       "ok": true,
-      "count": 7
+      "count": 6
     },
     "Township of Union": {
       "ok": true,
@@ -170,7 +170,7 @@
     },
     "City of Newark": {
       "ok": true,
-      "count": 8,
+      "count": 9,
       "errors": 0
     },
     "City of Passaic": {
@@ -180,7 +180,7 @@
     },
     "City of Summit": {
       "ok": true,
-      "count": 7,
+      "count": 6,
       "errors": 0
     },
     "Consumer Financial Protection Bureau": {
@@ -215,7 +215,7 @@
     },
     "Morris Township": {
       "ok": true,
-      "count": 11,
+      "count": 13,
       "errors": 0
     },
     "NJ Office of the Attorney General": {
@@ -230,7 +230,7 @@
     },
     "Sparta Township": {
       "ok": true,
-      "count": 4,
+      "count": 3,
       "errors": 0
     },
     "Sussex County": {
@@ -255,7 +255,7 @@
     },
     "Township of West Orange": {
       "ok": true,
-      "count": 13,
+      "count": 11,
       "errors": 0
     },
     "U.S. Department of Labor": {
@@ -265,11 +265,109 @@
     },
     "Village of Ridgewood": {
       "ok": true,
-      "count": 3,
+      "count": 2,
       "errors": 0
     }
   },
   "items": [
+    {
+      "id": "https://www.westorange.org/CivicAlerts.aspx?aid=4645",
+      "title": "Leaf Collection Update for 12/9",
+      "desc": "Click Here for Details",
+      "url": "https://www.westorange.org/CivicAlerts.aspx?aid=4645",
+      "date": "2026-12-08",
+      "type": "Duyuru",
+      "source": "Township of West Orange",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.newtontownhall.com/CivicAlerts.aspx?aid=1747",
+      "title": "2027 SENIOR PROGRAMS - KNITTING CIRCLE & MAHJONG",
+      "desc": "",
+      "url": "https://www.newtontownhall.com/CivicAlerts.aspx?aid=1747",
+      "date": "2026-12-08",
+      "type": "Duyuru",
+      "source": "Town of Newton",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.newarknj.gov/CivicAlerts.aspx?aid=279",
+      "title": "CITY OF NEWARK AND UCC PARTNER TO HOST 6th ANNUAL ‘SHOP WITH A HERO’ HOLIDAY FOR 250 LOCAL YOUTH",
+      "desc": "Pre-selected children can spend up to $100 at local stores, joined by first responders, City Hall staff and community leaders; Event funded by local partners with festivities and giveaways",
+      "url": "https://www.newarknj.gov/CivicAlerts.aspx?aid=279",
+      "date": "2026-12-08",
+      "type": "Duyuru",
+      "source": "City of Newark",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.morristwp.com/CivicAlerts.aspx?aid=2123",
+      "title": "BID NO. QPA: 2026-03 SLUDGE HAULING SERVICES BUTTERWORTH & WOODLAND SEWAGE TREATMENT PLANT",
+      "desc": "SLUDGE HAULING SERVICES BUTTERWORTH & WOODLAND SEWAGE TREATMENT PLANT BID NO. QPA: 2026-03 DECEMBER 8, 2026",
+      "url": "https://www.morristwp.com/CivicAlerts.aspx?aid=2123",
+      "date": "2026-12-08",
+      "type": "Duyuru",
+      "source": "Morris Township",
+      "scope": "county",
+      "counties": [
+        "Morris"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.morristwp.com/CivicAlerts.aspx?aid=2122",
+      "title": "NOTICE OF ACTIONS TAKEN BY THE PLANNING BOARD - DECEMBER 7, 2026",
+      "desc": "PLEASE TAKE NOTICE that the Planning Board of the Township of Morris held its regular meeting on Monday, December 7, 2026, at 7:00 P.M. in the Municipal Building, 50 Woodland Avenue, Convent Station, New Jersey, and took the following action...",
+      "url": "https://www.morristwp.com/CivicAlerts.aspx?aid=2122",
+      "date": "2026-12-08",
+      "type": "Duyuru",
+      "source": "Morris Township",
+      "scope": "county",
+      "counties": [
+        "Morris"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://essexcountynj.org/notice-to-bidders-about-procurement-opportunities-december-8/",
+      "title": "Notice to Bidders About Procurement Opportunities (December 8)",
+      "desc": "Published on December 8, 2026",
+      "url": "https://essexcountynj.org/notice-to-bidders-about-procurement-opportunities-december-8/",
+      "date": "2026-12-08",
+      "type": "Duyuru",
+      "source": "Essex County",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://essexcountynj.org/essex-county-recreation-open-space-trust-fund-advisory-board-meeting-dec-15/",
+      "title": "Essex County Recreation & Open Space Trust Fund Advisory Board Meeting: Dec. 15",
+      "desc": "Published on December 8, 2026",
+      "url": "https://essexcountynj.org/essex-county-recreation-open-space-trust-fund-advisory-board-meeting-dec-15/",
+      "date": "2026-12-08",
+      "type": "Duyuru",
+      "source": "Essex County",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
     {
       "id": "https://www.spartanj.org/CivicAlerts.aspx?aid=239",
       "title": "Sparta Township Master Plan",
@@ -837,20 +935,6 @@
       "title": "West Orange Township Council Meeting",
       "desc": "Find Zoom and Agenda Links Here",
       "url": "https://www.westorange.org/CivicAlerts.aspx?aid=4667",
-      "date": "2026-12-01",
-      "type": "Duyuru",
-      "source": "Township of West Orange",
-      "scope": "county",
-      "counties": [
-        "Essex"
-      ],
-      "c": 0
-    },
-    {
-      "id": "https://www.westorange.org/CivicAlerts.aspx?aid=4645",
-      "title": "Leaf Collection Update for 12/2",
-      "desc": "Click Here for Details",
-      "url": "https://www.westorange.org/CivicAlerts.aspx?aid=4645",
       "date": "2026-12-01",
       "type": "Duyuru",
       "source": "Township of West Orange",

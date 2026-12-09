@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-08T11:54:34.315933+00:00",
-  "last_successful_update": "2026-12-08T11:54:31.572978+00:00",
+  "checked_at": "2026-12-09T12:28:13.479867+00:00",
+  "last_successful_update": "2026-12-09T12:28:10.089793+00:00",
   "status": "degraded",
   "active_sources": 22,
   "sources": {
@@ -26,7 +26,7 @@
     },
     "City of Newark": {
       "ok": true,
-      "count": 8
+      "count": 9
     },
     "City of Passaic": {
       "ok": true,
@@ -34,7 +34,7 @@
     },
     "City of Summit": {
       "ok": true,
-      "count": 7
+      "count": 6
     },
     "Consumer Financial Protection Bureau": {
       "ok": false,
@@ -64,7 +64,7 @@
     },
     "Morris Township": {
       "ok": true,
-      "count": 11
+      "count": 13
     },
     "NJ Office of the Attorney General": {
       "ok": true,
@@ -76,7 +76,7 @@
     },
     "Sparta Township": {
       "ok": true,
-      "count": 4
+      "count": 3
     },
     "Sussex County": {
       "ok": true,
@@ -96,7 +96,7 @@
     },
     "Township of West Orange": {
       "ok": true,
-      "count": 13
+      "count": 11
     },
     "U.S. Department of Labor": {
       "ok": false,
@@ -105,7 +105,7 @@
     },
     "Village of Ridgewood": {
       "ok": true,
-      "count": 3
+      "count": 2
     }
   },
   "checks": {
