@@ -3,7 +3,7 @@
   {"name":"NJ Office of the Attorney General","scope":"state","url":"https://www.njoag.gov/feed/","category":4},
   {"name":"U.S. Department of Labor","scope":"federal","url":"https://www.dol.gov/rss/releases.xml"},
   {"name":"Consumer Financial Protection Bureau","scope":"federal","url":"https://www.consumerfinance.gov/about-us/newsroom/feed/","category":4},
-  {"name":"Federal Trade Commission","scope":"federal","url":"https://www.ftc.gov/feeds/press-release.xml","category":4},
+  {"name":"Federal Trade Commission","scope":"federal","url":"https://www.ftc.gov/feeds/press-release.xml","fallback_url":"https://www.ftc.gov/feeds/press-release-consumer-protection.xml","category":4},
   {"name":"Sussex County","scope":"county","counties":["Sussex"],"url":"https://www.sussex.nj.us/RSSFeed.aspx?CID=All-newsflash.xml&ModID=1"},
   {"name":"Town of Newton","scope":"county","counties":["Sussex"],"url":"https://www.newtontownhall.com/RSSFeed.aspx?CID=All-newsflash.xml&ModID=1"},
   {"name":"Sparta Township","scope":"county","counties":["Sussex"],"url":"https://www.spartanj.org/RSSFeed.aspx?CID=All-newsflash.xml&ModID=1"},

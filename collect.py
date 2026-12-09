@@ -151,12 +151,25 @@ def rss(spec, cutoff, today, fetch=get):
         raise ValueError('No entries with a valid title, link and date')
     return sorted(result, key=lambda item: item['date'], reverse=True)[:MAX_PER_PUBLISHER]
 
+def rss_with_fallback(spec, cutoff, today, fetch=get):
+    try:
+        return rss(spec, cutoff, today, fetch), None
+    except urllib.error.HTTPError as exc:
+        fallback = spec.get('fallback_url')
+        # Do not switch endpoints on permission, quota, or transient errors.
+        if exc.code not in {404, 410} or not fallback:
+            raise
+        return rss({**spec, 'url': fallback}, cutoff, today, fetch), exc.code
+
+
 def registry():
     sources = json.loads(REGISTRY.read_text(encoding='utf-8'))
     names = set()
     for src in sources:
         if src['name'] in names or not https_url(src['url']) or src['scope'] not in {'county', 'state', 'federal'}:
             raise ValueError(f'Invalid source: {src["name"]}')
+        if 'fallback_url' in src and not https_url(src['fallback_url']):
+            raise ValueError(f'Invalid fallback URL: {src["name"]}')
         counties = set(src.get('counties', []))
         if counties - COUNTIES or bool(counties) != (src['scope'] == 'county'):
             raise ValueError(f'Invalid county assignment: {src["name"]}')
@@ -204,20 +217,28 @@ def collect(previous, sources, now, fetch=get, terms=TERMS):
     status = {}
     successes = []
     by_publisher = {}
+    def fetch_federal(term):
+        return federal(term, cutoff, fetch), None
+
     with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
-        jobs = [(term, 'Federal Register', None, pool.submit(federal, term, cutoff, fetch)) for term in terms]
-        jobs += [(src['name'], src['name'], src.get('category'), pool.submit(rss, src, cutoff, today, fetch)) for src in sources]
+        jobs = [(term, 'Federal Register', None, pool.submit(fetch_federal, term)) for term in terms]
+        jobs += [(src['name'], src['name'], src.get('category'), pool.submit(rss_with_fallback, src, cutoff, today, fetch)) for src in sources]
         for name, publisher, default, future in jobs:
             outcome = by_publisher.setdefault(publisher, {'ok': False, 'urls': set(), 'errors': 0})
             try:
                 rows = []
-                for item in future.result():
+                fetched, primary_error = future.result()
+                for item in fetched:
                     c = classify(item, default)
                     if c is not None and cutoff <= item.get('date', '') <= today:
                         rows.append({**item, 'c': c})
                 keys = {canonical_key(item) for item in rows}
                 successes.append(rows)
                 status[name] = {'ok': True, 'count': len(keys)}
+                if primary_error is not None:
+                    status[name].update(fallback=True, primary_status=primary_error)
+                    # The fallback is narrower; preserve notices from the impaired primary feed.
+                    outcome['errors'] += 1
                 outcome['ok'] = True
                 outcome['urls'].update(keys)
             except (ValueError, OSError, KeyError, TypeError, ET.ParseError, http.client.HTTPException) as exc:
