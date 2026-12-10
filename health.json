@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-09T12:28:13.479867+00:00",
-  "last_successful_update": "2026-12-09T12:28:10.089793+00:00",
+  "checked_at": "2026-12-10T12:28:49.306790+00:00",
+  "last_successful_update": "2026-12-10T12:28:46.013213+00:00",
   "status": "degraded",
   "active_sources": 22,
   "sources": {
@@ -14,7 +14,7 @@
     },
     "Borough of Paramus": {
       "ok": true,
-      "count": 2
+      "count": 3
     },
     "City of Clifton": {
       "ok": true,
@@ -80,11 +80,11 @@
     },
     "Sussex County": {
       "ok": true,
-      "count": 18
+      "count": 24
     },
     "Town of Hackettstown": {
       "ok": true,
-      "count": 6
+      "count": 7
     },
     "Town of Newton": {
       "ok": true,
@@ -92,7 +92,7 @@
     },
     "Township of Union": {
       "ok": true,
-      "count": 10
+      "count": 9
     },
     "Township of West Orange": {
       "ok": true,
