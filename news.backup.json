@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T12:28:10.089793+00:00",
+  "updated": "2026-12-10T12:28:46.013213+00:00",
   "sources": {
     "housing assistance": {
       "ok": true,
@@ -23,7 +23,7 @@
     },
     "income tax": {
       "ok": true,
-      "count": 4
+      "count": 3
     },
     "minimum wage": {
       "ok": true,
@@ -67,7 +67,7 @@
     },
     "Sussex County": {
       "ok": true,
-      "count": 18
+      "count": 24
     },
     "Town of Newton": {
       "ok": true,
@@ -103,7 +103,7 @@
     },
     "Borough of Paramus": {
       "ok": true,
-      "count": 2
+      "count": 3
     },
     "City of Englewood": {
       "ok": true,
@@ -123,11 +123,11 @@
     },
     "Township of Union": {
       "ok": true,
-      "count": 10
+      "count": 9
     },
     "Town of Hackettstown": {
       "ok": true,
-      "count": 6
+      "count": 7
     },
     "Bergen County": {
       "ok": true,
@@ -155,7 +155,7 @@
     },
     "Borough of Paramus": {
       "ok": true,
-      "count": 2,
+      "count": 3,
       "errors": 0
     },
     "City of Clifton": {
@@ -235,12 +235,12 @@
     },
     "Sussex County": {
       "ok": true,
-      "count": 18,
+      "count": 24,
       "errors": 0
     },
     "Town of Hackettstown": {
       "ok": true,
-      "count": 6,
+      "count": 7,
       "errors": 0
     },
     "Town of Newton": {
@@ -250,7 +250,7 @@
     },
     "Township of Union": {
       "ok": true,
-      "count": 10,
+      "count": 9,
       "errors": 0
     },
     "Township of West Orange": {
@@ -270,6 +270,186 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.westorange.org/CivicAlerts.aspx?aid=4675",
+      "title": "Virtual Planning Board Special Meeting 12/9 at 7PM",
+      "desc": "Click Here for Zoom & Agenda Details",
+      "url": "https://www.westorange.org/CivicAlerts.aspx?aid=4675",
+      "date": "2026-12-09",
+      "type": "Duyuru",
+      "source": "Township of West Orange",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.sussex.nj.us/DocumentCenter/View/4934/Notice-of-Andover-Twp-Recount-2026-PDF",
+      "title": "Andover Township 11/3/2026 General Election: Notice of Recount (Township Committee 3-YR Term)",
+      "desc": "The Board of Election Commissioners will meet on 12/14/2026, 9:00am at the Board of Elections office to conduct a court ordered recount of the Andover Township Committee 3-year term from the November 3, 2026 General Election. See full notice for details.",
+      "url": "https://www.sussex.nj.us/DocumentCenter/View/4934/Notice-of-Andover-Twp-Recount-2026-PDF",
+      "date": "2026-12-09",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.sussex.nj.us/DocumentCenter/View/4933/2027-Andover-Township-Special-Election-Public-Notice-PDF",
+      "title": "Andover Township 1/5/2027 Special Election: Notice of Special Election to Fill a Vacancy",
+      "desc": "A Special Election to fill a vacancy is to be held on Tuesday, January 5, 2027 between the hours of 6:00 am and 8:00 pm for the election of candidates for Andover Township Committee. Please see attached public notice for full details.",
+      "url": "https://www.sussex.nj.us/DocumentCenter/View/4933/2027-Andover-Township-Special-Election-Public-Notice-PDF",
+      "date": "2026-12-09",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.sussex.nj.us/DocumentCenter/View/4932/Challenge-and-Complaint-Procedures-Andover-Twp-Special-Election-2027-PDF-",
+      "title": "Andover Township 1/5/2027 Special Election: Notice of Challenge and Complaint Procedures",
+      "desc": "Public Notice To All Registered Voters in Andover Township: Challenge and Complaint Procedures for the January 5, 2027 Andover Township Special Election to fill a Vacancy. Please see attached public notice for full details.",
+      "url": "https://www.sussex.nj.us/DocumentCenter/View/4932/Challenge-and-Complaint-Procedures-Andover-Twp-Special-Election-2027-PDF-",
+      "date": "2026-12-09",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.sussex.nj.us/DocumentCenter/View/4931/Notice-of-Public-Test-Andover-Twp-Special-Election-2027-PDF",
+      "title": "Andover Township 1/5/2027 Special Election: Notice of Testing Open to Public",
+      "desc": "Public Test of the Electronic Voting Equipment to be used in the upcoming Andover Township Special Election will be held at 9:00am on Wednesday, December 30, 2026 at the Sussex County Board of Elections office. Please see attached notice for full details.",
+      "url": "https://www.sussex.nj.us/DocumentCenter/View/4931/Notice-of-Public-Test-Andover-Twp-Special-Election-2027-PDF",
+      "date": "2026-12-09",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.sussex.nj.us/DocumentCenter/View/4930/BCC-Reorganization-Meeting-Invitation-2027-PDF",
+      "title": "Board of County Commissioners Annual Reorganization Meeting 2027",
+      "desc": "The Sussex County Board of County Commissioners cordially invites you to attend its Annual Reorganization Meeting on Friday, January 4, 2027 3:00 p.m. at the Sussex County Historic Courthouse at 3 High Street, Newton, NJ.",
+      "url": "https://www.sussex.nj.us/DocumentCenter/View/4930/BCC-Reorganization-Meeting-Invitation-2027-PDF",
+      "date": "2026-12-09",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.sussex.nj.us/CivicAlerts.aspx?aid=308",
+      "title": "Commissioners Tour County Departments at the Wheatsworth Facility",
+      "desc": "Sussex County Deputy Commissioner Director Jack DeGroot and Commissioner Alan Henderson recently toured the County’s Wheatsworth facility, which houses the Division of Health, Office of Public Health Nursing, Transit, and Fleet Management.",
+      "url": "https://www.sussex.nj.us/CivicAlerts.aspx?aid=308",
+      "date": "2026-12-09",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.paramusborough.gov/CivicAlerts.aspx?aid=1160",
+      "title": "Coffee With A Cop & Santa",
+      "desc": "Paramus Police Department cordially invites our residents for a cup of coffee and conversation.",
+      "url": "https://www.paramusborough.gov/CivicAlerts.aspx?aid=1160",
+      "date": "2026-12-09",
+      "type": "Duyuru",
+      "source": "Borough of Paramus",
+      "scope": "county",
+      "counties": [
+        "Bergen"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.njeda.gov/notice-of-njeda-board-meeting-12-16-2026/?utm_source=rss&utm_medium=rss&utm_campaign=notice-of-njeda-board-meeting-12-16-2026",
+      "title": "NOTICE OF NJEDA BOARD MEETING – 12/16/2026",
+      "desc": "The New Jersey Economic Development Authority's next public Board Meeting will be held in person, via conference call, and via Microsoft Teams on Wednesday, December 16, 2026, at 10:00 am. The post NOTICE OF NJEDA BOARD MEETING – 12/16/2026 appeared first on NJEDA .",
+      "url": "https://www.njeda.gov/notice-of-njeda-board-meeting-12-16-2026/?utm_source=rss&utm_medium=rss&utm_campaign=notice-of-njeda-board-meeting-12-16-2026",
+      "date": "2026-12-09",
+      "type": "Duyuru",
+      "source": "NJEDA",
+      "scope": "state",
+      "counties": [],
+      "c": 2
+    },
+    {
+      "id": "https://www.hcnj.us/blog/2026/12/09/hudson-county-to-host-first-annual-day-of-giving-to-connect-west-hudson-residents-with-county-services-and-community-resources/",
+      "title": "Hudson County to Host First Annual Day of Giving to Connect West Hudson Residents with County Services and Community Resources",
+      "desc": "FOR IMMEDIATE RELEASE: December 9, 2026 CONTACT: Karina Diaz, Hudson County Executive’s Office PHONE: 201-795-6200 JERSEY CITY, NJ — Hudson County Executive Craig Guy and the Hudson County Office of […] The post Hudson County to Host First Annual Day of Giving to Connect West Hudson Residents with County Services and C",
+      "url": "https://www.hcnj.us/blog/2026/12/09/hudson-county-to-host-first-annual-day-of-giving-to-connect-west-hudson-residents-with-county-services-and-community-resources/",
+      "date": "2026-12-09",
+      "type": "Duyuru",
+      "source": "Hudson County",
+      "scope": "county",
+      "counties": [
+        "Hudson"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.hackettstown.net/CivicAlerts.aspx?aid=253",
+      "title": "Breakfast with Santa at Hackettstown American Legion on Dec. 13",
+      "desc": "",
+      "url": "https://www.hackettstown.net/CivicAlerts.aspx?aid=253",
+      "date": "2026-12-09",
+      "type": "Duyuru",
+      "source": "Town of Hackettstown",
+      "scope": "county",
+      "counties": [
+        "Warren"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2764",
+      "title": "Free holiday parking in certain areas of downtown Dec 12 - Jan 1",
+      "desc": "No fees required at 90-minute on-street spaces, in the Bank Street lot, and the ground level of the Tier garage (for up to two hours). Time limits will be strictly enforced. Fees still required at other meters, Deforest Ave lots, and in YMCA/Library lot.",
+      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2764",
+      "date": "2026-12-09",
+      "type": "Duyuru",
+      "source": "City of Summit",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://bergencountynj.gov/press-releases/menorah-lighting-ceremony-weekend-of-live-music-at-winter-wonderland/",
+      "title": "MENORAH LIGHTING CEREMONY & WEEKEND OF LIVE MUSIC AT WINTER WONDERLAND",
+      "desc": "Bergen County Executive James J. Tedesco III, the Board of Commissioners, the Parks Department, and presenting sponsor Bergen New Bridge Medical Center invite you to Week 3 of Bergen County's Winter Wonderland, featuring live music performances, open-air ice skating, Blitzen's Bumper Cars, carousel rides, food trucks,",
+      "url": "https://bergencountynj.gov/press-releases/menorah-lighting-ceremony-weekend-of-live-music-at-winter-wonderland/",
+      "date": "2026-12-09",
+      "type": "Duyuru",
+      "source": "Bergen County",
+      "scope": "county",
+      "counties": [
+        "Bergen"
+      ],
+      "c": 0
+    },
     {
       "id": "https://www.westorange.org/CivicAlerts.aspx?aid=4645",
       "title": "Leaf Collection Update for 12/9",

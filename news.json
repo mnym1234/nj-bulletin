@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-10T12:28:46.013213+00:00",
+  "updated": "2026-12-11T12:17:40.385658+00:00",
   "sources": {
     "housing assistance": {
       "ok": true,
-      "count": 2
+      "count": 3
     },
     "small business grants": {
       "ok": true,
-      "count": 0
+      "count": 2
     },
     "apprenticeship": {
       "ok": true,
-      "count": 2
+      "count": 3
     },
     "employment authorization": {
       "ok": true,
-      "count": 5
+      "count": 6
     },
     "adjustment of status": {
       "ok": true,
@@ -27,7 +27,7 @@
     },
     "minimum wage": {
       "ok": true,
-      "count": 6
+      "count": 7
     },
     "New Jersey": {
       "ok": true,
@@ -39,11 +39,11 @@
     },
     "child care assistance": {
       "ok": true,
-      "count": 8
+      "count": 9
     },
     "energy assistance": {
       "ok": true,
-      "count": 0
+      "count": 1
     },
     "NJEDA": {
       "ok": true,
@@ -67,11 +67,11 @@
     },
     "Sussex County": {
       "ok": true,
-      "count": 24
+      "count": 25
     },
     "Town of Newton": {
       "ok": true,
-      "count": 5
+      "count": 4
     },
     "Sparta Township": {
       "ok": true,
@@ -87,15 +87,15 @@
     },
     "City of Newark": {
       "ok": true,
-      "count": 9
+      "count": 10
     },
     "Township of West Orange": {
       "ok": true,
-      "count": 11
+      "count": 9
     },
     "Morris Township": {
       "ok": true,
-      "count": 13
+      "count": 14
     },
     "Borough of Madison": {
       "ok": true,
@@ -111,7 +111,7 @@
     },
     "Village of Ridgewood": {
       "ok": true,
-      "count": 2
+      "count": 1
     },
     "County of Union": {
       "ok": true,
@@ -119,11 +119,11 @@
     },
     "City of Summit": {
       "ok": true,
-      "count": 6
+      "count": 7
     },
     "Township of Union": {
       "ok": true,
-      "count": 9
+      "count": 12
     },
     "Town of Hackettstown": {
       "ok": true,
@@ -170,7 +170,7 @@
     },
     "City of Newark": {
       "ok": true,
-      "count": 9,
+      "count": 10,
       "errors": 0
     },
     "City of Passaic": {
@@ -180,7 +180,7 @@
     },
     "City of Summit": {
       "ok": true,
-      "count": 6,
+      "count": 7,
       "errors": 0
     },
     "Consumer Financial Protection Bureau": {
@@ -200,7 +200,7 @@
     },
     "Federal Register": {
       "ok": true,
-      "count": 13,
+      "count": 14,
       "errors": 0
     },
     "Federal Trade Commission": {
@@ -215,7 +215,7 @@
     },
     "Morris Township": {
       "ok": true,
-      "count": 13,
+      "count": 14,
       "errors": 0
     },
     "NJ Office of the Attorney General": {
@@ -235,7 +235,7 @@
     },
     "Sussex County": {
       "ok": true,
-      "count": 24,
+      "count": 25,
       "errors": 0
     },
     "Town of Hackettstown": {
@@ -245,17 +245,17 @@
     },
     "Town of Newton": {
       "ok": true,
-      "count": 5,
+      "count": 4,
       "errors": 0
     },
     "Township of Union": {
       "ok": true,
-      "count": 9,
+      "count": 12,
       "errors": 0
     },
     "Township of West Orange": {
       "ok": true,
-      "count": 11,
+      "count": 9,
       "errors": 0
     },
     "U.S. Department of Labor": {
@@ -265,11 +265,273 @@
     },
     "Village of Ridgewood": {
       "ok": true,
-      "count": 2,
+      "count": 1,
       "errors": 0
     }
   },
   "items": [
+    {
+      "id": "2026-25211",
+      "title": "Ensuring Program Integrity for Head Start Programs",
+      "desc": "This NPRM proposes to add citizenship and immigration status verification requirements for program recipients to the Head Start Program Performance Standards (Performance Standards), last revised in 2026. The proposed Performance Standards ensure that only U.S. citizens, U.S. nationals, and qualified aliens receive public benefits through the Head Start program.",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25211/ensuring-program-integrity-for-head-start-programs",
+      "date": "2026-12-11",
+      "type": "Proposed Rule",
+      "effective": null,
+      "deadline": "2027-01-11",
+      "source": "Federal Register",
+      "scope": "federal",
+      "counties": [],
+      "c": 1
+    },
+    {
+      "id": "2026-25172",
+      "title": "Reducing Federal Burden for Head Start Programs",
+      "desc": "In this final rule, the Administration for Children and Families (ACF) rescinds and replaces the Head Start Program Performance Standards (Performance Standards), last revised in 2024. This final rule significantly reduces Federal bureaucratic burden on Head Start programs; defers to State policies wherever possible; returns substantial local control to Head Start agencies; recognizes parents as the primary caregivers and decision-makers for their children; emphasizes the critical role of health, nutrition, and physical exercise for young children; and maintains the quality and scope of services required under the Act while creating conditions that may further enhance both.",
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25172/reducing-federal-burden-for-head-start-programs",
+      "date": "2026-12-11",
+      "type": "Rule",
+      "effective": "2026-12-11",
+      "deadline": null,
+      "source": "Federal Register",
+      "scope": "federal",
+      "counties": [],
+      "c": 1
+    },
+    {
+      "id": "https://www.uniontownship.com/CivicAlerts.aspx?aid=2041",
+      "title": "Judy Torres \"No Reason to Cry\" Book Signing & Live Performance",
+      "desc": "Join Judy Torres live on January 15th for an evening of music, conversation, and stories from her memoir, No Reason to Cry.",
+      "url": "https://www.uniontownship.com/CivicAlerts.aspx?aid=2041",
+      "date": "2026-12-10",
+      "type": "Duyuru",
+      "source": "Township of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.uniontownship.com/1182/Upcoming-Exhibit",
+      "title": "Kelly Renee Arte & Friends: The Art of Fiber & Form",
+      "desc": "Discover a unique fusion of contemporary fiber art and ceramics in this captivating exhibit celebrating texture, form, and creativity. This exhibit opens on December 17th.",
+      "url": "https://www.uniontownship.com/1182/Upcoming-Exhibit",
+      "date": "2026-12-10",
+      "type": "Duyuru",
+      "source": "Township of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.uniontownship.com/1181/Current-Exhibit",
+      "title": "Union Center Fine Art Explosion II - Art Gallery Exhibit",
+      "desc": "Experience a dynamic contemporary art exhibition featuring local, national and international artists. This exhibit is on display until Dec. 15.",
+      "url": "https://www.uniontownship.com/1181/Current-Exhibit",
+      "date": "2026-12-10",
+      "type": "Duyuru",
+      "source": "Township of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.sussex.nj.us/CivicAlerts.aspx?aid=313",
+      "title": "The County of Sussex Building Hope Together Podcast",
+      "desc": "The County of Sussex has created the Building Hope Together podcast series to educate its residents about programs and services that are available in Sussex County.",
+      "url": "https://www.sussex.nj.us/CivicAlerts.aspx?aid=313",
+      "date": "2026-12-10",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.sussex.nj.us/CivicAlerts.aspx?aid=312",
+      "title": "Final Adoption of Ordinance 26-10",
+      "desc": "Final Adoption of Ordinance 26-10",
+      "url": "https://www.sussex.nj.us/CivicAlerts.aspx?aid=312",
+      "date": "2026-12-10",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.sussex.nj.us/CivicAlerts.aspx?aid=311",
+      "title": "Sussex County Commissioners Honor Barnegat Township Police Officer Evan Sands",
+      "desc": "The Sussex County Board of County Commissioners issued an official proclamation on December 9, 2026, honoring the life and sacrifice of Barnegat Township Police Officer Evan Sands, who made the ultimate sacrifice in the line of duty on December 2, 2026.",
+      "url": "https://www.sussex.nj.us/CivicAlerts.aspx?aid=311",
+      "date": "2026-12-10",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.sussex.nj.us/CivicAlerts.aspx?aid=310",
+      "title": "Sussex County Commissioners Honor Newton Braves Following State Championship Win",
+      "desc": "The Sussex County Board of County Commissioners proudly recognized the Newton High School football team, the Newton Braves, for its historic achievement in capturing the NJSIAA Group 1 State Championship during the Board’s December 9, 2026, meeting.",
+      "url": "https://www.sussex.nj.us/CivicAlerts.aspx?aid=310",
+      "date": "2026-12-10",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.sussex.nj.us/CivicAlerts.aspx?aid=282",
+      "title": "Building Hope Together: A Podcast About Resources in the Community (Episode 3)",
+      "desc": "On Building Hope Together in December, Lorraine Hentz, Director of Sussex County Senior Services and Meg Biemesderfer, Prevention Specialist from the Center for Prevention and Counseling, discuss finding joy amidst the challenges of the holidays.",
+      "url": "https://www.sussex.nj.us/CivicAlerts.aspx?aid=282",
+      "date": "2026-12-10",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.njoag.gov/new-jersey-joins-sweep-targeting-businesses-that-disregard-consumers-data-privacy-rights/",
+      "title": "New Jersey Joins Sweep Targeting Businesses That Disregard Consumers Data-Privacy Rights",
+      "desc": "Attorney General Jennifer Davenport and the Division of Consumer Affairs (Division) announced that New Jersey is taking part in a multistate investigative sweep targeting businesses that may be disregarding consumers’ data-privacy rights. The post New Jersey Joins Sweep Targeting Businesses That Disregard Consumers Dat",
+      "url": "https://www.njoag.gov/new-jersey-joins-sweep-targeting-businesses-that-disregard-consumers-data-privacy-rights/",
+      "date": "2026-12-10",
+      "type": "Duyuru",
+      "source": "NJ Office of the Attorney General",
+      "scope": "state",
+      "counties": [],
+      "c": 4
+    },
+    {
+      "id": "https://www.njeda.gov/njeda-releases-third-annual-global-economic-index/?utm_source=rss&utm_medium=rss&utm_campaign=njeda-releases-third-annual-global-economic-index",
+      "title": "NJEDA Releases Third-Annual Global Economic Index",
+      "desc": "NEWARK, N.J. (December 10, 2026) – This week, the New Jersey Economic Development Authority (NJEDA) presented the 2026 New Jersey Global Economic Index, a report that highlights, ranks, and analyzes the sources of foreign direct investment (FDI) into New Jersey. The post NJEDA Releases Third-Annual Global Economic Inde",
+      "url": "https://www.njeda.gov/njeda-releases-third-annual-global-economic-index/?utm_source=rss&utm_medium=rss&utm_campaign=njeda-releases-third-annual-global-economic-index",
+      "date": "2026-12-10",
+      "type": "Duyuru",
+      "source": "NJEDA",
+      "scope": "state",
+      "counties": [],
+      "c": 2
+    },
+    {
+      "id": "https://www.newarknj.gov/CivicAlerts.aspx?aid=280",
+      "title": "MAYOR RAS J. BARAKA CUTS RIBBON ON SAL BONTEMPO PARK",
+      "desc": "Redesigned public space in the North Ward accommodates green stormwater infrastructure",
+      "url": "https://www.newarknj.gov/CivicAlerts.aspx?aid=280",
+      "date": "2026-12-10",
+      "type": "Duyuru",
+      "source": "City of Newark",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.morristwp.com/CivicAlerts.aspx?aid=2124",
+      "title": "2027 ASSESSMENT LIST OF THE TOWNSHIP OF MORRIS",
+      "desc": "Pursuant to the provisions of R.S. 54:4-38 et seq., the 2027 Assessment List of the Township of Morris may be inspected at the Office of the Assessor",
+      "url": "https://www.morristwp.com/CivicAlerts.aspx?aid=2124",
+      "date": "2026-12-10",
+      "type": "Duyuru",
+      "source": "Morris Township",
+      "scope": "county",
+      "counties": [
+        "Morris"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2765",
+      "title": "Summit Fire Department Shares Holiday Safety Tips",
+      "desc": "Though the winter holidays are a time of celebration with family and friends, this season is also marked by increased fire risk, with the use of holiday decorations and more time spent in the kitchen preparing holiday meals.",
+      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2765",
+      "date": "2026-12-10",
+      "type": "Duyuru",
+      "source": "City of Summit",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2764",
+      "title": "Free holiday parking in certain areas of downtown Dec 12 - Jan 1",
+      "desc": "No fees required at 90-minute on-street spaces, in the Bank Street lot, and the ground level of the Tier garage (for up to two hours). Time limits will be strictly enforced. Fees still required at other meters, Deforest Ave lots, and in YMCA/Library lot.",
+      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2764",
+      "date": "2026-12-10",
+      "type": "Duyuru",
+      "source": "City of Summit",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2757",
+      "title": "Package Theft Safety Tips",
+      "desc": "With an increase in e-commerce transactions during the holiday season, it is important for residents and businesses to ensure the safe delivery of packages. Click on the link below to view safety tips from the Summit Police Department.",
+      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2757",
+      "date": "2026-12-10",
+      "type": "Duyuru",
+      "source": "City of Summit",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2391",
+      "title": "Road Work Information",
+      "desc": "Click on the link below to view upcoming road work information.",
+      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2391",
+      "date": "2026-12-10",
+      "type": "Duyuru",
+      "source": "City of Summit",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://ucnj.org/press-releases/public-info/2026/12/10/ice-skating-cookies-and-a-visit-from-santa-union-county-brings-holiday-cheer-to-persons-with-disabilities-and-special-needs/",
+      "title": "Ice Skating, Cookies, and a Visit From Santa: Union County Brings Holiday Cheer to Persons With Disabilities and Special Needs",
+      "desc": "The Union County Board of County Commissioners and the Department of Human Services cordially invite residents with disabilities and special needs, their family and friends, to a free ice skating event taking place on Saturday, December 19, 2026, from 2:00 p.m. to 4:00 p.m. at Warinanco Sports Center, 1 Park Drive, Ros",
+      "url": "https://ucnj.org/press-releases/public-info/2026/12/10/ice-skating-cookies-and-a-visit-from-santa-union-county-brings-holiday-cheer-to-persons-with-disabilities-and-special-needs/",
+      "date": "2026-12-10",
+      "type": "Duyuru",
+      "source": "County of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
     {
       "id": "https://www.westorange.org/CivicAlerts.aspx?aid=4675",
       "title": "Virtual Planning Board Special Meeting 12/9 at 7PM",
@@ -419,20 +681,6 @@
       "scope": "county",
       "counties": [
         "Warren"
-      ],
-      "c": 0
-    },
-    {
-      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2764",
-      "title": "Free holiday parking in certain areas of downtown Dec 12 - Jan 1",
-      "desc": "No fees required at 90-minute on-street spaces, in the Bank Street lot, and the ground level of the Tier garage (for up to two hours). Time limits will be strictly enforced. Fees still required at other meters, Deforest Ave lots, and in YMCA/Library lot.",
-      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2764",
-      "date": "2026-12-09",
-      "type": "Duyuru",
-      "source": "City of Summit",
-      "scope": "county",
-      "counties": [
-        "Union"
       ],
       "c": 0
     },
@@ -615,20 +863,6 @@
       "scope": "county",
       "counties": [
         "Warren"
-      ],
-      "c": 0
-    },
-    {
-      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2391",
-      "title": "Road Work Information",
-      "desc": "Click on the link below to view upcoming road work information.",
-      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2391",
-      "date": "2026-12-07",
-      "type": "Duyuru",
-      "source": "City of Summit",
-      "scope": "county",
-      "counties": [
-        "Union"
       ],
       "c": 0
     },
@@ -1693,20 +1927,6 @@
       "c": 0
     },
     {
-      "id": "https://www.sussex.nj.us/CivicAlerts.aspx?aid=282",
-      "title": "Building Hope Together: A Podcast About Resources in the Community (Episode 3)",
-      "desc": "On Building Hope Together in December, Lorraine Hentz, Director of Sussex County Senior Services and Meg Biemesderfer, Prevention Specialist from the Center for Prevention and Counseling, discuss finding joy amidst the challenges of the holidays.",
-      "url": "https://www.sussex.nj.us/CivicAlerts.aspx?aid=282",
-      "date": "2026-11-23",
-      "type": "Duyuru",
-      "source": "Sussex County",
-      "scope": "county",
-      "counties": [
-        "Sussex"
-      ],
-      "c": 0
-    },
-    {
       "id": "https://www.sussex.nj.us/CivicAlerts.aspx?aid=281",
       "title": "Building Hope Together: A Podcast About Resources in the Community (Episode 2)",
       "desc": "On Building Hope Together in November, learn about the Opioid Settlement Fund and some of the ways Sussex County is using these funds to help prevent Opioid Use Disorder and substance misuse.",
@@ -1809,20 +2029,6 @@
       "scope": "county",
       "counties": [
         "Hudson"
-      ],
-      "c": 0
-    },
-    {
-      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2757",
-      "title": "Package Theft Safety Tips",
-      "desc": "With an increase in e-commerce transactions during the holiday season, it is important for residents and businesses to ensure the safe delivery of packages. Click on the link below to view safety tips from the Summit Police Department.",
-      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2757",
-      "date": "2026-11-23",
-      "type": "Duyuru",
-      "source": "City of Summit",
-      "scope": "county",
-      "counties": [
-        "Union"
       ],
       "c": 0
     },
