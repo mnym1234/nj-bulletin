@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T12:17:40.385658+00:00",
+  "updated": "2026-12-12T11:59:41.144697+00:00",
   "sources": {
     "housing assistance": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "employment authorization": {
       "ok": true,
-      "count": 6
+      "count": 5
     },
     "adjustment of status": {
       "ok": true,
@@ -27,7 +27,7 @@
     },
     "minimum wage": {
       "ok": true,
-      "count": 7
+      "count": 6
     },
     "New Jersey": {
       "ok": true,
@@ -71,7 +71,7 @@
     },
     "Town of Newton": {
       "ok": true,
-      "count": 4
+      "count": 3
     },
     "Sparta Township": {
       "ok": true,
@@ -87,7 +87,7 @@
     },
     "City of Newark": {
       "ok": true,
-      "count": 10
+      "count": 11
     },
     "Township of West Orange": {
       "ok": true,
@@ -95,7 +95,7 @@
     },
     "Morris Township": {
       "ok": true,
-      "count": 14
+      "count": 10
     },
     "Borough of Madison": {
       "ok": true,
@@ -123,11 +123,11 @@
     },
     "Township of Union": {
       "ok": true,
-      "count": 12
+      "count": 11
     },
     "Town of Hackettstown": {
       "ok": true,
-      "count": 7
+      "count": 8
     },
     "Bergen County": {
       "ok": true,
@@ -170,7 +170,7 @@
     },
     "City of Newark": {
       "ok": true,
-      "count": 10,
+      "count": 11,
       "errors": 0
     },
     "City of Passaic": {
@@ -200,7 +200,7 @@
     },
     "Federal Register": {
       "ok": true,
-      "count": 14,
+      "count": 13,
       "errors": 0
     },
     "Federal Trade Commission": {
@@ -215,7 +215,7 @@
     },
     "Morris Township": {
       "ok": true,
-      "count": 14,
+      "count": 10,
       "errors": 0
     },
     "NJ Office of the Attorney General": {
@@ -240,17 +240,17 @@
     },
     "Town of Hackettstown": {
       "ok": true,
-      "count": 7,
+      "count": 8,
       "errors": 0
     },
     "Town of Newton": {
       "ok": true,
-      "count": 4,
+      "count": 3,
       "errors": 0
     },
     "Township of Union": {
       "ok": true,
-      "count": 12,
+      "count": 11,
       "errors": 0
     },
     "Township of West Orange": {
@@ -270,6 +270,156 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.westorange.org/CivicAlerts.aspx?aid=4645",
+      "title": "Leaf Collection Update for 12/14",
+      "desc": "Click Here for Details",
+      "url": "https://www.westorange.org/CivicAlerts.aspx?aid=4645",
+      "date": "2026-12-11",
+      "type": "Duyuru",
+      "source": "Township of West Orange",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.sussex.nj.us/CivicAlerts.aspx?aid=311",
+      "title": "Sussex County Commissioners Honor Barnegat Township Police Officer Evan Sands",
+      "desc": "The Sussex County Board of County Commissioners issued an official proclamation on December 9, 2026, honoring the life and sacrifice of Barnegat Township Police Officer Evan Sands, who made the ultimate sacrifice in the line of duty on December 2, 2026.",
+      "url": "https://www.sussex.nj.us/CivicAlerts.aspx?aid=311",
+      "date": "2026-12-11",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.njoag.gov/attorney-general-davenport-and-division-on-civil-rights-announce-youth-competition-to-combat-bias/",
+      "title": "Attorney General Davenport and Division on Civil Rights Announce Youth Competition to Combat Bias",
+      "desc": "Attorney General Jennifer Davenport and the Division on Civil Rights (DCR) announced the third annual No Hate in the Garden State Youth Competition as part of the No Hate in the Garden State public awareness campaign. The post Attorney General Davenport and Division on Civil Rights Announce Youth Competition to Combat",
+      "url": "https://www.njoag.gov/attorney-general-davenport-and-division-on-civil-rights-announce-youth-competition-to-combat-bias/",
+      "date": "2026-12-11",
+      "type": "Duyuru",
+      "source": "NJ Office of the Attorney General",
+      "scope": "state",
+      "counties": [],
+      "c": 4
+    },
+    {
+      "id": "https://www.njoag.gov/ag-davenport-asks-court-to-temporarily-shut-down-raw-meat-dog-food-manufacturer-for-unsanitary-conditions/",
+      "title": "AG Davenport Asks Court to Temporarily Shut Down Raw Meat Dog Food Manufacturer for Unsanitary Conditions",
+      "desc": "Attorney General Jennifer Davenport and the New Jersey Department of Agriculture (NJDA) filed a complaint asking a court to temporarily shut down all manufacturing and distribution of pet food by RAAW Energy LLC until violations at its facility are corrected. The post AG Davenport Asks Court to Temporarily Shut Down Ra",
+      "url": "https://www.njoag.gov/ag-davenport-asks-court-to-temporarily-shut-down-raw-meat-dog-food-manufacturer-for-unsanitary-conditions/",
+      "date": "2026-12-11",
+      "type": "Duyuru",
+      "source": "NJ Office of the Attorney General",
+      "scope": "state",
+      "counties": [],
+      "c": 4
+    },
+    {
+      "id": "https://www.newarknj.gov/CivicAlerts.aspx?aid=281",
+      "title": "MAYOR RAS J. BARAKA CELEBRATES 57 NEWARK FILM WORKS GRADUATES",
+      "desc": "Inaugural class includes majority already hired by production studios including Lionsgate, A24",
+      "url": "https://www.newarknj.gov/CivicAlerts.aspx?aid=281",
+      "date": "2026-12-11",
+      "type": "Duyuru",
+      "source": "City of Newark",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.hackettstown.net/CivicAlerts.aspx?aid=254",
+      "title": "2027 Parking Permits",
+      "desc": "",
+      "url": "https://www.hackettstown.net/CivicAlerts.aspx?aid=254",
+      "date": "2026-12-11",
+      "type": "Duyuru",
+      "source": "Town of Hackettstown",
+      "scope": "county",
+      "counties": [
+        "Warren"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2767",
+      "title": "December 15 Council Meeting Agenda",
+      "desc": "View agenda highlights for the Common Council meeting on Tuesday, December 15, 2026.",
+      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2767",
+      "date": "2026-12-11",
+      "type": "Duyuru",
+      "source": "City of Summit",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2766",
+      "title": "2027 Organization Meeting",
+      "desc": "The 2027 Organization Meeting of the Summit Common Council will be held on January 5 at 7:30PM at City Hall. A welcome reception will be held at 7PM before the meeting. If attending the reception, members of the public should RSVP by December 20.",
+      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2766",
+      "date": "2026-12-11",
+      "type": "Duyuru",
+      "source": "City of Summit",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2765",
+      "title": "Summit Fire Department Shares Holiday Safety Tips",
+      "desc": "Though the winter holidays are a time of celebration with family and friends, this season is also marked by increased fire risk, with the use of holiday decorations and more time spent in the kitchen preparing holiday meals.",
+      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2765",
+      "date": "2026-12-11",
+      "type": "Duyuru",
+      "source": "City of Summit",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2757",
+      "title": "Package Theft Safety Tips",
+      "desc": "With an increase in e-commerce transactions during the holiday season, it is important for residents and businesses to ensure the safe delivery of packages. Click on the link below to view safety tips from the Summit Police Department.",
+      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2757",
+      "date": "2026-12-11",
+      "type": "Duyuru",
+      "source": "City of Summit",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2391",
+      "title": "Road Work Information",
+      "desc": "Click on the link below to view upcoming road work information.",
+      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2391",
+      "date": "2026-12-11",
+      "type": "Duyuru",
+      "source": "City of Summit",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
     {
       "id": "2026-25211",
       "title": "Ensuring Program Integrity for Head Start Programs",
@@ -341,6 +491,34 @@
       "c": 0
     },
     {
+      "id": "https://www.sussex.nj.us/DocumentCenter/View/4942/26-036--Annual-As-Need-Services-for-Substance-Use--Prevention-Expansion-Round-3--NOI",
+      "title": "26-036 - Annual As Needed Services for Substance Use & Prevention Services Expansion Round 3 - NOI",
+      "desc": "",
+      "url": "https://www.sussex.nj.us/DocumentCenter/View/4942/26-036--Annual-As-Need-Services-for-Substance-Use--Prevention-Expansion-Round-3--NOI",
+      "date": "2026-12-10",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.sussex.nj.us/DocumentCenter/View/4941/26-033---Grant-Management-Software---NOI",
+      "title": "26-033 - Grant Management Software - NOI",
+      "desc": "",
+      "url": "https://www.sussex.nj.us/DocumentCenter/View/4941/26-033---Grant-Management-Software---NOI",
+      "date": "2026-12-10",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
       "id": "https://www.sussex.nj.us/CivicAlerts.aspx?aid=313",
       "title": "The County of Sussex Building Hope Together Podcast",
       "desc": "The County of Sussex has created the Building Hope Together podcast series to educate its residents about programs and services that are available in Sussex County.",
@@ -359,20 +537,6 @@
       "title": "Final Adoption of Ordinance 26-10",
       "desc": "Final Adoption of Ordinance 26-10",
       "url": "https://www.sussex.nj.us/CivicAlerts.aspx?aid=312",
-      "date": "2026-12-10",
-      "type": "Duyuru",
-      "source": "Sussex County",
-      "scope": "county",
-      "counties": [
-        "Sussex"
-      ],
-      "c": 0
-    },
-    {
-      "id": "https://www.sussex.nj.us/CivicAlerts.aspx?aid=311",
-      "title": "Sussex County Commissioners Honor Barnegat Township Police Officer Evan Sands",
-      "desc": "The Sussex County Board of County Commissioners issued an official proclamation on December 9, 2026, honoring the life and sacrifice of Barnegat Township Police Officer Evan Sands, who made the ultimate sacrifice in the line of duty on December 2, 2026.",
-      "url": "https://www.sussex.nj.us/CivicAlerts.aspx?aid=311",
       "date": "2026-12-10",
       "type": "Duyuru",
       "source": "Sussex County",
@@ -463,52 +627,10 @@
       "c": 0
     },
     {
-      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2765",
-      "title": "Summit Fire Department Shares Holiday Safety Tips",
-      "desc": "Though the winter holidays are a time of celebration with family and friends, this season is also marked by increased fire risk, with the use of holiday decorations and more time spent in the kitchen preparing holiday meals.",
-      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2765",
-      "date": "2026-12-10",
-      "type": "Duyuru",
-      "source": "City of Summit",
-      "scope": "county",
-      "counties": [
-        "Union"
-      ],
-      "c": 0
-    },
-    {
       "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2764",
       "title": "Free holiday parking in certain areas of downtown Dec 12 - Jan 1",
       "desc": "No fees required at 90-minute on-street spaces, in the Bank Street lot, and the ground level of the Tier garage (for up to two hours). Time limits will be strictly enforced. Fees still required at other meters, Deforest Ave lots, and in YMCA/Library lot.",
       "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2764",
-      "date": "2026-12-10",
-      "type": "Duyuru",
-      "source": "City of Summit",
-      "scope": "county",
-      "counties": [
-        "Union"
-      ],
-      "c": 0
-    },
-    {
-      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2757",
-      "title": "Package Theft Safety Tips",
-      "desc": "With an increase in e-commerce transactions during the holiday season, it is important for residents and businesses to ensure the safe delivery of packages. Click on the link below to view safety tips from the Summit Police Department.",
-      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2757",
-      "date": "2026-12-10",
-      "type": "Duyuru",
-      "source": "City of Summit",
-      "scope": "county",
-      "counties": [
-        "Union"
-      ],
-      "c": 0
-    },
-    {
-      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2391",
-      "title": "Road Work Information",
-      "desc": "Click on the link below to view upcoming road work information.",
-      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2391",
       "date": "2026-12-10",
       "type": "Duyuru",
       "source": "City of Summit",
@@ -695,20 +817,6 @@
       "scope": "county",
       "counties": [
         "Bergen"
-      ],
-      "c": 0
-    },
-    {
-      "id": "https://www.westorange.org/CivicAlerts.aspx?aid=4645",
-      "title": "Leaf Collection Update for 12/9",
-      "desc": "Click Here for Details",
-      "url": "https://www.westorange.org/CivicAlerts.aspx?aid=4645",
-      "date": "2026-12-08",
-      "type": "Duyuru",
-      "source": "Township of West Orange",
-      "scope": "county",
-      "counties": [
-        "Essex"
       ],
       "c": 0
     },
