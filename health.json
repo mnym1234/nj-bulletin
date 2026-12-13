@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-12T11:59:44.013588+00:00",
-  "last_successful_update": "2026-12-12T11:59:41.144697+00:00",
+  "checked_at": "2026-12-13T11:59:26.465087+00:00",
+  "last_successful_update": "2026-12-13T11:59:23.561033+00:00",
   "status": "degraded",
   "active_sources": 22,
   "sources": {
@@ -14,7 +14,7 @@
     },
     "Borough of Paramus": {
       "ok": true,
-      "count": 3
+      "count": 2
     },
     "City of Clifton": {
       "ok": true,
@@ -96,7 +96,7 @@
     },
     "Township of West Orange": {
       "ok": true,
-      "count": 9
+      "count": 8
     },
     "U.S. Department of Labor": {
       "ok": false,
