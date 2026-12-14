@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T11:59:41.144697+00:00",
+  "updated": "2026-12-13T11:59:23.561033+00:00",
   "sources": {
     "housing assistance": {
       "ok": true,
@@ -91,7 +91,7 @@
     },
     "Township of West Orange": {
       "ok": true,
-      "count": 9
+      "count": 8
     },
     "Morris Township": {
       "ok": true,
@@ -103,7 +103,7 @@
     },
     "Borough of Paramus": {
       "ok": true,
-      "count": 3
+      "count": 2
     },
     "City of Englewood": {
       "ok": true,
@@ -155,7 +155,7 @@
     },
     "Borough of Paramus": {
       "ok": true,
-      "count": 3,
+      "count": 2,
       "errors": 0
     },
     "City of Clifton": {
@@ -255,7 +255,7 @@
     },
     "Township of West Orange": {
       "ok": true,
-      "count": 9,
+      "count": 8,
       "errors": 0
     },
     "U.S. Department of Labor": {
@@ -270,6 +270,18 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.njoag.gov/ags-office-investigating-fatal-police-involved-encounter-in-elizabeth-n-j/",
+      "title": "AG’s Office Investigating Fatal Police-Involved Encounter in Elizabeth, N.J.",
+      "desc": "The Attorney General’s Office is investigating an encounter that occurred Tuesday, December 8, 2026, in Elizabeth, Union County, New Jersey. During the encounter, an adult male civilian was fatally wounded. His identity is not being released at this time. The post AG’s Office Investigating Fatal Police-Involved Encount",
+      "url": "https://www.njoag.gov/ags-office-investigating-fatal-police-involved-encounter-in-elizabeth-n-j/",
+      "date": "2026-12-12",
+      "type": "Duyuru",
+      "source": "NJ Office of the Attorney General",
+      "scope": "state",
+      "counties": [],
+      "c": 4
+    },
     {
       "id": "https://www.westorange.org/CivicAlerts.aspx?aid=4645",
       "title": "Leaf Collection Update for 12/14",
