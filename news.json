@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T12:32:34.216254+00:00",
+  "updated": "2026-12-15T12:22:16.428952+00:00",
   "sources": {
     "housing assistance": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "employment authorization": {
       "ok": true,
-      "count": 5
+      "count": 4
     },
     "adjustment of status": {
       "ok": true,
@@ -35,7 +35,7 @@
     },
     "workforce development": {
       "ok": true,
-      "count": 6
+      "count": 5
     },
     "child care assistance": {
       "ok": true,
@@ -83,7 +83,7 @@
     },
     "City of Clifton": {
       "ok": true,
-      "count": 2
+      "count": 4
     },
     "City of Newark": {
       "ok": true,
@@ -91,11 +91,11 @@
     },
     "Township of West Orange": {
       "ok": true,
-      "count": 8
+      "count": 10
     },
     "Morris Township": {
       "ok": true,
-      "count": 10
+      "count": 9
     },
     "Borough of Madison": {
       "ok": true,
@@ -103,7 +103,7 @@
     },
     "Borough of Paramus": {
       "ok": true,
-      "count": 1
+      "count": 2
     },
     "City of Englewood": {
       "ok": true,
@@ -119,15 +119,15 @@
     },
     "City of Summit": {
       "ok": true,
-      "count": 7
+      "count": 9
     },
     "Township of Union": {
       "ok": true,
-      "count": 11
+      "count": 10
     },
     "Town of Hackettstown": {
       "ok": true,
-      "count": 5
+      "count": 6
     },
     "Bergen County": {
       "ok": true,
@@ -155,12 +155,12 @@
     },
     "Borough of Paramus": {
       "ok": true,
-      "count": 1,
+      "count": 2,
       "errors": 0
     },
     "City of Clifton": {
       "ok": true,
-      "count": 2,
+      "count": 4,
       "errors": 0
     },
     "City of Englewood": {
@@ -180,7 +180,7 @@
     },
     "City of Summit": {
       "ok": true,
-      "count": 7,
+      "count": 9,
       "errors": 0
     },
     "Consumer Financial Protection Bureau": {
@@ -215,7 +215,7 @@
     },
     "Morris Township": {
       "ok": true,
-      "count": 10,
+      "count": 9,
       "errors": 0
     },
     "NJ Office of the Attorney General": {
@@ -240,7 +240,7 @@
     },
     "Town of Hackettstown": {
       "ok": true,
-      "count": 5,
+      "count": 6,
       "errors": 0
     },
     "Town of Newton": {
@@ -250,12 +250,12 @@
     },
     "Township of Union": {
       "ok": true,
-      "count": 11,
+      "count": 10,
       "errors": 0
     },
     "Township of West Orange": {
       "ok": true,
-      "count": 8,
+      "count": 10,
       "errors": 0
     },
     "U.S. Department of Labor": {
@@ -270,6 +270,200 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.westorange.org/CivicAlerts.aspx?aid=4676",
+      "title": "Planning Board Special Meeting on 12/16 at 7PM (virtual)",
+      "desc": "Click Here for Zoom & Agenda Details",
+      "url": "https://www.westorange.org/CivicAlerts.aspx?aid=4676",
+      "date": "2026-12-14",
+      "type": "Duyuru",
+      "source": "Township of West Orange",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.westorange.org/CivicAlerts.aspx?aid=4440",
+      "title": "Sign-Up for Emergency Alerts",
+      "desc": "Click Here for Details",
+      "url": "https://www.westorange.org/CivicAlerts.aspx?aid=4440",
+      "date": "2026-12-14",
+      "type": "Duyuru",
+      "source": "Township of West Orange",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.westorange.org/CivicAlerts.aspx?aid=4017",
+      "title": "NJ Lead Based Paint Law Information",
+      "desc": "Please Click Here for Details",
+      "url": "https://www.westorange.org/CivicAlerts.aspx?aid=4017",
+      "date": "2026-12-14",
+      "type": "Duyuru",
+      "source": "Township of West Orange",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.paramusborough.gov/CivicAlerts.aspx?aid=1161",
+      "title": "DPW Winter 2026 Newsletter",
+      "desc": "Please note the latest updates from the 2026 DPW Winter Newsletter:",
+      "url": "https://www.paramusborough.gov/CivicAlerts.aspx?aid=1161",
+      "date": "2026-12-14",
+      "type": "Duyuru",
+      "source": "Borough of Paramus",
+      "scope": "county",
+      "counties": [
+        "Bergen"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.njoag.gov/attorney-general-davenport-multistate-coalition-defend-wind-power-lease-from-another-trump-administration-cancellation/",
+      "title": "Attorney General Davenport, Multistate Coalition Defend Wind Power Lease From Another Trump Administration Cancellation",
+      "desc": "Attorney General Jennifer Davenport and seven other attorneys general sued the Trump Administration over its continued illegal efforts to end offshore wind leases, depriving New Jersey and other states access to new energy sources. The post Attorney General Davenport, Multistate Coalition Defend Wind Power Lease From A",
+      "url": "https://www.njoag.gov/attorney-general-davenport-multistate-coalition-defend-wind-power-lease-from-another-trump-administration-cancellation/",
+      "date": "2026-12-14",
+      "type": "Duyuru",
+      "source": "NJ Office of the Attorney General",
+      "scope": "state",
+      "counties": [],
+      "c": 4
+    },
+    {
+      "id": "https://www.hackettstown.net/CivicAlerts.aspx?aid=255",
+      "title": "Hackettstown’s 4th Annual New Year’s Eve Blast and M&M’S® Ball Drop",
+      "desc": "",
+      "url": "https://www.hackettstown.net/CivicAlerts.aspx?aid=255",
+      "date": "2026-12-14",
+      "type": "Duyuru",
+      "source": "Town of Hackettstown",
+      "scope": "county",
+      "counties": [
+        "Warren"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cliftonnj.org/CivicAlerts.aspx?aid=1085",
+      "title": "2027 City of Clifton Official Tower Application",
+      "desc": "",
+      "url": "https://www.cliftonnj.org/CivicAlerts.aspx?aid=1085",
+      "date": "2026-12-14",
+      "type": "Duyuru",
+      "source": "City of Clifton",
+      "scope": "county",
+      "counties": [
+        "Passaic"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cliftonnj.org/CivicAlerts.aspx?aid=1059",
+      "title": "City of Clifton – Revaluation",
+      "desc": "",
+      "url": "https://www.cliftonnj.org/CivicAlerts.aspx?aid=1059",
+      "date": "2026-12-14",
+      "type": "Duyuru",
+      "source": "City of Clifton",
+      "scope": "county",
+      "counties": [
+        "Passaic"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2770",
+      "title": "Summit Police Department Announces Arrest of 26-Year-Old Man on Weapons and Drug Charges",
+      "desc": "On Monday, December 14, members of the NJ State Police Technical Emergency and Mission Specialists Unit executed a no-knock search warrant at a Weaver St residence in connection with an investigation into a shooting that occurred in another jurisdiction.",
+      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2770",
+      "date": "2026-12-14",
+      "type": "Duyuru",
+      "source": "City of Summit",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2769",
+      "title": "Summit Mayor Elizabeth Fagan Vetoes Ordinance for 2027 Council Rules",
+      "desc": "Summit Mayor Elizabeth Fagan has vetoed Ordinance #26-3401, an ordinance to repeal and replace Chapter II, Administration, Article II, Meetings of the Common Council, Section 2-2, Council Meetings, Subsection 2-2.1, Rules of the Common Council.",
+      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2769",
+      "date": "2026-12-14",
+      "type": "Duyuru",
+      "source": "City of Summit",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2766",
+      "title": "2027 Organization Meeting",
+      "desc": "The 2027 Organization Meeting of the Summit Common Council will be held on January 5 at 7:30PM at City Hall. A welcome reception will be held at 7PM before the meeting. If attending the reception, members of the public should RSVP by December 20.",
+      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2766",
+      "date": "2026-12-14",
+      "type": "Duyuru",
+      "source": "City of Summit",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://ucnj.org/press-releases/public-info/2026/12/14/union-county-to-hold-holiday-food-distribution-on-december-22/",
+      "title": "Union County to hold Holiday Food Distribution on December 22",
+      "desc": "The Union County Board of County Commissioners will host a Holiday Food Distribution on Tuesday, December 22, 2026, beginning at 10:30 a.m. in the parking lot next to Warinanco Sports Center, located at 1 Park Drive in Roselle. The event will take place rain or shine and is open to all Union County residents in…",
+      "url": "https://ucnj.org/press-releases/public-info/2026/12/14/union-county-to-hold-holiday-food-distribution-on-december-22/",
+      "date": "2026-12-14",
+      "type": "Duyuru",
+      "source": "County of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://essexcountynj.org/essex-county-hsac-meeting-of-dec-17-is-cancelled/",
+      "title": "Essex County HSAC Meeting of Dec. 17 is Cancelled",
+      "desc": "Published on December 14, 2026",
+      "url": "https://essexcountynj.org/essex-county-hsac-meeting-of-dec-17-is-cancelled/",
+      "date": "2026-12-14",
+      "type": "Duyuru",
+      "source": "Essex County",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://essexcountynj.org/essex-county-executive-divincenzo-announces-the-essex-county-parks-administration-building-renovation-has-earned-the-donald-t-dust-award-from-newark-landmarks/",
+      "title": "ESSEX COUNTY EXECUTIVE DIVINCENZO ANNOUNCES THE ESSEX COUNTY PARKS ADMINISTRATION BUILDING RENOVATION HAS EARNED THE DONALD T. DUST AWARD FROM NEWARK LANDMARKS",
+      "desc": "Published on December 14, 2026 Newark, NJ – Essex County Executive Joseph N. DiVincenzo, Jr. announced that Newark Landmarks awarded the Essex County Parks Administration Building with the Donald T. Dust Award, which recognizes agencies for their historic preservation efforts in the City of Newark....",
+      "url": "https://essexcountynj.org/essex-county-executive-divincenzo-announces-the-essex-county-parks-administration-building-renovation-has-earned-the-donald-t-dust-award-from-newark-landmarks/",
+      "date": "2026-12-14",
+      "type": "Duyuru",
+      "source": "Essex County",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
     {
       "id": "https://www.njoag.gov/ags-office-investigating-fatal-police-involved-encounter-in-elizabeth-n-j/",
       "title": "AG’s Office Investigating Fatal Police-Involved Encounter in Elizabeth, N.J.",
@@ -381,20 +575,6 @@
       "title": "December 15 Council Meeting Agenda",
       "desc": "View agenda highlights for the Common Council meeting on Tuesday, December 15, 2026.",
       "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2767",
-      "date": "2026-12-11",
-      "type": "Duyuru",
-      "source": "City of Summit",
-      "scope": "county",
-      "counties": [
-        "Union"
-      ],
-      "c": 0
-    },
-    {
-      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2766",
-      "title": "2027 Organization Meeting",
-      "desc": "The 2027 Organization Meeting of the Summit Common Council will be held on January 5 at 7:30PM at City Hall. A welcome reception will be held at 7PM before the meeting. If attending the reception, members of the public should RSVP by December 20.",
-      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2766",
       "date": "2026-12-11",
       "type": "Duyuru",
       "source": "City of Summit",

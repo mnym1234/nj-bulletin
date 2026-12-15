@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T11:59:23.561033+00:00",
+  "updated": "2026-12-14T12:32:34.216254+00:00",
   "sources": {
     "housing assistance": {
       "ok": true,
@@ -103,15 +103,15 @@
     },
     "Borough of Paramus": {
       "ok": true,
-      "count": 2
+      "count": 1
     },
     "City of Englewood": {
       "ok": true,
-      "count": 2
+      "count": 1
     },
     "Village of Ridgewood": {
       "ok": true,
-      "count": 1
+      "count": 2
     },
     "County of Union": {
       "ok": true,
@@ -127,7 +127,7 @@
     },
     "Town of Hackettstown": {
       "ok": true,
-      "count": 8
+      "count": 5
     },
     "Bergen County": {
       "ok": true,
@@ -155,7 +155,7 @@
     },
     "Borough of Paramus": {
       "ok": true,
-      "count": 2,
+      "count": 1,
       "errors": 0
     },
     "City of Clifton": {
@@ -165,7 +165,7 @@
     },
     "City of Englewood": {
       "ok": true,
-      "count": 2,
+      "count": 1,
       "errors": 0
     },
     "City of Newark": {
@@ -240,7 +240,7 @@
     },
     "Town of Hackettstown": {
       "ok": true,
-      "count": 8,
+      "count": 5,
       "errors": 0
     },
     "Town of Newton": {
@@ -265,7 +265,7 @@
     },
     "Village of Ridgewood": {
       "ok": true,
-      "count": 1,
+      "count": 2,
       "errors": 0
     }
   },
@@ -307,6 +307,20 @@
       "scope": "county",
       "counties": [
         "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.ridgewoodnj.net/CivicAlerts.aspx?aid=260",
+      "title": "Leaf Collection Season Extended",
+      "desc": "",
+      "url": "https://www.ridgewoodnj.net/CivicAlerts.aspx?aid=260",
+      "date": "2026-12-11",
+      "type": "Duyuru",
+      "source": "Village of Ridgewood",
+      "scope": "county",
+      "counties": [
+        "Bergen"
       ],
       "c": 0
     },

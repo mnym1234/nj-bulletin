@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-14T12:32:37.245468+00:00",
-  "last_successful_update": "2026-12-14T12:32:34.216254+00:00",
+  "checked_at": "2026-12-15T12:22:19.937310+00:00",
+  "last_successful_update": "2026-12-15T12:22:16.428952+00:00",
   "status": "degraded",
   "active_sources": 22,
   "sources": {
@@ -14,11 +14,11 @@
     },
     "Borough of Paramus": {
       "ok": true,
-      "count": 1
+      "count": 2
     },
     "City of Clifton": {
       "ok": true,
-      "count": 2
+      "count": 4
     },
     "City of Englewood": {
       "ok": true,
@@ -34,7 +34,7 @@
     },
     "City of Summit": {
       "ok": true,
-      "count": 7
+      "count": 9
     },
     "Consumer Financial Protection Bureau": {
       "ok": false,
@@ -64,7 +64,7 @@
     },
     "Morris Township": {
       "ok": true,
-      "count": 10
+      "count": 9
     },
     "NJ Office of the Attorney General": {
       "ok": true,
@@ -84,7 +84,7 @@
     },
     "Town of Hackettstown": {
       "ok": true,
-      "count": 5
+      "count": 6
     },
     "Town of Newton": {
       "ok": true,
@@ -92,11 +92,11 @@
     },
     "Township of Union": {
       "ok": true,
-      "count": 11
+      "count": 10
     },
     "Township of West Orange": {
       "ok": true,
-      "count": 8
+      "count": 10
     },
     "U.S. Department of Labor": {
       "ok": false,
