@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-15T12:22:19.937310+00:00",
-  "last_successful_update": "2026-12-15T12:22:16.428952+00:00",
+  "checked_at": "2026-12-16T11:37:51.288018+00:00",
+  "last_successful_update": "2026-12-16T11:37:48.282850+00:00",
   "status": "degraded",
   "active_sources": 22,
   "sources": {
@@ -10,7 +10,7 @@
     },
     "Borough of Madison": {
       "ok": true,
-      "count": 4
+      "count": 5
     },
     "Borough of Paramus": {
       "ok": true,
@@ -64,7 +64,7 @@
     },
     "Morris Township": {
       "ok": true,
-      "count": 9
+      "count": 10
     },
     "NJ Office of the Attorney General": {
       "ok": true,
@@ -88,11 +88,11 @@
     },
     "Town of Newton": {
       "ok": true,
-      "count": 3
+      "count": 5
     },
     "Township of Union": {
       "ok": true,
-      "count": 10
+      "count": 9
     },
     "Township of West Orange": {
       "ok": true,
