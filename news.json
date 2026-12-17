@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T11:37:48.282850+00:00",
+  "updated": "2026-12-17T11:28:47.994377+00:00",
   "sources": {
     "housing assistance": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "employment authorization": {
       "ok": true,
-      "count": 4
+      "count": 3
     },
     "adjustment of status": {
       "ok": true,
@@ -23,11 +23,11 @@
     },
     "income tax": {
       "ok": true,
-      "count": 3
+      "count": 2
     },
     "minimum wage": {
       "ok": true,
-      "count": 6
+      "count": 5
     },
     "New Jersey": {
       "ok": true,
@@ -70,64 +70,64 @@
       "count": 25
     },
     "Town of Newton": {
-      "ok": true,
-      "count": 5
+      "ok": false,
+      "error": "<urlopen error timed out>"
     },
     "Sparta Township": {
-      "ok": true,
-      "count": 3
+      "ok": false,
+      "error": "<urlopen error timed out>"
     },
     "City of Passaic": {
-      "ok": true,
-      "count": 4
+      "ok": false,
+      "error": "<urlopen error timed out>"
     },
     "City of Clifton": {
-      "ok": true,
-      "count": 4
+      "ok": false,
+      "error": "<urlopen error timed out>"
     },
     "City of Newark": {
       "ok": true,
       "count": 11
     },
     "Township of West Orange": {
-      "ok": true,
-      "count": 10
+      "ok": false,
+      "error": "<urlopen error timed out>"
     },
     "Morris Township": {
-      "ok": true,
-      "count": 10
+      "ok": false,
+      "error": "<urlopen error timed out>"
     },
     "Borough of Madison": {
-      "ok": true,
-      "count": 5
+      "ok": false,
+      "error": "<urlopen error timed out>"
     },
     "Borough of Paramus": {
-      "ok": true,
-      "count": 2
+      "ok": false,
+      "error": "<urlopen error timed out>"
     },
     "City of Englewood": {
-      "ok": true,
-      "count": 1
+      "ok": false,
+      "error": "<urlopen error timed out>"
     },
     "Village of Ridgewood": {
-      "ok": true,
-      "count": 2
+      "ok": false,
+      "error": "<urlopen error timed out>"
     },
     "County of Union": {
       "ok": true,
       "count": 25
     },
     "City of Summit": {
-      "ok": true,
-      "count": 9
+      "ok": false,
+      "error": "<urlopen error timed out>"
     },
     "Township of Union": {
-      "ok": true,
-      "count": 9
+      "ok": false,
+      "error": "<urlopen error timed out>"
     },
     "Town of Hackettstown": {
-      "ok": true,
-      "count": 6
+      "ok": false,
+      "error": "<urlopen error timed out>"
     },
     "Bergen County": {
       "ok": true,
@@ -149,24 +149,24 @@
       "errors": 0
     },
     "Borough of Madison": {
-      "ok": true,
-      "count": 5,
-      "errors": 0
+      "ok": false,
+      "count": 0,
+      "errors": 1
     },
     "Borough of Paramus": {
-      "ok": true,
-      "count": 2,
-      "errors": 0
+      "ok": false,
+      "count": 0,
+      "errors": 1
     },
     "City of Clifton": {
-      "ok": true,
-      "count": 4,
-      "errors": 0
+      "ok": false,
+      "count": 0,
+      "errors": 1
     },
     "City of Englewood": {
-      "ok": true,
-      "count": 1,
-      "errors": 0
+      "ok": false,
+      "count": 0,
+      "errors": 1
     },
     "City of Newark": {
       "ok": true,
@@ -174,14 +174,14 @@
       "errors": 0
     },
     "City of Passaic": {
-      "ok": true,
-      "count": 4,
-      "errors": 0
+      "ok": false,
+      "count": 0,
+      "errors": 1
     },
     "City of Summit": {
-      "ok": true,
-      "count": 9,
-      "errors": 0
+      "ok": false,
+      "count": 0,
+      "errors": 1
     },
     "Consumer Financial Protection Bureau": {
       "ok": false,
@@ -200,7 +200,7 @@
     },
     "Federal Register": {
       "ok": true,
-      "count": 13,
+      "count": 12,
       "errors": 0
     },
     "Federal Trade Commission": {
@@ -214,9 +214,9 @@
       "errors": 0
     },
     "Morris Township": {
-      "ok": true,
-      "count": 10,
-      "errors": 0
+      "ok": false,
+      "count": 0,
+      "errors": 1
     },
     "NJ Office of the Attorney General": {
       "ok": true,
@@ -229,9 +229,9 @@
       "errors": 0
     },
     "Sparta Township": {
-      "ok": true,
-      "count": 3,
-      "errors": 0
+      "ok": false,
+      "count": 0,
+      "errors": 1
     },
     "Sussex County": {
       "ok": true,
@@ -239,24 +239,24 @@
       "errors": 0
     },
     "Town of Hackettstown": {
-      "ok": true,
-      "count": 6,
-      "errors": 0
+      "ok": false,
+      "count": 0,
+      "errors": 1
     },
     "Town of Newton": {
-      "ok": true,
-      "count": 5,
-      "errors": 0
+      "ok": false,
+      "count": 0,
+      "errors": 1
     },
     "Township of Union": {
-      "ok": true,
-      "count": 9,
-      "errors": 0
+      "ok": false,
+      "count": 0,
+      "errors": 1
     },
     "Township of West Orange": {
-      "ok": true,
-      "count": 10,
-      "errors": 0
+      "ok": false,
+      "count": 0,
+      "errors": 1
     },
     "U.S. Department of Labor": {
       "ok": false,
@@ -264,12 +264,90 @@
       "errors": 1
     },
     "Village of Ridgewood": {
-      "ok": true,
-      "count": 2,
-      "errors": 0
+      "ok": false,
+      "count": 0,
+      "errors": 1
     }
   },
   "items": [
+    {
+      "id": "https://www.sussex.nj.us/DocumentCenter/View/4784/Sussex-County-Warming-Centers-Nov-2026-PDF",
+      "title": "Sussex County Warming Centers & Charging Stations",
+      "desc": "Stay warm in the cool weather! Warming centers and charging stations are available across available Sussex County library locations and other municipal facilities. Click on the link below to view a list of all available locations.",
+      "url": "https://www.sussex.nj.us/DocumentCenter/View/4784/Sussex-County-Warming-Centers-Nov-2026-PDF",
+      "date": "2026-12-16",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.njoag.gov/new-jersey-division-of-gaming-enforcement-announces-november-2026-total-gaming-revenue-results/",
+      "title": "New Jersey Division of Gaming Enforcement Announces November 2026 Total Gaming Revenue Results",
+      "desc": "Today the New Jersey Division of Gaming Enforcement announced the July 2026 total gaming revenue results. The post New Jersey Division of Gaming Enforcement Announces November 2026 Total Gaming Revenue Results appeared first on New Jersey Office of Attorney General .",
+      "url": "https://www.njoag.gov/new-jersey-division-of-gaming-enforcement-announces-november-2026-total-gaming-revenue-results/",
+      "date": "2026-12-16",
+      "type": "Duyuru",
+      "source": "NJ Office of the Attorney General",
+      "scope": "state",
+      "counties": [],
+      "c": 4
+    },
+    {
+      "id": "https://www.njoag.gov/new-jersey-bipartisan-multistate-coalition-sue-pjm-seeking-reforms/",
+      "title": "New Jersey, Bipartisan Multistate Coalition Sue PJM Seeking Reforms",
+      "desc": "New Jersey and a bipartisan multistate coalition filed a complaint with the Federal Energy Regulatory Commission (FERC) demanding significant reforms to PJM Interconnection LLC amid a widespread affordability and reliability crisis affecting electricity across all 14 states and territories served by PJM. The post New J",
+      "url": "https://www.njoag.gov/new-jersey-bipartisan-multistate-coalition-sue-pjm-seeking-reforms/",
+      "date": "2026-12-16",
+      "type": "Duyuru",
+      "source": "NJ Office of the Attorney General",
+      "scope": "state",
+      "counties": [],
+      "c": 4
+    },
+    {
+      "id": "https://www.njeda.gov/njeda-awards-35m-in-grants-for-nine-large-scale-clean-energy-projects/?utm_source=rss&utm_medium=rss&utm_campaign=njeda-awards-35m-in-grants-for-nine-large-scale-clean-energy-projects",
+      "title": "NJEDA Awards $35M in Grants for Nine Large-Scale Clean Energy Projects",
+      "desc": "TRENTON, N.J. (December 16, 2026) – Today, the New Jersey Economic Development Authority (NJEDA) Board approved $35.2 million in grant awards to nine large-scale decarbonization and energy efficiency projects under Phase 2 of the Reducing Emissions through Retrofits, Optimization, Fuel-Switching, and Innovative Technol",
+      "url": "https://www.njeda.gov/njeda-awards-35m-in-grants-for-nine-large-scale-clean-energy-projects/?utm_source=rss&utm_medium=rss&utm_campaign=njeda-awards-35m-in-grants-for-nine-large-scale-clean-energy-projects",
+      "date": "2026-12-16",
+      "type": "Duyuru",
+      "source": "NJEDA",
+      "scope": "state",
+      "counties": [],
+      "c": 2
+    },
+    {
+      "id": "https://bergencountynj.gov/press-releases/bergen-winter-wonderland-week-4-schedule/",
+      "title": "BERGEN WINTER WONDERLAND WEEK 4 SCHEDULE",
+      "desc": "PARAMUS, NJ – Bergen County Executive James J. Tedesco, III, the Board of Commissioners, the Bergen County Parks Department, and presenting sponsor Bergen New Bridge Medical Center are welcoming you back to Winter Wonderland for its fourth week, packed with more live entertainment and all the holiday family fun you cou",
+      "url": "https://bergencountynj.gov/press-releases/bergen-winter-wonderland-week-4-schedule/",
+      "date": "2026-12-16",
+      "type": "Duyuru",
+      "source": "Bergen County",
+      "scope": "county",
+      "counties": [
+        "Bergen"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://bergencountynj.gov/press-releases/bergen-county-approves-nearly-23-million-in-2026-open-space-trust-fund-grants/",
+      "title": "BERGEN COUNTY APPROVES NEARLY $23 MILLION IN 2026 OPEN SPACE TRUST FUND GRANTS",
+      "desc": "Bergen County Executive James J. Tedesco, III and the Bergen County Board of Commissioners announce the adoption of nearly $23 million in grants through the Bergen County Open Space, Recreation, Floodplain Protection, Farmland and Historic Preservation Trust Fund. The $22,998,800 in funding will support 66 projects thr",
+      "url": "https://bergencountynj.gov/press-releases/bergen-county-approves-nearly-23-million-in-2026-open-space-trust-fund-grants/",
+      "date": "2026-12-16",
+      "type": "Duyuru",
+      "source": "Bergen County",
+      "scope": "county",
+      "counties": [
+        "Bergen"
+      ],
+      "c": 0
+    },
     {
       "id": "https://www.sussex.nj.us/DocumentCenter/View/4960/Notice-of-Andover-Twp-Recount-Emergency-Meeting-12-15-26-PDF",
       "title": "Sussex County Board of Elections Special Notice of Emergency Meeting",

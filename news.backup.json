@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T12:22:16.428952+00:00",
+  "updated": "2026-12-16T11:37:48.282850+00:00",
   "sources": {
     "housing assistance": {
       "ok": true,
@@ -71,7 +71,7 @@
     },
     "Town of Newton": {
       "ok": true,
-      "count": 3
+      "count": 5
     },
     "Sparta Township": {
       "ok": true,
@@ -95,11 +95,11 @@
     },
     "Morris Township": {
       "ok": true,
-      "count": 9
+      "count": 10
     },
     "Borough of Madison": {
       "ok": true,
-      "count": 4
+      "count": 5
     },
     "Borough of Paramus": {
       "ok": true,
@@ -123,7 +123,7 @@
     },
     "Township of Union": {
       "ok": true,
-      "count": 10
+      "count": 9
     },
     "Town of Hackettstown": {
       "ok": true,
@@ -150,7 +150,7 @@
     },
     "Borough of Madison": {
       "ok": true,
-      "count": 4,
+      "count": 5,
       "errors": 0
     },
     "Borough of Paramus": {
@@ -215,7 +215,7 @@
     },
     "Morris Township": {
       "ok": true,
-      "count": 9,
+      "count": 10,
       "errors": 0
     },
     "NJ Office of the Attorney General": {
@@ -245,12 +245,12 @@
     },
     "Town of Newton": {
       "ok": true,
-      "count": 3,
+      "count": 5,
       "errors": 0
     },
     "Township of Union": {
       "ok": true,
-      "count": 10,
+      "count": 9,
       "errors": 0
     },
     "Township of West Orange": {
@@ -270,6 +270,196 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.sussex.nj.us/DocumentCenter/View/4960/Notice-of-Andover-Twp-Recount-Emergency-Meeting-12-15-26-PDF",
+      "title": "Sussex County Board of Elections Special Notice of Emergency Meeting",
+      "desc": "The Board of Election Commissioners held an emergency meeting today, Tuesday, December 15, 2026, at 12:30 pm at the Board of Elections, 83 Spring Street, Newton, NJ. Please see attached notice for more information.",
+      "url": "https://www.sussex.nj.us/DocumentCenter/View/4960/Notice-of-Andover-Twp-Recount-Emergency-Meeting-12-15-26-PDF",
+      "date": "2026-12-15",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.rosenet.org/CivicAlerts.aspx?aid=744",
+      "title": "Robert H. Conley Forest Preserve",
+      "desc": "On December 14, the Borough Council named Madison’s 47.6 acres of the Drew Forest the Robert H. Conley Forest Preserve, honoring Mayor Conley’s leadership in protecting the woods. Zuck Arboretum and Hepburn Woods will retain their names.",
+      "url": "https://www.rosenet.org/CivicAlerts.aspx?aid=744",
+      "date": "2026-12-15",
+      "type": "Duyuru",
+      "source": "Borough of Madison",
+      "scope": "county",
+      "counties": [
+        "Morris"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.njoag.gov/new-jersey-announces-multistate-settlement-with-hr-block-for-intentionally-diverting-low-income-taxpayers-away-from-free-file-program/",
+      "title": "New Jersey Announces Multistate Settlement with H&R Block For Intentionally Diverting Low-Income Taxpayers Away From “Free File” Program",
+      "desc": "Attorney General Jennifer Davenport and the Division of Consumer Affairs announced a settlement with H&R Block resolving a multistate investigation into the company’s alleged consumer protection violations in its marketing of online tax preparation products and its practices involving the IRS Free File Program. The pos",
+      "url": "https://www.njoag.gov/new-jersey-announces-multistate-settlement-with-hr-block-for-intentionally-diverting-low-income-taxpayers-away-from-free-file-program/",
+      "date": "2026-12-15",
+      "type": "Duyuru",
+      "source": "NJ Office of the Attorney General",
+      "scope": "state",
+      "counties": [],
+      "c": 4
+    },
+    {
+      "id": "https://www.njoag.gov/ag-davenport-multistate-coalition-welcome-ruling-halting-trump-administrations-attempts-to-add-unlawful-conditions-on-federal-counterterrorism-funding/",
+      "title": "AG Davenport, Multistate Coalition Welcome Ruling Halting Trump Administration’s Attempts to Add Unlawful Conditions on Federal Counterterrorism Funding",
+      "desc": "Attorney General Jennifer Davenport co-led a coalition of 26 other states in winning an important ruling from a federal district court that halts the Trump Administration’s continued attempts to put at risk billions of dollars in federal counterterrorism, disaster preparedness, and public safety funding. The post AG Da",
+      "url": "https://www.njoag.gov/ag-davenport-multistate-coalition-welcome-ruling-halting-trump-administrations-attempts-to-add-unlawful-conditions-on-federal-counterterrorism-funding/",
+      "date": "2026-12-15",
+      "type": "Duyuru",
+      "source": "NJ Office of the Attorney General",
+      "scope": "state",
+      "counties": [],
+      "c": 4
+    },
+    {
+      "id": "https://www.njeda.gov/meeting-notice-njeda-board-retreat-thursday-december-17-2026/?utm_source=rss&utm_medium=rss&utm_campaign=meeting-notice-njeda-board-retreat-thursday-december-17-2026",
+      "title": "Meeting Notice – NJEDA Board Retreat: Thursday, December 17, 2026",
+      "desc": "The New Jersey Economic Development Authority will meet in person to discuss strategic planning topics at a Board Retreat on Thursday, December 17, 2026, at 10:00 AM at the H-1 Tower at THE HELIX, 20 French Street, New Brunswick, NJ 08901. The post Meeting Notice – NJEDA Board Retreat: Thursday, December 17, 2026 appea",
+      "url": "https://www.njeda.gov/meeting-notice-njeda-board-retreat-thursday-december-17-2026/?utm_source=rss&utm_medium=rss&utm_campaign=meeting-notice-njeda-board-retreat-thursday-december-17-2026",
+      "date": "2026-12-15",
+      "type": "Duyuru",
+      "source": "NJEDA",
+      "scope": "state",
+      "counties": [],
+      "c": 2
+    },
+    {
+      "id": "https://www.newtontownhall.com/CivicAlerts.aspx?aid=1810",
+      "title": "IMPORTANT NOTICE - PM CONSTRUCTION",
+      "desc": "",
+      "url": "https://www.newtontownhall.com/CivicAlerts.aspx?aid=1810",
+      "date": "2026-12-15",
+      "type": "Duyuru",
+      "source": "Town of Newton",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.newtontownhall.com/CivicAlerts.aspx?aid=1544",
+      "title": "SUSSEX COUNTY DIVISION OF HEALTH NEWSLETTER",
+      "desc": "",
+      "url": "https://www.newtontownhall.com/CivicAlerts.aspx?aid=1544",
+      "date": "2026-12-15",
+      "type": "Duyuru",
+      "source": "Town of Newton",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.morristwp.com/CivicAlerts.aspx?aid=2125",
+      "title": "NOTICE OF ACTIONS TAKEN BY THE BOARD OF ADJUSTMENT - DECEMBER 14, 2026",
+      "desc": "PLEASE TAKE NOTICE, that on the 14th day of December, 2026 the Board of Adjustment of the Township of Morris in the County of Morris took the following actions...",
+      "url": "https://www.morristwp.com/CivicAlerts.aspx?aid=2125",
+      "date": "2026-12-15",
+      "type": "Duyuru",
+      "source": "Morris Township",
+      "scope": "county",
+      "counties": [
+        "Morris"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.morristwp.com/CivicAlerts.aspx?aid=2122",
+      "title": "NOTICE OF ACTIONS TAKEN BY THE PLANNING BOARD - DECEMBER 7, 2026",
+      "desc": "PLEASE TAKE NOTICE that the Planning Board of the Township of Morris held its regular meeting on Monday, December 7, 2026, at 7:00 P.M. in the Municipal Building, 50 Woodland Avenue, Convent Station, New Jersey, and took the following action...",
+      "url": "https://www.morristwp.com/CivicAlerts.aspx?aid=2122",
+      "date": "2026-12-15",
+      "type": "Duyuru",
+      "source": "Morris Township",
+      "scope": "county",
+      "counties": [
+        "Morris"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.hackettstown.net/CivicAlerts.aspx?aid=255",
+      "title": "Hackettstown’s 4th Annual New Year’s Eve Blast and M&M’S® Ball Drop",
+      "desc": "",
+      "url": "https://www.hackettstown.net/CivicAlerts.aspx?aid=255",
+      "date": "2026-12-15",
+      "type": "Duyuru",
+      "source": "Town of Hackettstown",
+      "scope": "county",
+      "counties": [
+        "Warren"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cliftonnj.org/CivicAlerts.aspx?aid=1085",
+      "title": "2027 City of Clifton Official Tower Application",
+      "desc": "",
+      "url": "https://www.cliftonnj.org/CivicAlerts.aspx?aid=1085",
+      "date": "2026-12-15",
+      "type": "Duyuru",
+      "source": "City of Clifton",
+      "scope": "county",
+      "counties": [
+        "Passaic"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2768",
+      "title": "City schedule changes and closures for Christmas and New Year’s",
+      "desc": "City offices and the Transfer Station will be closed on December 25 and January 1; Transfer Station to close at 2PM on December 24. No recycling collection on Christmas Day or New Year's Day; both collections pushed to the next day (Saturday).",
+      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2768",
+      "date": "2026-12-15",
+      "type": "Duyuru",
+      "source": "City of Summit",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2391",
+      "title": "Road Work Information",
+      "desc": "Click on the link below to view upcoming road work information.",
+      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2391",
+      "date": "2026-12-15",
+      "type": "Duyuru",
+      "source": "City of Summit",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://essexcountynj.org/notice-to-bidders-about-procurement-opportunities-december-15/",
+      "title": "Notice to Bidders about Procurement Opportunities (December 15)",
+      "desc": "",
+      "url": "https://essexcountynj.org/notice-to-bidders-about-procurement-opportunities-december-15/",
+      "date": "2026-12-15",
+      "type": "Duyuru",
+      "source": "Essex County",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
     {
       "id": "https://www.westorange.org/CivicAlerts.aspx?aid=4676",
       "title": "Planning Board Special Meeting on 12/16 at 7PM (virtual)",
@@ -337,34 +527,6 @@
       "scope": "state",
       "counties": [],
       "c": 4
-    },
-    {
-      "id": "https://www.hackettstown.net/CivicAlerts.aspx?aid=255",
-      "title": "Hackettstown’s 4th Annual New Year’s Eve Blast and M&M’S® Ball Drop",
-      "desc": "",
-      "url": "https://www.hackettstown.net/CivicAlerts.aspx?aid=255",
-      "date": "2026-12-14",
-      "type": "Duyuru",
-      "source": "Town of Hackettstown",
-      "scope": "county",
-      "counties": [
-        "Warren"
-      ],
-      "c": 0
-    },
-    {
-      "id": "https://www.cliftonnj.org/CivicAlerts.aspx?aid=1085",
-      "title": "2027 City of Clifton Official Tower Application",
-      "desc": "",
-      "url": "https://www.cliftonnj.org/CivicAlerts.aspx?aid=1085",
-      "date": "2026-12-14",
-      "type": "Duyuru",
-      "source": "City of Clifton",
-      "scope": "county",
-      "counties": [
-        "Passaic"
-      ],
-      "c": 0
     },
     {
       "id": "https://www.cliftonnj.org/CivicAlerts.aspx?aid=1059",
@@ -439,7 +601,7 @@
     {
       "id": "https://essexcountynj.org/essex-county-hsac-meeting-of-dec-17-is-cancelled/",
       "title": "Essex County HSAC Meeting of Dec. 17 is Cancelled",
-      "desc": "Published on December 14, 2026",
+      "desc": "",
       "url": "https://essexcountynj.org/essex-county-hsac-meeting-of-dec-17-is-cancelled/",
       "date": "2026-12-14",
       "type": "Duyuru",
@@ -453,7 +615,7 @@
     {
       "id": "https://essexcountynj.org/essex-county-executive-divincenzo-announces-the-essex-county-parks-administration-building-renovation-has-earned-the-donald-t-dust-award-from-newark-landmarks/",
       "title": "ESSEX COUNTY EXECUTIVE DIVINCENZO ANNOUNCES THE ESSEX COUNTY PARKS ADMINISTRATION BUILDING RENOVATION HAS EARNED THE DONALD T. DUST AWARD FROM NEWARK LANDMARKS",
-      "desc": "Published on December 14, 2026 Newark, NJ – Essex County Executive Joseph N. DiVincenzo, Jr. announced that Newark Landmarks awarded the Essex County Parks Administration Building with the Donald T. Dust Award, which recognizes agencies for their historic preservation efforts in the City of Newark....",
+      "desc": "Newark, NJ – Essex County Executive Joseph N. DiVincenzo, Jr. announced that Newark Landmarks awarded the Essex County Parks Administration Building with the Donald T. Dust Award, which recognizes agencies for their historic preservation efforts in the City of Newark. Essex County completed a $12...",
       "url": "https://essexcountynj.org/essex-county-executive-divincenzo-announces-the-essex-county-parks-administration-building-renovation-has-earned-the-donald-t-dust-award-from-newark-landmarks/",
       "date": "2026-12-14",
       "type": "Duyuru",
@@ -603,20 +765,6 @@
       "title": "Package Theft Safety Tips",
       "desc": "With an increase in e-commerce transactions during the holiday season, it is important for residents and businesses to ensure the safe delivery of packages. Click on the link below to view safety tips from the Summit Police Department.",
       "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2757",
-      "date": "2026-12-11",
-      "type": "Duyuru",
-      "source": "City of Summit",
-      "scope": "county",
-      "counties": [
-        "Union"
-      ],
-      "c": 0
-    },
-    {
-      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2391",
-      "title": "Road Work Information",
-      "desc": "Click on the link below to view upcoming road work information.",
-      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2391",
       "date": "2026-12-11",
       "type": "Duyuru",
       "source": "City of Summit",
@@ -1069,23 +1217,9 @@
       "c": 0
     },
     {
-      "id": "https://www.morristwp.com/CivicAlerts.aspx?aid=2122",
-      "title": "NOTICE OF ACTIONS TAKEN BY THE PLANNING BOARD - DECEMBER 7, 2026",
-      "desc": "PLEASE TAKE NOTICE that the Planning Board of the Township of Morris held its regular meeting on Monday, December 7, 2026, at 7:00 P.M. in the Municipal Building, 50 Woodland Avenue, Convent Station, New Jersey, and took the following action...",
-      "url": "https://www.morristwp.com/CivicAlerts.aspx?aid=2122",
-      "date": "2026-12-08",
-      "type": "Duyuru",
-      "source": "Morris Township",
-      "scope": "county",
-      "counties": [
-        "Morris"
-      ],
-      "c": 0
-    },
-    {
       "id": "https://essexcountynj.org/notice-to-bidders-about-procurement-opportunities-december-8/",
       "title": "Notice to Bidders About Procurement Opportunities (December 8)",
-      "desc": "Published on December 8, 2026",
+      "desc": "",
       "url": "https://essexcountynj.org/notice-to-bidders-about-procurement-opportunities-december-8/",
       "date": "2026-12-08",
       "type": "Duyuru",
@@ -1099,7 +1233,7 @@
     {
       "id": "https://essexcountynj.org/essex-county-recreation-open-space-trust-fund-advisory-board-meeting-dec-15/",
       "title": "Essex County Recreation & Open Space Trust Fund Advisory Board Meeting: Dec. 15",
-      "desc": "Published on December 8, 2026",
+      "desc": "",
       "url": "https://essexcountynj.org/essex-county-recreation-open-space-trust-fund-advisory-board-meeting-dec-15/",
       "date": "2026-12-08",
       "type": "Duyuru",
@@ -1197,7 +1331,7 @@
     {
       "id": "https://essexcountynj.org/essex-county-2026-cdbg-change-of-scope-repaving-project/",
       "title": "Essex County 2026 CDBG Change of Scope: Repaving Project",
-      "desc": "Published on December 7, 2026",
+      "desc": "",
       "url": "https://essexcountynj.org/essex-county-2026-cdbg-change-of-scope-repaving-project/",
       "date": "2026-12-07",
       "type": "Duyuru",
@@ -1211,7 +1345,7 @@
     {
       "id": "https://essexcountynj.org/essex-county-2025-cdbg-change-of-scope-essex-newark-legal-services/",
       "title": "Essex County 2025 CDBG Change of Scope: Essex-Newark Legal Services",
-      "desc": "Published on December 7, 2026",
+      "desc": "",
       "url": "https://essexcountynj.org/essex-county-2025-cdbg-change-of-scope-essex-newark-legal-services/",
       "date": "2026-12-07",
       "type": "Duyuru",
@@ -1757,7 +1891,7 @@
     {
       "id": "https://essexcountynj.org/notice-to-bidders-about-procurement-opportunities-december-1/",
       "title": "Notice to Bidders About Procurement Opportunities (December 1)",
-      "desc": "Published on December 1, 2026",
+      "desc": "",
       "url": "https://essexcountynj.org/notice-to-bidders-about-procurement-opportunities-december-1/",
       "date": "2026-12-01",
       "type": "Duyuru",
@@ -1893,7 +2027,7 @@
     {
       "id": "https://essexcountynj.org/contractor-sought-for-essex-county-home-improvement-program/",
       "title": "Contractor Sought for Essex County Home Improvement Program",
-      "desc": "Published on November 30, 2026",
+      "desc": "",
       "url": "https://essexcountynj.org/contractor-sought-for-essex-county-home-improvement-program/",
       "date": "2026-11-30",
       "type": "Duyuru",
@@ -2201,7 +2335,7 @@
     {
       "id": "https://essexcountynj.org/notice-to-bidders-about-procurement-opportunities-november-24/",
       "title": "Notice to Bidders about Procurement Opportunities (November 24)",
-      "desc": "Published on November 24, 2026",
+      "desc": "",
       "url": "https://essexcountynj.org/notice-to-bidders-about-procurement-opportunities-november-24/",
       "date": "2026-11-24",
       "type": "Duyuru",
@@ -3622,20 +3756,6 @@
       "desc": "FOR IMMEDIATE RELEASE: September 22, 2026 CONTACT: Karina Diaz, Hudson County Executive’s Office PHONE: 201-795-6200 Jersey City, NJ - Today, Hudson County Executive Craig Guy appointed Desiree Grace, Esq. to lead […] The post Hudson County Executive Craig Guy Announces Appointment of Desiree Grace to Lead County’s Fir",
       "url": "https://www.hcnj.us/blog/2026/09/22/hudson-county-executive-craig-guy-announces-appointment-of-desiree-grace-to-lead-countys-first-ever-office-of-inspector-general/",
       "date": "2026-09-22",
-      "type": "Duyuru",
-      "source": "Hudson County",
-      "scope": "county",
-      "counties": [
-        "Hudson"
-      ],
-      "c": 0
-    },
-    {
-      "id": "https://www.hcnj.us/blog/2026/09/16/hudson-county-executive-craig-guy-encourages-hudson-county-residents-to-register-for-saturdays-5th-annual-strides-for-safety-5k/",
-      "title": "Hudson County Executive Craig Guy Encourages Hudson County Residents to Register for Saturday’s 5th Annual Strides for Safety 5K",
-      "desc": "FOR IMMEDIATE RELEASE: September 16, 2026 CONTACT: Karina Diaz, Hudson County Executive’s Office PHONE: 201-795-6200 Annual race against gun violence returns this Saturday with Free Kids Fun Run and Waived […] The post Hudson County Executive Craig Guy Encourages Hudson County Residents to Register for Saturday’s 5th A",
-      "url": "https://www.hcnj.us/blog/2026/09/16/hudson-county-executive-craig-guy-encourages-hudson-county-residents-to-register-for-saturdays-5th-annual-strides-for-safety-5k/",
-      "date": "2026-09-16",
       "type": "Duyuru",
       "source": "Hudson County",
       "scope": "county",
