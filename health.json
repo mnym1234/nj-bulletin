@@ -1,46 +1,40 @@
 {
-  "checked_at": "2026-12-17T11:30:47.067442+00:00",
-  "last_successful_update": "2026-12-17T11:28:47.994377+00:00",
+  "checked_at": "2026-12-18T11:29:54.107908+00:00",
+  "last_successful_update": "2026-12-18T11:29:51.094655+00:00",
   "status": "degraded",
-  "active_sources": 9,
+  "active_sources": 22,
   "sources": {
     "Bergen County": {
       "ok": true,
       "count": 10
     },
     "Borough of Madison": {
-      "ok": false,
-      "count": 0,
-      "reason": "Son kontrolde kaynağa erişilemedi veya veri geçersiz."
+      "ok": true,
+      "count": 5
     },
     "Borough of Paramus": {
-      "ok": false,
-      "count": 0,
-      "reason": "Son kontrolde kaynağa erişilemedi veya veri geçersiz."
+      "ok": true,
+      "count": 2
     },
     "City of Clifton": {
-      "ok": false,
-      "count": 0,
-      "reason": "Son kontrolde kaynağa erişilemedi veya veri geçersiz."
+      "ok": true,
+      "count": 5
     },
     "City of Englewood": {
-      "ok": false,
-      "count": 0,
-      "reason": "Son kontrolde kaynağa erişilemedi veya veri geçersiz."
+      "ok": true,
+      "count": 1
     },
     "City of Newark": {
       "ok": true,
-      "count": 11
+      "count": 7
     },
     "City of Passaic": {
-      "ok": false,
-      "count": 0,
-      "reason": "Son kontrolde kaynağa erişilemedi veya veri geçersiz."
+      "ok": true,
+      "count": 4
     },
     "City of Summit": {
-      "ok": false,
-      "count": 0,
-      "reason": "Son kontrolde kaynağa erişilemedi veya veri geçersiz."
+      "ok": true,
+      "count": 10
     },
     "Consumer Financial Protection Bureau": {
       "ok": false,
@@ -69,9 +63,8 @@
       "count": 10
     },
     "Morris Township": {
-      "ok": false,
-      "count": 0,
-      "reason": "Son kontrolde kaynağa erişilemedi veya veri geçersiz."
+      "ok": true,
+      "count": 13
     },
     "NJ Office of the Attorney General": {
       "ok": true,
@@ -82,33 +75,28 @@
       "count": 10
     },
     "Sparta Township": {
-      "ok": false,
-      "count": 0,
-      "reason": "Son kontrolde kaynağa erişilemedi veya veri geçersiz."
+      "ok": true,
+      "count": 3
     },
     "Sussex County": {
       "ok": true,
       "count": 25
     },
     "Town of Hackettstown": {
-      "ok": false,
-      "count": 0,
-      "reason": "Son kontrolde kaynağa erişilemedi veya veri geçersiz."
+      "ok": true,
+      "count": 4
     },
     "Town of Newton": {
-      "ok": false,
-      "count": 0,
-      "reason": "Son kontrolde kaynağa erişilemedi veya veri geçersiz."
+      "ok": true,
+      "count": 5
     },
     "Township of Union": {
-      "ok": false,
-      "count": 0,
-      "reason": "Son kontrolde kaynağa erişilemedi veya veri geçersiz."
+      "ok": true,
+      "count": 10
     },
     "Township of West Orange": {
-      "ok": false,
-      "count": 0,
-      "reason": "Son kontrolde kaynağa erişilemedi veya veri geçersiz."
+      "ok": true,
+      "count": 9
     },
     "U.S. Department of Labor": {
       "ok": false,
@@ -116,9 +104,8 @@
       "reason": "Son kontrolde kaynağa erişilemedi veya veri geçersiz."
     },
     "Village of Ridgewood": {
-      "ok": false,
-      "count": 0,
-      "reason": "Son kontrolde kaynağa erişilemedi veya veri geçersiz."
+      "ok": true,
+      "count": 3
     }
   },
   "checks": {

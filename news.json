@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T11:28:47.994377+00:00",
+  "updated": "2026-12-18T11:29:51.094655+00:00",
   "sources": {
     "housing assistance": {
       "ok": true,
@@ -70,64 +70,64 @@
       "count": 25
     },
     "Town of Newton": {
-      "ok": false,
-      "error": "<urlopen error timed out>"
+      "ok": true,
+      "count": 5
     },
     "Sparta Township": {
-      "ok": false,
-      "error": "<urlopen error timed out>"
+      "ok": true,
+      "count": 3
     },
     "City of Passaic": {
-      "ok": false,
-      "error": "<urlopen error timed out>"
+      "ok": true,
+      "count": 4
     },
     "City of Clifton": {
-      "ok": false,
-      "error": "<urlopen error timed out>"
+      "ok": true,
+      "count": 5
     },
     "City of Newark": {
       "ok": true,
-      "count": 11
+      "count": 7
     },
     "Township of West Orange": {
-      "ok": false,
-      "error": "<urlopen error timed out>"
+      "ok": true,
+      "count": 9
     },
     "Morris Township": {
-      "ok": false,
-      "error": "<urlopen error timed out>"
+      "ok": true,
+      "count": 13
     },
     "Borough of Madison": {
-      "ok": false,
-      "error": "<urlopen error timed out>"
+      "ok": true,
+      "count": 5
     },
     "Borough of Paramus": {
-      "ok": false,
-      "error": "<urlopen error timed out>"
+      "ok": true,
+      "count": 2
     },
     "City of Englewood": {
-      "ok": false,
-      "error": "<urlopen error timed out>"
+      "ok": true,
+      "count": 1
     },
     "Village of Ridgewood": {
-      "ok": false,
-      "error": "<urlopen error timed out>"
+      "ok": true,
+      "count": 3
     },
     "County of Union": {
       "ok": true,
       "count": 25
     },
     "City of Summit": {
-      "ok": false,
-      "error": "<urlopen error timed out>"
+      "ok": true,
+      "count": 10
     },
     "Township of Union": {
-      "ok": false,
-      "error": "<urlopen error timed out>"
+      "ok": true,
+      "count": 10
     },
     "Town of Hackettstown": {
-      "ok": false,
-      "error": "<urlopen error timed out>"
+      "ok": true,
+      "count": 4
     },
     "Bergen County": {
       "ok": true,
@@ -149,39 +149,39 @@
       "errors": 0
     },
     "Borough of Madison": {
-      "ok": false,
-      "count": 0,
-      "errors": 1
+      "ok": true,
+      "count": 5,
+      "errors": 0
     },
     "Borough of Paramus": {
-      "ok": false,
-      "count": 0,
-      "errors": 1
+      "ok": true,
+      "count": 2,
+      "errors": 0
     },
     "City of Clifton": {
-      "ok": false,
-      "count": 0,
-      "errors": 1
+      "ok": true,
+      "count": 5,
+      "errors": 0
     },
     "City of Englewood": {
-      "ok": false,
-      "count": 0,
-      "errors": 1
+      "ok": true,
+      "count": 1,
+      "errors": 0
     },
     "City of Newark": {
       "ok": true,
-      "count": 11,
+      "count": 7,
       "errors": 0
     },
     "City of Passaic": {
-      "ok": false,
-      "count": 0,
-      "errors": 1
+      "ok": true,
+      "count": 4,
+      "errors": 0
     },
     "City of Summit": {
-      "ok": false,
-      "count": 0,
-      "errors": 1
+      "ok": true,
+      "count": 10,
+      "errors": 0
     },
     "Consumer Financial Protection Bureau": {
       "ok": false,
@@ -214,9 +214,9 @@
       "errors": 0
     },
     "Morris Township": {
-      "ok": false,
-      "count": 0,
-      "errors": 1
+      "ok": true,
+      "count": 13,
+      "errors": 0
     },
     "NJ Office of the Attorney General": {
       "ok": true,
@@ -229,9 +229,9 @@
       "errors": 0
     },
     "Sparta Township": {
-      "ok": false,
-      "count": 0,
-      "errors": 1
+      "ok": true,
+      "count": 3,
+      "errors": 0
     },
     "Sussex County": {
       "ok": true,
@@ -239,24 +239,24 @@
       "errors": 0
     },
     "Town of Hackettstown": {
-      "ok": false,
-      "count": 0,
-      "errors": 1
+      "ok": true,
+      "count": 4,
+      "errors": 0
     },
     "Town of Newton": {
-      "ok": false,
-      "count": 0,
-      "errors": 1
+      "ok": true,
+      "count": 5,
+      "errors": 0
     },
     "Township of Union": {
-      "ok": false,
-      "count": 0,
-      "errors": 1
+      "ok": true,
+      "count": 10,
+      "errors": 0
     },
     "Township of West Orange": {
-      "ok": false,
-      "count": 0,
-      "errors": 1
+      "ok": true,
+      "count": 9,
+      "errors": 0
     },
     "U.S. Department of Labor": {
       "ok": false,
@@ -264,12 +264,202 @@
       "errors": 1
     },
     "Village of Ridgewood": {
-      "ok": false,
-      "count": 0,
-      "errors": 1
+      "ok": true,
+      "count": 3,
+      "errors": 0
     }
   },
   "items": [
+    {
+      "id": "https://www.uniontownship.com/1188/MLK-Jr-Oratory-Competition",
+      "title": "MLK Jr. Oratory Competition: The Next Generation of Dreamers",
+      "desc": "Join us on Jan. 18, from 1-3 pm, for an exciting oratory competition and a vibrant celebration of music, dance, spoken word, and live performances.",
+      "url": "https://www.uniontownship.com/1188/MLK-Jr-Oratory-Competition",
+      "date": "2026-12-17",
+      "type": "Duyuru",
+      "source": "Township of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.sussex.nj.us/DocumentCenter/View/4967/12-17-2026-Special-Emergency-Meeting-Public-Notice-PDF",
+      "title": "Notice of Emergency Special Meeting (12/17/2026)",
+      "desc": "In compliance with the Open Public Meetings Act, Chapter 231, P.L. 1975, notice is hereby given that the Sussex County Board of Elections will be conducting a special emergency meeting at 12:00 pm on December 17, 2026 at the Board of Elections Office.",
+      "url": "https://www.sussex.nj.us/DocumentCenter/View/4967/12-17-2026-Special-Emergency-Meeting-Public-Notice-PDF",
+      "date": "2026-12-17",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.sussex.nj.us/DocumentCenter/View/4960/Notice-of-Andover-Twp-Recount-Emergency-Meeting-12-15-26-PDF",
+      "title": "Notice of Emergency Meeting (12/15/2026)",
+      "desc": "The Board of Election Commissioners held an emergency meeting today, Tuesday, December 15, 2026, at 12:30 pm at the Board of Elections, 83 Spring Street, Newton, NJ. Please see attached notice for more information.",
+      "url": "https://www.sussex.nj.us/DocumentCenter/View/4960/Notice-of-Andover-Twp-Recount-Emergency-Meeting-12-15-26-PDF",
+      "date": "2026-12-17",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.ridgewoodnj.net/CivicAlerts.aspx?aid=261",
+      "title": "2027 Parking Permits Available",
+      "desc": "",
+      "url": "https://www.ridgewoodnj.net/CivicAlerts.aspx?aid=261",
+      "date": "2026-12-17",
+      "type": "Duyuru",
+      "source": "Village of Ridgewood",
+      "scope": "county",
+      "counties": [
+        "Bergen"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.njoag.gov/suspended-trenton-police-officer-and-his-brother-plead-guilty-after-investigation-uncovers-drug-distribution-operation/",
+      "title": "Suspended Trenton Police Officer and His Brother Plead Guilty After Investigation Uncovers Drug Distribution Operation",
+      "desc": "Attorney General Jennifer Davenport and the Division of Criminal Justice (DCJ) announced that a suspended Trenton police officer has pleaded guilty after evidence consistent with drug distribution was found inside his home in Hamilton, along with a safe containing nearly $40,000 in cash. The post Suspended Trenton Poli",
+      "url": "https://www.njoag.gov/suspended-trenton-police-officer-and-his-brother-plead-guilty-after-investigation-uncovers-drug-distribution-operation/",
+      "date": "2026-12-17",
+      "type": "Duyuru",
+      "source": "NJ Office of the Attorney General",
+      "scope": "state",
+      "counties": [],
+      "c": 4
+    },
+    {
+      "id": "https://www.njoag.gov/state-medical-board-temporarily-suspends-license-of-new-jersey-pain-management-physician-for-alleged-sexual-misconduct/",
+      "title": "State Medical Board Temporarily Suspends License of New Jersey Pain Management Physician for Alleged Sexual Misconduct",
+      "desc": "Attorney General Jennifer Davenport and the Division of Consumer Affairs announced that the State Board of Medical Examiners temporarily suspended the license of interventional pain management physician Marcello Sammarone after finding credible evidence that he engaged in a pervasive pattern of sexual harassment and se",
+      "url": "https://www.njoag.gov/state-medical-board-temporarily-suspends-license-of-new-jersey-pain-management-physician-for-alleged-sexual-misconduct/",
+      "date": "2026-12-17",
+      "type": "Duyuru",
+      "source": "NJ Office of the Attorney General",
+      "scope": "state",
+      "counties": [],
+      "c": 4
+    },
+    {
+      "id": "https://www.njoag.gov/new-jersey-joins-multistate-coalition-in-securing-59-million-from-att-for-failing-to-protect-customers-data-from-two-major-data-breaches/",
+      "title": "New Jersey Joins Multistate Coalition in Securing $59 Million from AT&T for Failing to Protect Customers’ Data from Two Major Data Breaches",
+      "desc": "Attorney General Jennifer Davenport and the Division of Consumer Affairs announced a settlement with AT&T, Inc. (AT&T) resolving a multistate investigation into two data breaches that exposed the personal records of millions of customers nationwide. The post New Jersey Joins Multistate Coalition in Securing $59 Million",
+      "url": "https://www.njoag.gov/new-jersey-joins-multistate-coalition-in-securing-59-million-from-att-for-failing-to-protect-customers-data-from-two-major-data-breaches/",
+      "date": "2026-12-17",
+      "type": "Duyuru",
+      "source": "NJ Office of the Attorney General",
+      "scope": "state",
+      "counties": [],
+      "c": 4
+    },
+    {
+      "id": "https://www.morristwp.com/CivicAlerts.aspx?aid=2128",
+      "title": "NOTICE OF ORDINANCE ADOPTION 32-26",
+      "desc": "AN ORDINANCE OF THE TOWNSHIP OF MORRIS AMENDING CHAPTER 216 SECTION 3 OF THE UNIFORM CONSTRUCTION CODES",
+      "url": "https://www.morristwp.com/CivicAlerts.aspx?aid=2128",
+      "date": "2026-12-17",
+      "type": "Duyuru",
+      "source": "Morris Township",
+      "scope": "county",
+      "counties": [
+        "Morris"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.morristwp.com/CivicAlerts.aspx?aid=2127",
+      "title": "NOTICE OF ORDINANCE ADOPTION 30-26",
+      "desc": "AN ORDINANCE OF THE TOWNSHIP OF MORRIS REPEALING CHAPTER 514 ARTICLE III CATS",
+      "url": "https://www.morristwp.com/CivicAlerts.aspx?aid=2127",
+      "date": "2026-12-17",
+      "type": "Duyuru",
+      "source": "Morris Township",
+      "scope": "county",
+      "counties": [
+        "Morris"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.morristwp.com/CivicAlerts.aspx?aid=2126",
+      "title": "NOTICE OF ORDINANCE ADOPTION 29-26",
+      "desc": "AN ORDINANCE OF THE TOWNSHIP OF MORRIS AMENDING CHAPTER 233, DOGS AND OTHER ANIMALS",
+      "url": "https://www.morristwp.com/CivicAlerts.aspx?aid=2126",
+      "date": "2026-12-17",
+      "type": "Duyuru",
+      "source": "Morris Township",
+      "scope": "county",
+      "counties": [
+        "Morris"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2768",
+      "title": "City schedule changes and closures for Christmas and New Year’s",
+      "desc": "City offices and the Transfer Station will be closed on December 25 and January 1; Transfer Station to close at 2PM on December 24. No recycling collection on Christmas Day or New Year's Day; both collections pushed to the next day (Saturday).",
+      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2768",
+      "date": "2026-12-17",
+      "type": "Duyuru",
+      "source": "City of Summit",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://ucnj.org/press-releases/public-info/2026/12/17/2027-union-county-reorganization/",
+      "title": "2027 Union County Reorganization",
+      "desc": "Under the terms of the “Open Public Meetings Act” P.L.., 1975, C. 231, the 2027 Installation and Reorganization Meeting of the Board of County Commissioners of the County of Union will be held on Friday, January 1, 2027, at 11:00 a.m., in the Courtroom of the Honorable Assignment Judge Lisa Miralles Walsh, at the Union",
+      "url": "https://ucnj.org/press-releases/public-info/2026/12/17/2027-union-county-reorganization/",
+      "date": "2026-12-17",
+      "type": "Duyuru",
+      "source": "County of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://bergencountynj.gov/press-releases/bergen-county-to-replace-kinderkamack-road-bridge-over-pascack-brook/",
+      "title": "BERGEN COUNTY TO REPLACE KINDERKAMACK ROAD BRIDGE OVER PASCACK BROOK",
+      "desc": "Bergen County Executive James J. Tedesco III and the Bergen County Board of Commissioners announce that the County will move forward with the replacement of the Kinderkamack Road Bridge over the Pascack Brook, located between the Boroughs of Hillsdale and Westwood",
+      "url": "https://bergencountynj.gov/press-releases/bergen-county-to-replace-kinderkamack-road-bridge-over-pascack-brook/",
+      "date": "2026-12-17",
+      "type": "Duyuru",
+      "source": "Bergen County",
+      "scope": "county",
+      "counties": [
+        "Bergen"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.westorange.org/CivicAlerts.aspx?aid=4677",
+      "title": "Zoning Board Regular Meeting on 12/17 at 8PM",
+      "desc": "Click Here for Zoom Details",
+      "url": "https://www.westorange.org/CivicAlerts.aspx?aid=4677",
+      "date": "2026-12-16",
+      "type": "Duyuru",
+      "source": "Township of West Orange",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
     {
       "id": "https://www.sussex.nj.us/DocumentCenter/View/4784/Sussex-County-Warming-Centers-Nov-2026-PDF",
       "title": "Sussex County Warming Centers & Charging Stations",
@@ -321,6 +511,48 @@
       "c": 2
     },
     {
+      "id": "https://www.cliftonnj.org/CivicAlerts.aspx?aid=1086",
+      "title": "Passaic County Clerk Extended Office Hours",
+      "desc": "January - 2027",
+      "url": "https://www.cliftonnj.org/CivicAlerts.aspx?aid=1086",
+      "date": "2026-12-16",
+      "type": "Duyuru",
+      "source": "City of Clifton",
+      "scope": "county",
+      "counties": [
+        "Passaic"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2771",
+      "title": "December 15 Council Meeting Highlights",
+      "desc": "Read highlights from the December 15, 2026, Summit Common Council meeting.",
+      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2771",
+      "date": "2026-12-16",
+      "type": "Duyuru",
+      "source": "City of Summit",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://cannonballfilmfestival.org/#home",
+      "title": "Cannonball Film Festival",
+      "desc": "Join us in June 2027 for three days of short film screenings and hands-on craft practicums.",
+      "url": "https://cannonballfilmfestival.org/#home",
+      "date": "2026-12-16",
+      "type": "Duyuru",
+      "source": "Township of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
       "id": "https://bergencountynj.gov/press-releases/bergen-winter-wonderland-week-4-schedule/",
       "title": "BERGEN WINTER WONDERLAND WEEK 4 SCHEDULE",
       "desc": "PARAMUS, NJ – Bergen County Executive James J. Tedesco, III, the Board of Commissioners, the Bergen County Parks Department, and presenting sponsor Bergen New Bridge Medical Center are welcoming you back to Winter Wonderland for its fourth week, packed with more live entertainment and all the holiday family fun you cou",
@@ -345,20 +577,6 @@
       "scope": "county",
       "counties": [
         "Bergen"
-      ],
-      "c": 0
-    },
-    {
-      "id": "https://www.sussex.nj.us/DocumentCenter/View/4960/Notice-of-Andover-Twp-Recount-Emergency-Meeting-12-15-26-PDF",
-      "title": "Sussex County Board of Elections Special Notice of Emergency Meeting",
-      "desc": "The Board of Election Commissioners held an emergency meeting today, Tuesday, December 15, 2026, at 12:30 pm at the Board of Elections, 83 Spring Street, Newton, NJ. Please see attached notice for more information.",
-      "url": "https://www.sussex.nj.us/DocumentCenter/View/4960/Notice-of-Andover-Twp-Recount-Emergency-Meeting-12-15-26-PDF",
-      "date": "2026-12-15",
-      "type": "Duyuru",
-      "source": "Sussex County",
-      "scope": "county",
-      "counties": [
-        "Sussex"
       ],
       "c": 0
     },
@@ -493,20 +711,6 @@
       "scope": "county",
       "counties": [
         "Passaic"
-      ],
-      "c": 0
-    },
-    {
-      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2768",
-      "title": "City schedule changes and closures for Christmas and New Year’s",
-      "desc": "City offices and the Transfer Station will be closed on December 25 and January 1; Transfer Station to close at 2PM on December 24. No recycling collection on Christmas Day or New Year's Day; both collections pushed to the next day (Saturday).",
-      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2768",
-      "date": "2026-12-15",
-      "type": "Duyuru",
-      "source": "City of Summit",
-      "scope": "county",
-      "counties": [
-        "Union"
       ],
       "c": 0
     },
@@ -1075,7 +1279,7 @@
     {
       "id": "https://ucnj.org/press-releases/public-info/2026/12/10/ice-skating-cookies-and-a-visit-from-santa-union-county-brings-holiday-cheer-to-persons-with-disabilities-and-special-needs/",
       "title": "Ice Skating, Cookies, and a Visit From Santa: Union County Brings Holiday Cheer to Persons With Disabilities and Special Needs",
-      "desc": "The Union County Board of County Commissioners and the Department of Human Services cordially invite residents with disabilities and special needs, their family and friends, to a free ice skating event taking place on Saturday, December 19, 2026, from 2:00 p.m. to 4:00 p.m. at Warinanco Sports Center, 1 Park Drive, Ros",
+      "desc": "Updated 12/17/2026: This event has officially SOLD OUT. The Union County Board of County Commissioners and the Department of Human Services cordially invite residents with disabilities and special needs, their family and friends, to a free ice skating event taking place on Saturday, December 19, 2026, from 2:00 p.m. to",
       "url": "https://ucnj.org/press-releases/public-info/2026/12/10/ice-skating-cookies-and-a-visit-from-santa-union-county-brings-holiday-cheer-to-persons-with-disabilities-and-special-needs/",
       "date": "2026-12-10",
       "type": "Duyuru",
@@ -1753,6 +1957,20 @@
       "title": "Public Health Holiday/Winter Newsletter!",
       "desc": "The Holiday Edition of Morris Township’s Public Health Informer is here! Explore helpful tips on winter wellness, holiday stress, healthy eating, flu prevention, scam awareness and much more!",
       "url": "https://www.morristwp.com/DocumentCenter/View/14112/Holiday-PHI-Issue-2026-3",
+      "date": "2026-12-03",
+      "type": "Duyuru",
+      "source": "Morris Township",
+      "scope": "county",
+      "counties": [
+        "Morris"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.morristwp.com/CivicAlerts.aspx?aid=1832",
+      "title": "Christmas Day -Municipal Offices Closed 12/25/2026",
+      "desc": "Public Works will proceed with large item collection in Area 4 on 12/24/26 provided requests were submitted at least one week in advance.",
+      "url": "https://www.morristwp.com/CivicAlerts.aspx?aid=1832",
       "date": "2026-12-03",
       "type": "Duyuru",
       "source": "Morris Township",
