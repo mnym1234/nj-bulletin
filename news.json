@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T11:29:51.094655+00:00",
+  "updated": "2026-12-19T11:24:06.719287+00:00",
   "sources": {
     "housing assistance": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "small business grants": {
       "ok": true,
-      "count": 2
+      "count": 1
     },
     "apprenticeship": {
       "ok": true,
@@ -15,15 +15,15 @@
     },
     "employment authorization": {
       "ok": true,
-      "count": 3
+      "count": 2
     },
     "adjustment of status": {
       "ok": true,
-      "count": 2
+      "count": 0
     },
     "income tax": {
       "ok": true,
-      "count": 2
+      "count": 1
     },
     "minimum wage": {
       "ok": true,
@@ -43,7 +43,7 @@
     },
     "energy assistance": {
       "ok": true,
-      "count": 1
+      "count": 0
     },
     "NJEDA": {
       "ok": true,
@@ -71,7 +71,7 @@
     },
     "Town of Newton": {
       "ok": true,
-      "count": 5
+      "count": 4
     },
     "Sparta Township": {
       "ok": true,
@@ -79,7 +79,7 @@
     },
     "City of Passaic": {
       "ok": true,
-      "count": 4
+      "count": 5
     },
     "City of Clifton": {
       "ok": true,
@@ -91,7 +91,7 @@
     },
     "Township of West Orange": {
       "ok": true,
-      "count": 9
+      "count": 8
     },
     "Morris Township": {
       "ok": true,
@@ -107,11 +107,11 @@
     },
     "City of Englewood": {
       "ok": true,
-      "count": 1
+      "count": 3
     },
     "Village of Ridgewood": {
       "ok": true,
-      "count": 3
+      "count": 4
     },
     "County of Union": {
       "ok": true,
@@ -119,7 +119,7 @@
     },
     "City of Summit": {
       "ok": true,
-      "count": 10
+      "count": 11
     },
     "Township of Union": {
       "ok": true,
@@ -165,7 +165,7 @@
     },
     "City of Englewood": {
       "ok": true,
-      "count": 1,
+      "count": 3,
       "errors": 0
     },
     "City of Newark": {
@@ -175,12 +175,12 @@
     },
     "City of Passaic": {
       "ok": true,
-      "count": 4,
+      "count": 5,
       "errors": 0
     },
     "City of Summit": {
       "ok": true,
-      "count": 10,
+      "count": 11,
       "errors": 0
     },
     "Consumer Financial Protection Bureau": {
@@ -245,7 +245,7 @@
     },
     "Town of Newton": {
       "ok": true,
-      "count": 5,
+      "count": 4,
       "errors": 0
     },
     "Township of Union": {
@@ -255,7 +255,7 @@
     },
     "Township of West Orange": {
       "ok": true,
-      "count": 9,
+      "count": 8,
       "errors": 0
     },
     "U.S. Department of Labor": {
@@ -265,11 +265,241 @@
     },
     "Village of Ridgewood": {
       "ok": true,
-      "count": 3,
+      "count": 4,
       "errors": 0
     }
   },
   "items": [
+    {
+      "id": "https://www.westorange.org/CivicAlerts.aspx?aid=4678",
+      "title": "West Orange is Hiring",
+      "desc": "See More Details About Available Positions",
+      "url": "https://www.westorange.org/CivicAlerts.aspx?aid=4678",
+      "date": "2026-12-18",
+      "type": "Duyuru",
+      "source": "Township of West Orange",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.westorange.org/CivicAlerts.aspx?aid=4645",
+      "title": "Final Leaf Collection in Zones 1-4",
+      "desc": "Click Here for Details",
+      "url": "https://www.westorange.org/CivicAlerts.aspx?aid=4645",
+      "date": "2026-12-18",
+      "type": "Duyuru",
+      "source": "Township of West Orange",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.ridgewoodnj.net/CivicAlerts.aspx?aid=262",
+      "title": "Christmas Holiday Closure",
+      "desc": "",
+      "url": "https://www.ridgewoodnj.net/CivicAlerts.aspx?aid=262",
+      "date": "2026-12-18",
+      "type": "Duyuru",
+      "source": "Village of Ridgewood",
+      "scope": "county",
+      "counties": [
+        "Bergen"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.njoag.gov/update-state-grand-jury-declines-to-criminally-charge-law-enforcement-officer-in-connection-with-fatal-motor-vehicle-collision/",
+      "title": "UPDATE: State Grand Jury Declines to Criminally Charge Law Enforcement Officer in Connection with Fatal Motor-Vehicle Collision",
+      "desc": "A state grand jury has voted not to file any criminal charges against a North Bergen police officer at the conclusion of its deliberations regarding a fatal motor-vehicle crash that occurred on September 28, 2025, in North Bergen, New Jersey. The post UPDATE: State Grand Jury Declines to Criminally Charge Law Enforceme",
+      "url": "https://www.njoag.gov/update-state-grand-jury-declines-to-criminally-charge-law-enforcement-officer-in-connection-with-fatal-motor-vehicle-collision/",
+      "date": "2026-12-18",
+      "type": "Duyuru",
+      "source": "NJ Office of the Attorney General",
+      "scope": "state",
+      "counties": [],
+      "c": 4
+    },
+    {
+      "id": "https://www.njoag.gov/ocean-county-pharmacy-owner-admits-to-multi-million-dollar-health-care-fraud-in-12-million-global-criminal-and-civil-resolution/",
+      "title": "Ocean County Pharmacy Owner Admits to Multi-Million Dollar Health Care Fraud in $12 Million Global Criminal and Civil Resolution",
+      "desc": "Attorney General Jennifer Davenport and the Office of the Insurance Fraud Prosecutor (OIFP) announced a $12 million global resolution of criminal, civil, and forfeiture actions against an Ocean County pharmacy and its owner for a multimillion-dollar fraudulent prescription drug scheme. The post Ocean County Pharmacy Ow",
+      "url": "https://www.njoag.gov/ocean-county-pharmacy-owner-admits-to-multi-million-dollar-health-care-fraud-in-12-million-global-criminal-and-civil-resolution/",
+      "date": "2026-12-18",
+      "type": "Duyuru",
+      "source": "NJ Office of the Attorney General",
+      "scope": "state",
+      "counties": [],
+      "c": 4
+    },
+    {
+      "id": "https://www.njoag.gov/attorney-general-davenport-secures-major-privacy-and-ai-safety-protections-in-character-ai-bankruptcy-sale/",
+      "title": "Attorney General Davenport Secures Major Privacy and AI Safety Protections in Character.AI Bankruptcy Sale",
+      "desc": "Attorney General Jennifer Davenport joined a coalition of 48 attorneys general in securing significant consumer privacy and artificial intelligence safety protections as part of the bankruptcy sale of AI chatbot platform Character.AI. The post Attorney General Davenport Secures Major Privacy and AI Safety Protections i",
+      "url": "https://www.njoag.gov/attorney-general-davenport-secures-major-privacy-and-ai-safety-protections-in-character-ai-bankruptcy-sale/",
+      "date": "2026-12-18",
+      "type": "Duyuru",
+      "source": "NJ Office of the Attorney General",
+      "scope": "state",
+      "counties": [],
+      "c": 4
+    },
+    {
+      "id": "https://www.njoag.gov/attorney-general-davenport-secures-commitments-from-companies-to-take-more-rigorous-steps-to-cut-down-on-illegal-robocalls/",
+      "title": "Attorney General Davenport Secures Commitments from Companies to Take More Rigorous Steps to Cut Down on Illegal Robocalls",
+      "desc": "Attorney General Jennifer Davenport and the Anti-Robocall Multistate Litigation Task Force have secured commitments from four of the country’s largest voice service providers — Bandwidth, Inteliquent, Peerless, and Lumen — that they, and other providers, will take more rigorous and proactive steps to prevent their cust",
+      "url": "https://www.njoag.gov/attorney-general-davenport-secures-commitments-from-companies-to-take-more-rigorous-steps-to-cut-down-on-illegal-robocalls/",
+      "date": "2026-12-18",
+      "type": "Duyuru",
+      "source": "NJ Office of the Attorney General",
+      "scope": "state",
+      "counties": [],
+      "c": 4
+    },
+    {
+      "id": "https://www.newarknj.gov/CivicAlerts.aspx?aid=282",
+      "title": "CITY HALL WILL BE CLOSED AT 11 A.M. ON WEDNESDAY, DECEMBER 23, FOR ALL-CITY STAFF HOLIDAY MEETING",
+      "desc": "Police, fire, and other uniformed emergency services will be unaffected Trash and recycling pick-up will take place as scheduled",
+      "url": "https://www.newarknj.gov/CivicAlerts.aspx?aid=282",
+      "date": "2026-12-18",
+      "type": "Duyuru",
+      "source": "City of Newark",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2772",
+      "title": "Police Lieutenant Jeffrey Deets Graduates from the 300th Class of the FBI National Academy",
+      "desc": "Internationally recognized for its academic excellence, the FBI National Academy is an intensive 11-week program that provides advanced training in leadership, communication, executive management, and physical fitness.",
+      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2772",
+      "date": "2026-12-18",
+      "type": "Duyuru",
+      "source": "City of Summit",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2768",
+      "title": "City schedule changes and closures for Christmas and New Year’s",
+      "desc": "City offices and the Transfer Station will be closed on December 25 and January 1; Transfer Station to close at 2PM on December 24. No recycling collection on Christmas Day or New Year's Day; both collections pushed to the next day (Saturday).",
+      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2768",
+      "date": "2026-12-18",
+      "type": "Duyuru",
+      "source": "City of Summit",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2391",
+      "title": "Road Work Information",
+      "desc": "Click on the link below to view upcoming road work information.",
+      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2391",
+      "date": "2026-12-18",
+      "type": "Duyuru",
+      "source": "City of Summit",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofpassaic.com/DocumentCenter/View/14075/Opioid-Settlement-Funds-Grant-Flyer-2026-2027-PDF",
+      "title": "Opioid Settlement Funds Program - Application",
+      "desc": "Through opioid settlements with manufacturers, distributors, and retailers, New Jersey and local governments will receive over $1.1 billion through 2038 (plus ongoing litigation) to fund treatment and prevention programs.",
+      "url": "https://www.cityofpassaic.com/DocumentCenter/View/14075/Opioid-Settlement-Funds-Grant-Flyer-2026-2027-PDF",
+      "date": "2026-12-18",
+      "type": "Duyuru",
+      "source": "City of Passaic",
+      "scope": "county",
+      "counties": [
+        "Passaic"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofpassaic.com/CivicAlerts.aspx?aid=307",
+      "title": "City of Passaic Plan 4 Health",
+      "desc": "",
+      "url": "https://www.cityofpassaic.com/CivicAlerts.aspx?aid=307",
+      "date": "2026-12-18",
+      "type": "Duyuru",
+      "source": "City of Passaic",
+      "scope": "county",
+      "counties": [
+        "Passaic"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofpassaic.com/CivicAlerts.aspx?aid=306",
+      "title": "Passaic Vision Zero",
+      "desc": "",
+      "url": "https://www.cityofpassaic.com/CivicAlerts.aspx?aid=306",
+      "date": "2026-12-18",
+      "type": "Duyuru",
+      "source": "City of Passaic",
+      "scope": "county",
+      "counties": [
+        "Passaic"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofenglewood.org/CivicAlerts.aspx?aid=917",
+      "title": "DPW New Year's Week Schedule",
+      "desc": "",
+      "url": "https://www.cityofenglewood.org/CivicAlerts.aspx?aid=917",
+      "date": "2026-12-18",
+      "type": "Duyuru",
+      "source": "City of Englewood",
+      "scope": "county",
+      "counties": [
+        "Bergen"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofenglewood.org/CivicAlerts.aspx?aid=916",
+      "title": "Christmas DPW Schedule",
+      "desc": "",
+      "url": "https://www.cityofenglewood.org/CivicAlerts.aspx?aid=916",
+      "date": "2026-12-18",
+      "type": "Duyuru",
+      "source": "City of Englewood",
+      "scope": "county",
+      "counties": [
+        "Bergen"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://cityofpassaic.com/DocumentCenter/View/13458/2026-General-Election-Results",
+      "title": "2026 General Election UNOFFICIAL RESULTS",
+      "desc": "Unofficial LIVE RESULTS",
+      "url": "https://cityofpassaic.com/DocumentCenter/View/13458/2026-General-Election-Results",
+      "date": "2026-12-18",
+      "type": "Duyuru",
+      "source": "City of Passaic",
+      "scope": "county",
+      "counties": [
+        "Passaic"
+      ],
+      "c": 0
+    },
     {
       "id": "https://www.uniontownship.com/1188/MLK-Jr-Oratory-Competition",
       "title": "MLK Jr. Oratory Competition: The Next Generation of Dreamers",
@@ -401,20 +631,6 @@
       "scope": "county",
       "counties": [
         "Morris"
-      ],
-      "c": 0
-    },
-    {
-      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2768",
-      "title": "City schedule changes and closures for Christmas and New Year’s",
-      "desc": "City offices and the Transfer Station will be closed on December 25 and January 1; Transfer Station to close at 2PM on December 24. No recycling collection on Christmas Day or New Year's Day; both collections pushed to the next day (Saturday).",
-      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2768",
-      "date": "2026-12-17",
-      "type": "Duyuru",
-      "source": "City of Summit",
-      "scope": "county",
-      "counties": [
-        "Union"
       ],
       "c": 0
     },
@@ -715,20 +931,6 @@
       "c": 0
     },
     {
-      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2391",
-      "title": "Road Work Information",
-      "desc": "Click on the link below to view upcoming road work information.",
-      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2391",
-      "date": "2026-12-15",
-      "type": "Duyuru",
-      "source": "City of Summit",
-      "scope": "county",
-      "counties": [
-        "Union"
-      ],
-      "c": 0
-    },
-    {
       "id": "https://essexcountynj.org/notice-to-bidders-about-procurement-opportunities-december-15/",
       "title": "Notice to Bidders about Procurement Opportunities (December 15)",
       "desc": "",
@@ -919,20 +1121,6 @@
       "scope": "state",
       "counties": [],
       "c": 4
-    },
-    {
-      "id": "https://www.westorange.org/CivicAlerts.aspx?aid=4645",
-      "title": "Leaf Collection Update for 12/14",
-      "desc": "Click Here for Details",
-      "url": "https://www.westorange.org/CivicAlerts.aspx?aid=4645",
-      "date": "2026-12-11",
-      "type": "Duyuru",
-      "source": "Township of West Orange",
-      "scope": "county",
-      "counties": [
-        "Essex"
-      ],
-      "c": 0
     },
     {
       "id": "https://www.sussex.nj.us/CivicAlerts.aspx?aid=311",
@@ -2861,20 +3049,6 @@
       "c": 0
     },
     {
-      "id": "https://www.cityofpassaic.com/CivicAlerts.aspx?aid=306",
-      "title": "Passaic Vision Zero",
-      "desc": "",
-      "url": "https://www.cityofpassaic.com/CivicAlerts.aspx?aid=306",
-      "date": "2026-11-20",
-      "type": "Duyuru",
-      "source": "City of Passaic",
-      "scope": "county",
-      "counties": [
-        "Passaic"
-      ],
-      "c": 0
-    },
-    {
       "id": "https://www.cityofpassaic.com/CivicAlerts.aspx?aid=301",
       "title": "Construction Notice Flyer (PDF)",
       "desc": "",
@@ -2927,20 +3101,6 @@
       "scope": "county",
       "counties": [
         "Essex"
-      ],
-      "c": 0
-    },
-    {
-      "id": "https://cityofpassaic.com/DocumentCenter/View/13458/2026-General-Election-Results",
-      "title": "2026 General Election UNOFFICIAL RESULTS",
-      "desc": "Unofficial LIVE RESULTS",
-      "url": "https://cityofpassaic.com/DocumentCenter/View/13458/2026-General-Election-Results",
-      "date": "2026-11-20",
-      "type": "Duyuru",
-      "source": "City of Passaic",
-      "scope": "county",
-      "counties": [
-        "Passaic"
       ],
       "c": 0
     },

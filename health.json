@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-18T11:29:54.107908+00:00",
-  "last_successful_update": "2026-12-18T11:29:51.094655+00:00",
+  "checked_at": "2026-12-19T11:24:13.245808+00:00",
+  "last_successful_update": "2026-12-19T11:24:06.719287+00:00",
   "status": "degraded",
   "active_sources": 22,
   "sources": {
@@ -22,7 +22,7 @@
     },
     "City of Englewood": {
       "ok": true,
-      "count": 1
+      "count": 3
     },
     "City of Newark": {
       "ok": true,
@@ -30,11 +30,11 @@
     },
     "City of Passaic": {
       "ok": true,
-      "count": 4
+      "count": 5
     },
     "City of Summit": {
       "ok": true,
-      "count": 10
+      "count": 11
     },
     "Consumer Financial Protection Bureau": {
       "ok": false,
@@ -88,7 +88,7 @@
     },
     "Town of Newton": {
       "ok": true,
-      "count": 5
+      "count": 4
     },
     "Township of Union": {
       "ok": true,
@@ -96,7 +96,7 @@
     },
     "Township of West Orange": {
       "ok": true,
-      "count": 9
+      "count": 8
     },
     "U.S. Department of Labor": {
       "ok": false,
@@ -105,7 +105,7 @@
     },
     "Village of Ridgewood": {
       "ok": true,
-      "count": 3
+      "count": 4
     }
   },
   "checks": {
