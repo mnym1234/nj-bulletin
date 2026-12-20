@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T11:24:06.719287+00:00",
+  "updated": "2026-12-20T11:23:28.542309+00:00",
   "sources": {
     "housing assistance": {
       "ok": true,
@@ -103,7 +103,7 @@
     },
     "Borough of Paramus": {
       "ok": true,
-      "count": 2
+      "count": 1
     },
     "City of Englewood": {
       "ok": true,
@@ -119,11 +119,11 @@
     },
     "City of Summit": {
       "ok": true,
-      "count": 11
+      "count": 10
     },
     "Township of Union": {
       "ok": true,
-      "count": 10
+      "count": 8
     },
     "Town of Hackettstown": {
       "ok": true,
@@ -155,7 +155,7 @@
     },
     "Borough of Paramus": {
       "ok": true,
-      "count": 2,
+      "count": 1,
       "errors": 0
     },
     "City of Clifton": {
@@ -180,7 +180,7 @@
     },
     "City of Summit": {
       "ok": true,
-      "count": 11,
+      "count": 10,
       "errors": 0
     },
     "Consumer Financial Protection Bureau": {
@@ -250,7 +250,7 @@
     },
     "Township of Union": {
       "ok": true,
-      "count": 10,
+      "count": 8,
       "errors": 0
     },
     "Township of West Orange": {
@@ -270,6 +270,18 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.njoag.gov/prospect-park-councilman-lucchese-crime-family-members-among-those-sentenced-for-roles-in-illegal-gambling-operation/",
+      "title": "Prospect Park Councilman, Lucchese Crime Family Members, Among Those Sentenced for Roles in Illegal Gambling Operation",
+      "desc": "Attorney General Jennifer Davenport, the Division of Criminal Justice, and the New Jersey State Police announced that a now-former Prospect Park, New Jersey, councilman and a “soldier” in the Lucchese crime family were sentenced for their roles in an illegal gambling operation. The post Prospect Park Councilman, Lucche",
+      "url": "https://www.njoag.gov/prospect-park-councilman-lucchese-crime-family-members-among-those-sentenced-for-roles-in-illegal-gambling-operation/",
+      "date": "2026-12-19",
+      "type": "Duyuru",
+      "source": "NJ Office of the Attorney General",
+      "scope": "state",
+      "counties": [],
+      "c": 4
+    },
     {
       "id": "https://www.westorange.org/CivicAlerts.aspx?aid=4678",
       "title": "West Orange is Hiring",
