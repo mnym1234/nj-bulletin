@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T11:23:28.542309+00:00",
+  "updated": "2026-12-21T11:39:26.256309+00:00",
   "sources": {
     "housing assistance": {
       "ok": true,
@@ -79,7 +79,7 @@
     },
     "City of Passaic": {
       "ok": true,
-      "count": 5
+      "count": 4
     },
     "City of Clifton": {
       "ok": true,
@@ -87,7 +87,7 @@
     },
     "City of Newark": {
       "ok": true,
-      "count": 7
+      "count": 5
     },
     "Township of West Orange": {
       "ok": true,
@@ -123,7 +123,7 @@
     },
     "Township of Union": {
       "ok": true,
-      "count": 8
+      "count": 6
     },
     "Town of Hackettstown": {
       "ok": true,
@@ -170,12 +170,12 @@
     },
     "City of Newark": {
       "ok": true,
-      "count": 7,
+      "count": 5,
       "errors": 0
     },
     "City of Passaic": {
       "ok": true,
-      "count": 5,
+      "count": 4,
       "errors": 0
     },
     "City of Summit": {
@@ -250,7 +250,7 @@
     },
     "Township of Union": {
       "ok": true,
-      "count": 8,
+      "count": 6,
       "errors": 0
     },
     "Township of West Orange": {
@@ -995,6 +995,34 @@
       "scope": "county",
       "counties": [
         "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.sussex.nj.us/DocumentCenter/View/4954/26-035-Chapter-51---NOI",
+      "title": "26-035 Chapter 51 - NOI",
+      "desc": "",
+      "url": "https://www.sussex.nj.us/DocumentCenter/View/4954/26-035-Chapter-51---NOI",
+      "date": "2026-12-14",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.sussex.nj.us/DocumentCenter/View/4952/26-033-Grant-Management-Software--Related-Services---NOI",
+      "title": "26-033 Grant Management Software & Related Services - NOI",
+      "desc": "",
+      "url": "https://www.sussex.nj.us/DocumentCenter/View/4952/26-033-Grant-Management-Software--Related-Services---NOI",
+      "date": "2026-12-14",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
       ],
       "c": 0
     },
