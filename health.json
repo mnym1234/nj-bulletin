@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-21T11:39:35.626671+00:00",
-  "last_successful_update": "2026-12-21T11:39:26.256309+00:00",
+  "checked_at": "2026-12-22T11:35:06.570160+00:00",
+  "last_successful_update": "2026-12-22T11:35:02.521592+00:00",
   "status": "degraded",
   "active_sources": 22,
   "sources": {
@@ -10,7 +10,7 @@
     },
     "Borough of Madison": {
       "ok": true,
-      "count": 5
+      "count": 6
     },
     "Borough of Paramus": {
       "ok": true,
@@ -18,15 +18,15 @@
     },
     "City of Clifton": {
       "ok": true,
-      "count": 5
+      "count": 6
     },
     "City of Englewood": {
       "ok": true,
-      "count": 3
+      "count": 5
     },
     "City of Newark": {
       "ok": true,
-      "count": 5
+      "count": 7
     },
     "City of Passaic": {
       "ok": true,
@@ -60,7 +60,7 @@
     },
     "Hudson County": {
       "ok": true,
-      "count": 10
+      "count": 9
     },
     "Morris Township": {
       "ok": true,
@@ -92,11 +92,11 @@
     },
     "Township of Union": {
       "ok": true,
-      "count": 6
+      "count": 7
     },
     "Township of West Orange": {
       "ok": true,
-      "count": 8
+      "count": 9
     },
     "U.S. Department of Labor": {
       "ok": false,
