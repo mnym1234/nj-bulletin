@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T11:35:02.521592+00:00",
+  "updated": "2026-12-23T11:35:21.061420+00:00",
   "sources": {
     "housing assistance": {
       "ok": true,
@@ -71,7 +71,7 @@
     },
     "Town of Newton": {
       "ok": true,
-      "count": 4
+      "count": 5
     },
     "Sparta Township": {
       "ok": true,
@@ -87,15 +87,15 @@
     },
     "City of Newark": {
       "ok": true,
-      "count": 7
+      "count": 9
     },
     "Township of West Orange": {
       "ok": true,
-      "count": 9
+      "count": 10
     },
     "Morris Township": {
       "ok": true,
-      "count": 13
+      "count": 16
     },
     "Borough of Madison": {
       "ok": true,
@@ -127,7 +127,7 @@
     },
     "Town of Hackettstown": {
       "ok": true,
-      "count": 4
+      "count": 5
     },
     "Bergen County": {
       "ok": true,
@@ -170,7 +170,7 @@
     },
     "City of Newark": {
       "ok": true,
-      "count": 7,
+      "count": 9,
       "errors": 0
     },
     "City of Passaic": {
@@ -215,7 +215,7 @@
     },
     "Morris Township": {
       "ok": true,
-      "count": 13,
+      "count": 16,
       "errors": 0
     },
     "NJ Office of the Attorney General": {
@@ -240,12 +240,12 @@
     },
     "Town of Hackettstown": {
       "ok": true,
-      "count": 4,
+      "count": 5,
       "errors": 0
     },
     "Town of Newton": {
       "ok": true,
-      "count": 4,
+      "count": 5,
       "errors": 0
     },
     "Township of Union": {
@@ -255,7 +255,7 @@
     },
     "Township of West Orange": {
       "ok": true,
-      "count": 9,
+      "count": 10,
       "errors": 0
     },
     "U.S. Department of Labor": {
@@ -271,6 +271,20 @@
   },
   "items": [
     {
+      "id": "https://www.westorange.org/CivicAlerts.aspx?aid=4680",
+      "title": "Municipal Parking Yard Applications",
+      "desc": "Click Here for Details",
+      "url": "https://www.westorange.org/CivicAlerts.aspx?aid=4680",
+      "date": "2026-12-22",
+      "type": "Duyuru",
+      "source": "Township of West Orange",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
       "id": "https://www.njoag.gov/update-ags-office-police-body-worn-camera-footage-from-ongoing-investigation-of-fatal-police-involved-shooting-in-millville-n-j/",
       "title": "UPDATE: AG’s Office Police Body Worn Camera Footage from Ongoing Investigation of Fatal Police-Involved Shooting in Millville, N.J.",
       "desc": "The Attorney General’s Division of Criminal Justice released police body-worn camera footage, relating to a death of a civilian following on August 6, 2026, at a residence in the 300 block of Hazel Boulevard in Millville, Cumberland County, New Jersey. The civilian who died during the encounter has been identified as S",
@@ -281,6 +295,174 @@
       "scope": "state",
       "counties": [],
       "c": 4
+    },
+    {
+      "id": "https://www.newtontownhall.com/CivicAlerts.aspx?aid=1812",
+      "title": "MUNICIPAL CLERK/REGISTRAR OFFICE CLOSED 12/28",
+      "desc": "The Municipal Clerk/Registrar Office will be closed on Monday, December 28, 2026. It will reopen on Tuesday, December 29, 2026 at 8:30am.",
+      "url": "https://www.newtontownhall.com/CivicAlerts.aspx?aid=1812",
+      "date": "2026-12-22",
+      "type": "Duyuru",
+      "source": "Town of Newton",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.newarknj.gov/CivicAlerts.aspx?aid=288",
+      "title": "MAYOR BARAKA ANNOUNCES 2026 CREATIVE CATALYST FUND AWARDEES",
+      "desc": "City also releases 2025 Arts & Culture Annual Report showing a creative sector reaching every ward, and a public that sees Newark as a 'City of the Arts'",
+      "url": "https://www.newarknj.gov/CivicAlerts.aspx?aid=288",
+      "date": "2026-12-22",
+      "type": "Duyuru",
+      "source": "City of Newark",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.newarknj.gov/CivicAlerts.aspx?aid=287",
+      "title": "CITY HALL WILL BE CLOSED ON CHRISTMAS DAY, FRIDAY, DECEMBER 25",
+      "desc": "Police, fire, and other uniformed emergency services will be unaffected Zone B garbage and recycling collection is canceled and resumes Tuesday, December 29",
+      "url": "https://www.newarknj.gov/CivicAlerts.aspx?aid=287",
+      "date": "2026-12-22",
+      "type": "Duyuru",
+      "source": "City of Newark",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.morristwp.com/CivicAlerts.aspx?aid=2132",
+      "title": "New Senior Programs for 2027! Begins January '27",
+      "desc": "New Senior Programs for 2027! Laugh & Craft, BINGO, and Wrapped in Love!",
+      "url": "https://www.morristwp.com/CivicAlerts.aspx?aid=2132",
+      "date": "2026-12-22",
+      "type": "Duyuru",
+      "source": "Morris Township",
+      "scope": "county",
+      "counties": [
+        "Morris"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.morristwp.com/CivicAlerts.aspx?aid=2131",
+      "title": "2027 Blood Pressure Clinic",
+      "desc": "1st Wenesday of the month | 11 AM- 12 PM| 2027 dates: 1/6, 2/3, 3/3, 4/7, 5/5, 6/2, no July, 8/4, 9/1, 10/6, 11/3, & 12/1 | Municipal Building, 50 Woodland Ave",
+      "url": "https://www.morristwp.com/CivicAlerts.aspx?aid=2131",
+      "date": "2026-12-22",
+      "type": "Duyuru",
+      "source": "Morris Township",
+      "scope": "county",
+      "counties": [
+        "Morris"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.morristwp.com/CivicAlerts.aspx?aid=2130",
+      "title": "New Year’s Day – Fri, Jan 1, 2027 Municipal Building Closed/No Collection",
+      "desc": "The Municipal Building will be closed in observance of New Year’s Day and will reopen on Monday, January 4, 2027, with regular business hours of 8:30 AM to 4:30 PM.",
+      "url": "https://www.morristwp.com/CivicAlerts.aspx?aid=2130",
+      "date": "2026-12-22",
+      "type": "Duyuru",
+      "source": "Morris Township",
+      "scope": "county",
+      "counties": [
+        "Morris"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.morristwp.com/CivicAlerts.aspx?aid=2129",
+      "title": "Department of Public Works Reminders- Xmas Tree Collection",
+      "desc": "Christmas Tree Collection: Christmas trees will be collected weekly throughout January. Please remove all tinsel, lights, ornaments, and other decorations before placing your tree at the curb for collection.",
+      "url": "https://www.morristwp.com/CivicAlerts.aspx?aid=2129",
+      "date": "2026-12-22",
+      "type": "Duyuru",
+      "source": "Morris Township",
+      "scope": "county",
+      "counties": [
+        "Morris"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.morristwp.com/CivicAlerts.aspx?aid=1832",
+      "title": "Christmas Day – Fri, Dec 25, 2026 Municipal Building Closed / No Collection",
+      "desc": "Public Works will proceed with large item collection in Area 4 on 12/24/26 provided requests were submitted at least one week in advance.",
+      "url": "https://www.morristwp.com/CivicAlerts.aspx?aid=1832",
+      "date": "2026-12-22",
+      "type": "Duyuru",
+      "source": "Morris Township",
+      "scope": "county",
+      "counties": [
+        "Morris"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.hackettstown.net/CivicAlerts.aspx?aid=256",
+      "title": "Public Notice: Mayor and Common Council Meeting Schedule for January and February 2027",
+      "desc": "",
+      "url": "https://www.hackettstown.net/CivicAlerts.aspx?aid=256",
+      "date": "2026-12-22",
+      "type": "Duyuru",
+      "source": "Town of Hackettstown",
+      "scope": "county",
+      "counties": [
+        "Warren"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.hackettstown.net/CivicAlerts.aspx?aid=254",
+      "title": "2027 Parking Permits",
+      "desc": "",
+      "url": "https://www.hackettstown.net/CivicAlerts.aspx?aid=254",
+      "date": "2026-12-22",
+      "type": "Duyuru",
+      "source": "Town of Hackettstown",
+      "scope": "county",
+      "counties": [
+        "Warren"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2768",
+      "title": "City schedule changes and closures for Christmas and New Year’s",
+      "desc": "City offices and the Transfer Station will be closed on December 25 and January 1; Transfer Station to close at 2PM on December 24. No recycling collection on Christmas Day or New Year's Day; both collections pushed to the next day (Saturday).",
+      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2768",
+      "date": "2026-12-22",
+      "type": "Duyuru",
+      "source": "City of Summit",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://essexcountynj.org/notice-to-bidders-about-procurement-opportunities-december-22/",
+      "title": "Notice to Bidders about Procurement Opportunities (December 22)",
+      "desc": "",
+      "url": "https://essexcountynj.org/notice-to-bidders-about-procurement-opportunities-december-22/",
+      "date": "2026-12-22",
+      "type": "Duyuru",
+      "source": "Essex County",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
     },
     {
       "id": "2026-26010",
@@ -649,20 +831,6 @@
       "title": "Police Lieutenant Jeffrey Deets Graduates from the 300th Class of the FBI National Academy",
       "desc": "Internationally recognized for its academic excellence, the FBI National Academy is an intensive 11-week program that provides advanced training in leadership, communication, executive management, and physical fitness.",
       "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2772",
-      "date": "2026-12-18",
-      "type": "Duyuru",
-      "source": "City of Summit",
-      "scope": "county",
-      "counties": [
-        "Union"
-      ],
-      "c": 0
-    },
-    {
-      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2768",
-      "title": "City schedule changes and closures for Christmas and New Year’s",
-      "desc": "City offices and the Transfer Station will be closed on December 25 and January 1; Transfer Station to close at 2PM on December 24. No recycling collection on Christmas Day or New Year's Day; both collections pushed to the next day (Saturday).",
-      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2768",
       "date": "2026-12-18",
       "type": "Duyuru",
       "source": "City of Summit",
@@ -1483,20 +1651,6 @@
       "scope": "county",
       "counties": [
         "Essex"
-      ],
-      "c": 0
-    },
-    {
-      "id": "https://www.hackettstown.net/CivicAlerts.aspx?aid=254",
-      "title": "2027 Parking Permits",
-      "desc": "",
-      "url": "https://www.hackettstown.net/CivicAlerts.aspx?aid=254",
-      "date": "2026-12-11",
-      "type": "Duyuru",
-      "source": "Town of Hackettstown",
-      "scope": "county",
-      "counties": [
-        "Warren"
       ],
       "c": 0
     },
@@ -2401,20 +2555,6 @@
       "title": "Public Health Holiday/Winter Newsletter!",
       "desc": "The Holiday Edition of Morris Township’s Public Health Informer is here! Explore helpful tips on winter wellness, holiday stress, healthy eating, flu prevention, scam awareness and much more!",
       "url": "https://www.morristwp.com/DocumentCenter/View/14112/Holiday-PHI-Issue-2026-3",
-      "date": "2026-12-03",
-      "type": "Duyuru",
-      "source": "Morris Township",
-      "scope": "county",
-      "counties": [
-        "Morris"
-      ],
-      "c": 0
-    },
-    {
-      "id": "https://www.morristwp.com/CivicAlerts.aspx?aid=1832",
-      "title": "Christmas Day -Municipal Offices Closed 12/25/2026",
-      "desc": "Public Works will proceed with large item collection in Area 4 on 12/24/26 provided requests were submitted at least one week in advance.",
-      "url": "https://www.morristwp.com/CivicAlerts.aspx?aid=1832",
       "date": "2026-12-03",
       "type": "Duyuru",
       "source": "Morris Township",

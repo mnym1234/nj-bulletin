@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-22T11:35:06.570160+00:00",
-  "last_successful_update": "2026-12-22T11:35:02.521592+00:00",
+  "checked_at": "2026-12-23T11:35:24.634158+00:00",
+  "last_successful_update": "2026-12-23T11:35:21.061420+00:00",
   "status": "degraded",
   "active_sources": 22,
   "sources": {
@@ -26,7 +26,7 @@
     },
     "City of Newark": {
       "ok": true,
-      "count": 7
+      "count": 9
     },
     "City of Passaic": {
       "ok": true,
@@ -64,7 +64,7 @@
     },
     "Morris Township": {
       "ok": true,
-      "count": 13
+      "count": 16
     },
     "NJ Office of the Attorney General": {
       "ok": true,
@@ -84,11 +84,11 @@
     },
     "Town of Hackettstown": {
       "ok": true,
-      "count": 4
+      "count": 5
     },
     "Town of Newton": {
       "ok": true,
-      "count": 4
+      "count": 5
     },
     "Township of Union": {
       "ok": true,
@@ -96,7 +96,7 @@
     },
     "Township of West Orange": {
       "ok": true,
-      "count": 9
+      "count": 10
     },
     "U.S. Department of Labor": {
       "ok": false,

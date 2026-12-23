@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-21T11:39:26.256309+00:00",
+  "updated": "2026-12-22T11:35:02.521592+00:00",
   "sources": {
     "housing assistance": {
       "ok": true,
-      "count": 3
+      "count": 4
     },
     "small business grants": {
       "ok": true,
@@ -15,27 +15,27 @@
     },
     "employment authorization": {
       "ok": true,
-      "count": 2
+      "count": 3
     },
     "adjustment of status": {
       "ok": true,
-      "count": 0
+      "count": 1
     },
     "income tax": {
       "ok": true,
-      "count": 1
+      "count": 2
     },
     "minimum wage": {
       "ok": true,
-      "count": 5
+      "count": 4
     },
     "New Jersey": {
       "ok": true,
-      "count": 0
+      "count": 1
     },
     "workforce development": {
       "ok": true,
-      "count": 5
+      "count": 4
     },
     "child care assistance": {
       "ok": true,
@@ -43,7 +43,7 @@
     },
     "energy assistance": {
       "ok": true,
-      "count": 0
+      "count": 1
     },
     "NJEDA": {
       "ok": true,
@@ -83,15 +83,15 @@
     },
     "City of Clifton": {
       "ok": true,
-      "count": 5
+      "count": 6
     },
     "City of Newark": {
       "ok": true,
-      "count": 5
+      "count": 7
     },
     "Township of West Orange": {
       "ok": true,
-      "count": 8
+      "count": 9
     },
     "Morris Township": {
       "ok": true,
@@ -99,7 +99,7 @@
     },
     "Borough of Madison": {
       "ok": true,
-      "count": 5
+      "count": 6
     },
     "Borough of Paramus": {
       "ok": true,
@@ -107,7 +107,7 @@
     },
     "City of Englewood": {
       "ok": true,
-      "count": 3
+      "count": 5
     },
     "Village of Ridgewood": {
       "ok": true,
@@ -123,7 +123,7 @@
     },
     "Township of Union": {
       "ok": true,
-      "count": 6
+      "count": 7
     },
     "Town of Hackettstown": {
       "ok": true,
@@ -135,7 +135,7 @@
     },
     "Hudson County": {
       "ok": true,
-      "count": 10
+      "count": 9
     },
     "Essex County": {
       "ok": true,
@@ -150,7 +150,7 @@
     },
     "Borough of Madison": {
       "ok": true,
-      "count": 5,
+      "count": 6,
       "errors": 0
     },
     "Borough of Paramus": {
@@ -160,17 +160,17 @@
     },
     "City of Clifton": {
       "ok": true,
-      "count": 5,
+      "count": 6,
       "errors": 0
     },
     "City of Englewood": {
       "ok": true,
-      "count": 3,
+      "count": 5,
       "errors": 0
     },
     "City of Newark": {
       "ok": true,
-      "count": 5,
+      "count": 7,
       "errors": 0
     },
     "City of Passaic": {
@@ -210,7 +210,7 @@
     },
     "Hudson County": {
       "ok": true,
-      "count": 10,
+      "count": 9,
       "errors": 0
     },
     "Morris Township": {
@@ -250,12 +250,12 @@
     },
     "Township of Union": {
       "ok": true,
-      "count": 6,
+      "count": 7,
       "errors": 0
     },
     "Township of West Orange": {
       "ok": true,
-      "count": 8,
+      "count": 9,
       "errors": 0
     },
     "U.S. Department of Labor": {
@@ -270,6 +270,264 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.njoag.gov/update-ags-office-police-body-worn-camera-footage-from-ongoing-investigation-of-fatal-police-involved-shooting-in-millville-n-j/",
+      "title": "UPDATE: AG’s Office Police Body Worn Camera Footage from Ongoing Investigation of Fatal Police-Involved Shooting in Millville, N.J.",
+      "desc": "The Attorney General’s Division of Criminal Justice released police body-worn camera footage, relating to a death of a civilian following on August 6, 2026, at a residence in the 300 block of Hazel Boulevard in Millville, Cumberland County, New Jersey. The civilian who died during the encounter has been identified as S",
+      "url": "https://www.njoag.gov/update-ags-office-police-body-worn-camera-footage-from-ongoing-investigation-of-fatal-police-involved-shooting-in-millville-n-j/",
+      "date": "2026-12-22",
+      "type": "Duyuru",
+      "source": "NJ Office of the Attorney General",
+      "scope": "state",
+      "counties": [],
+      "c": 4
+    },
+    {
+      "id": "2026-26010",
+      "title": "Strengthening Integrity and Reducing Retailer Fraud in the Supplemental Nutrition Assistance Program (SNAP)",
+      "desc": "This rule proposes to improve SNAP integrity by updating regulations for SNAP retailer eligibility, participation, and compliance through new eligibility criteria for nonfood stores and greater retailer eligibility verification measures at application as well as increased disqualification periods and civil money penalty amounts for SNAP retailer violations to ensure all SNAP retailers effectuate the purposes of the program. This rule also proposes new penalties for retailers who facilitate unauthorized benefit redemption and entities that redeem benefits without authorization. Finally, this rule proposes modifications to Electronic Benefit Transfer (EBT) issuance regulations by requiring greater retailer validation for SNAP EBT transaction processing. A summary of this notice of proposed rulemaking is posted on regulations.gov at https://www.regulations.gov/ docket/FNA -2026-0727.",
+      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26010/strengthening-integrity-and-reducing-retailer-fraud-in-the-supplemental-nutrition-assistance-program",
+      "date": "2026-12-22",
+      "type": "Proposed Rule",
+      "effective": null,
+      "deadline": "2027-02-22",
+      "source": "Federal Register",
+      "scope": "federal",
+      "counties": [],
+      "c": 1
+    },
+    {
+      "id": "https://www.westorange.org/CivicAlerts.aspx?aid=4679",
+      "title": "All West Orange Municipal Offices Closed for Christmas",
+      "desc": "No Jitney Service and No Garbage Collection",
+      "url": "https://www.westorange.org/CivicAlerts.aspx?aid=4679",
+      "date": "2026-12-21",
+      "type": "Duyuru",
+      "source": "Township of West Orange",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.uniontownship.com/CivicAlerts.aspx?aid=2050",
+      "title": "The Art of Memoir Practicum: Telling Your Life Story",
+      "desc": "Feeling passionate about writing a memoir? Create a personal or family heirloom you can cherish for years to come!",
+      "url": "https://www.uniontownship.com/CivicAlerts.aspx?aid=2050",
+      "date": "2026-12-21",
+      "type": "Duyuru",
+      "source": "Township of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.sussex.nj.us/DocumentCenter/View/4971/Notice-of-Cancellation-Andover-Twp-Comm-Election-2027-PDF",
+      "title": "Notice of Cancellation of Andover Township Special Election - January 5th, 2027",
+      "desc": "The special election of the Andover Township Committee 3-year term to fill a vacancy has been cancelled following the results of the December 17, 2026 court ordered Recount. Please see the attached notice for more information.",
+      "url": "https://www.sussex.nj.us/DocumentCenter/View/4971/Notice-of-Cancellation-Andover-Twp-Comm-Election-2027-PDF",
+      "date": "2026-12-21",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.sussex.nj.us/DocumentCenter/View/4933/2027-Andover-Township-Special-Election-Public-Notice-PDF",
+      "title": "(CANCELLED) Andover Township 1/5/2027 Special Election: Notice of Special Election to Fill a Vacancy",
+      "desc": "",
+      "url": "https://www.sussex.nj.us/DocumentCenter/View/4933/2027-Andover-Township-Special-Election-Public-Notice-PDF",
+      "date": "2026-12-21",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.sussex.nj.us/DocumentCenter/View/4932/Challenge-and-Complaint-Procedures-Andover-Twp-Special-Election-2027-PDF-",
+      "title": "(CANCELLED) Andover Township 1/5/2027 Special Election: Notice of Challenge and Complaint Procedures",
+      "desc": "",
+      "url": "https://www.sussex.nj.us/DocumentCenter/View/4932/Challenge-and-Complaint-Procedures-Andover-Twp-Special-Election-2027-PDF-",
+      "date": "2026-12-21",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.sussex.nj.us/DocumentCenter/View/4931/Notice-of-Public-Test-Andover-Twp-Special-Election-2027-PDF",
+      "title": "(CANCELLED) Andover Township 1/5/2027 Special Election: Notice of Testing Open to Public",
+      "desc": "",
+      "url": "https://www.sussex.nj.us/DocumentCenter/View/4931/Notice-of-Public-Test-Andover-Twp-Special-Election-2027-PDF",
+      "date": "2026-12-21",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.ridgewoodnj.net/CivicAlerts.aspx?aid=264",
+      "title": "Cyber Event Notice",
+      "desc": "",
+      "url": "https://www.ridgewoodnj.net/CivicAlerts.aspx?aid=264",
+      "date": "2026-12-21",
+      "type": "Duyuru",
+      "source": "Village of Ridgewood",
+      "scope": "county",
+      "counties": [
+        "Bergen"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.njoag.gov/attorney-general-davenport-multistate-coalition-secure-victory-protecting-critical-healthcare-funding/",
+      "title": "Attorney General Davenport, Multistate Coalition Secure Victory Protecting Critical Healthcare Funding",
+      "desc": "Attorney General Jennifer Davenport and a multistate coalition won their case defending the Title X family planning program. A federal judge blocked the Trump Administration’s unlawful and discriminatory attempts to interfere with critical funding for reproductive healthcare, family planning, cancer screenings, and oth",
+      "url": "https://www.njoag.gov/attorney-general-davenport-multistate-coalition-secure-victory-protecting-critical-healthcare-funding/",
+      "date": "2026-12-21",
+      "type": "Duyuru",
+      "source": "NJ Office of the Attorney General",
+      "scope": "state",
+      "counties": [],
+      "c": 4
+    },
+    {
+      "id": "https://www.njeda.gov/pharmaceutical-manufacturer-to-bring-operations-to-south-jersey-with-support-from-njeda-next-new-jersey-manufacturing-program/?utm_source=rss&utm_medium=rss&utm_campaign=pharmaceutical-manufacturer-to-bring-operations-to-south-jersey-with-support-from-njeda-next-new-jersey-manufacturing-program",
+      "title": "Pharmaceutical Manufacturer to Bring Operations to South Jersey with Support from NJEDA Next New Jersey Manufacturing Program",
+      "desc": "TRENTON, N.J. (December 21, 2026) – The New Jersey Economic Development Authority (NJEDA) Board recently approved a Next New Jersey Manufacturing Program award for Leiters Health, a pharmaceutical company based in Colorado, which plans to open its first New Jersey location with an expansion to South Jersey. The post Ph",
+      "url": "https://www.njeda.gov/pharmaceutical-manufacturer-to-bring-operations-to-south-jersey-with-support-from-njeda-next-new-jersey-manufacturing-program/?utm_source=rss&utm_medium=rss&utm_campaign=pharmaceutical-manufacturer-to-bring-operations-to-south-jersey-with-support-from-njeda-next-new-jersey-manufacturing-program",
+      "date": "2026-12-21",
+      "type": "Duyuru",
+      "source": "NJEDA",
+      "scope": "state",
+      "counties": [],
+      "c": 2
+    },
+    {
+      "id": "https://www.njeda.gov/21-new-communities-become-film-ready-certified-strengthening-njs-position-as-a-leader-in-the-film-industry/?utm_source=rss&utm_medium=rss&utm_campaign=21-new-communities-become-film-ready-certified-strengthening-njs-position-as-a-leader-in-the-film-industry",
+      "title": "21 New Communities Become Film Ready Certified, Strengthening NJ’s Position as a Leader in the Film Industry",
+      "desc": "TRENTON, N.J. (December 21, 2026) – The New Jersey Motion Picture and Television Commission (NJMPTVC), part of the New Jersey Economic Development Authority (NJEDA), announced that since April, 21 new communities have completed the Film Ready New Jersey Program. The post 21 New Communities Become Film Ready Certified,",
+      "url": "https://www.njeda.gov/21-new-communities-become-film-ready-certified-strengthening-njs-position-as-a-leader-in-the-film-industry/?utm_source=rss&utm_medium=rss&utm_campaign=21-new-communities-become-film-ready-certified-strengthening-njs-position-as-a-leader-in-the-film-industry",
+      "date": "2026-12-21",
+      "type": "Duyuru",
+      "source": "NJEDA",
+      "scope": "state",
+      "counties": [],
+      "c": 2
+    },
+    {
+      "id": "https://www.newarknj.gov/CivicAlerts.aspx?aid=285",
+      "title": "MAYOR RAS J. BARAKA STATEMENT ON THE PASSING OF FRANKIE VALLI",
+      "desc": "",
+      "url": "https://www.newarknj.gov/CivicAlerts.aspx?aid=285",
+      "date": "2026-12-21",
+      "type": "Duyuru",
+      "source": "City of Newark",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.newarknj.gov/CivicAlerts.aspx?aid=284",
+      "title": "MAYOR RAS J. BARAKA STATEMENT ON POLICE INCIDENT ON HALSEY STREET",
+      "desc": "",
+      "url": "https://www.newarknj.gov/CivicAlerts.aspx?aid=284",
+      "date": "2026-12-21",
+      "type": "Duyuru",
+      "source": "City of Newark",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cliftonnj.org/CivicAlerts.aspx?aid=1087",
+      "title": "Upcoming Events 2027",
+      "desc": "",
+      "url": "https://www.cliftonnj.org/CivicAlerts.aspx?aid=1087",
+      "date": "2026-12-21",
+      "type": "Duyuru",
+      "source": "City of Clifton",
+      "scope": "county",
+      "counties": [
+        "Passaic"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2766",
+      "title": "2027 Organization Meeting",
+      "desc": "The meeting will be held on January 5 at 7:30PM at City Hall. New councilmembers will be sworn in, retiring councilmembers and board members will be recognized, and Mayor Fagan will give her State of the City Address.",
+      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2766",
+      "date": "2026-12-21",
+      "type": "Duyuru",
+      "source": "City of Summit",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofenglewood.org/CivicAlerts.aspx?aid=919",
+      "title": "Early Closing of City Offices",
+      "desc": "",
+      "url": "https://www.cityofenglewood.org/CivicAlerts.aspx?aid=919",
+      "date": "2026-12-21",
+      "type": "Duyuru",
+      "source": "City of Englewood",
+      "scope": "county",
+      "counties": [
+        "Bergen"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofenglewood.org/CivicAlerts.aspx?aid=918",
+      "title": "Reorganization Meeting Flyer",
+      "desc": "",
+      "url": "https://www.cityofenglewood.org/CivicAlerts.aspx?aid=918",
+      "date": "2026-12-21",
+      "type": "Duyuru",
+      "source": "City of Englewood",
+      "scope": "county",
+      "counties": [
+        "Bergen"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://essexcountynj.org/reprogramming-cdbg-funds-public-meeting-january-11-2027/",
+      "title": "Reprogramming CDBG Funds: Public Meeting January 11, 2027",
+      "desc": "",
+      "url": "https://essexcountynj.org/reprogramming-cdbg-funds-public-meeting-january-11-2027/",
+      "date": "2026-12-21",
+      "type": "Duyuru",
+      "source": "Essex County",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
     {
       "id": "https://www.njoag.gov/prospect-park-councilman-lucchese-crime-family-members-among-those-sentenced-for-roles-in-illegal-gambling-operation/",
       "title": "Prospect Park Councilman, Lucchese Crime Family Members, Among Those Sentenced for Roles in Illegal Gambling Operation",
@@ -823,6 +1081,20 @@
       "c": 0
     },
     {
+      "id": "https://www.rosenet.org/CivicAlerts.aspx?aid=743",
+      "title": "Closed in Observance of Christmas",
+      "desc": "Borough of Madison municipal offices will be closed on Friday, December 25, 2026, in observance of Christmas.",
+      "url": "https://www.rosenet.org/CivicAlerts.aspx?aid=743",
+      "date": "2026-12-15",
+      "type": "Duyuru",
+      "source": "Borough of Madison",
+      "scope": "county",
+      "counties": [
+        "Morris"
+      ],
+      "c": 0
+    },
+    {
       "id": "https://www.njoag.gov/new-jersey-announces-multistate-settlement-with-hr-block-for-intentionally-diverting-low-income-taxpayers-away-from-free-file-program/",
       "title": "New Jersey Announces Multistate Settlement with H&R Block For Intentionally Diverting Low-Income Taxpayers Away From “Free File” Program",
       "desc": "Attorney General Jennifer Davenport and the Division of Consumer Affairs announced a settlement with H&R Block resolving a multistate investigation into the company’s alleged consumer protection violations in its marketing of online tax preparation products and its practices involving the IRS Free File Program. The pos",
@@ -1085,20 +1357,6 @@
       "title": "Summit Mayor Elizabeth Fagan Vetoes Ordinance for 2027 Council Rules",
       "desc": "Summit Mayor Elizabeth Fagan has vetoed Ordinance #26-3401, an ordinance to repeal and replace Chapter II, Administration, Article II, Meetings of the Common Council, Section 2-2, Council Meetings, Subsection 2-2.1, Rules of the Common Council.",
       "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2769",
-      "date": "2026-12-14",
-      "type": "Duyuru",
-      "source": "City of Summit",
-      "scope": "county",
-      "counties": [
-        "Union"
-      ],
-      "c": 0
-    },
-    {
-      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2766",
-      "title": "2027 Organization Meeting",
-      "desc": "The 2027 Organization Meeting of the Summit Common Council will be held on January 5 at 7:30PM at City Hall. A welcome reception will be held at 7PM before the meeting. If attending the reception, members of the public should RSVP by December 20.",
-      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2766",
       "date": "2026-12-14",
       "type": "Duyuru",
       "source": "City of Summit",
@@ -1537,48 +1795,6 @@
       "title": "Andover Township 11/3/2026 General Election: Notice of Recount (Township Committee 3-YR Term)",
       "desc": "The Board of Election Commissioners will meet on 12/14/2026, 9:00am at the Board of Elections office to conduct a court ordered recount of the Andover Township Committee 3-year term from the November 3, 2026 General Election. See full notice for details.",
       "url": "https://www.sussex.nj.us/DocumentCenter/View/4934/Notice-of-Andover-Twp-Recount-2026-PDF",
-      "date": "2026-12-09",
-      "type": "Duyuru",
-      "source": "Sussex County",
-      "scope": "county",
-      "counties": [
-        "Sussex"
-      ],
-      "c": 0
-    },
-    {
-      "id": "https://www.sussex.nj.us/DocumentCenter/View/4933/2027-Andover-Township-Special-Election-Public-Notice-PDF",
-      "title": "Andover Township 1/5/2027 Special Election: Notice of Special Election to Fill a Vacancy",
-      "desc": "A Special Election to fill a vacancy is to be held on Tuesday, January 5, 2027 between the hours of 6:00 am and 8:00 pm for the election of candidates for Andover Township Committee. Please see attached public notice for full details.",
-      "url": "https://www.sussex.nj.us/DocumentCenter/View/4933/2027-Andover-Township-Special-Election-Public-Notice-PDF",
-      "date": "2026-12-09",
-      "type": "Duyuru",
-      "source": "Sussex County",
-      "scope": "county",
-      "counties": [
-        "Sussex"
-      ],
-      "c": 0
-    },
-    {
-      "id": "https://www.sussex.nj.us/DocumentCenter/View/4932/Challenge-and-Complaint-Procedures-Andover-Twp-Special-Election-2027-PDF-",
-      "title": "Andover Township 1/5/2027 Special Election: Notice of Challenge and Complaint Procedures",
-      "desc": "Public Notice To All Registered Voters in Andover Township: Challenge and Complaint Procedures for the January 5, 2027 Andover Township Special Election to fill a Vacancy. Please see attached public notice for full details.",
-      "url": "https://www.sussex.nj.us/DocumentCenter/View/4932/Challenge-and-Complaint-Procedures-Andover-Twp-Special-Election-2027-PDF-",
-      "date": "2026-12-09",
-      "type": "Duyuru",
-      "source": "Sussex County",
-      "scope": "county",
-      "counties": [
-        "Sussex"
-      ],
-      "c": 0
-    },
-    {
-      "id": "https://www.sussex.nj.us/DocumentCenter/View/4931/Notice-of-Public-Test-Andover-Twp-Special-Election-2027-PDF",
-      "title": "Andover Township 1/5/2027 Special Election: Notice of Testing Open to Public",
-      "desc": "Public Test of the Electronic Voting Equipment to be used in the upcoming Andover Township Special Election will be held at 9:00am on Wednesday, December 30, 2026 at the Sussex County Board of Elections office. Please see attached notice for full details.",
-      "url": "https://www.sussex.nj.us/DocumentCenter/View/4931/Notice-of-Public-Test-Andover-Twp-Special-Election-2027-PDF",
       "date": "2026-12-09",
       "type": "Duyuru",
       "source": "Sussex County",
@@ -4238,20 +4454,6 @@
       "desc": "FOR IMMEDIATE RELEASE: September 29, 2026 CONTACT: Karina Diaz, Hudson County Executive’s Office PHONE: 201-795-6200 Jersey City, NJ – Today, Hudson County Executive Craig Guy applauded the Town of Kearny’s […] The post Hudson County Joins Bayonne, Hoboken, Jersey City, Kearny, and Union City in Filing Superior Court L",
       "url": "https://www.hcnj.us/blog/2026/09/30/hudson-county-joins-bayonne-hoboken-jersey-city-kearny-and-union-city-in-filing-superior-court-lawsuit-against-heliport-operator/",
       "date": "2026-09-30",
-      "type": "Duyuru",
-      "source": "Hudson County",
-      "scope": "county",
-      "counties": [
-        "Hudson"
-      ],
-      "c": 0
-    },
-    {
-      "id": "https://www.hcnj.us/blog/2026/09/22/hudson-county-executive-craig-guy-announces-appointment-of-desiree-grace-to-lead-countys-first-ever-office-of-inspector-general/",
-      "title": "Hudson County Executive Craig Guy Announces Appointment of Desiree Grace to Lead County’s First-Ever Office of Inspector General",
-      "desc": "FOR IMMEDIATE RELEASE: September 22, 2026 CONTACT: Karina Diaz, Hudson County Executive’s Office PHONE: 201-795-6200 Jersey City, NJ - Today, Hudson County Executive Craig Guy appointed Desiree Grace, Esq. to lead […] The post Hudson County Executive Craig Guy Announces Appointment of Desiree Grace to Lead County’s Fir",
-      "url": "https://www.hcnj.us/blog/2026/09/22/hudson-county-executive-craig-guy-announces-appointment-of-desiree-grace-to-lead-countys-first-ever-office-of-inspector-general/",
-      "date": "2026-09-22",
       "type": "Duyuru",
       "source": "Hudson County",
       "scope": "county",
