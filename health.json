@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-23T11:35:24.634158+00:00",
-  "last_successful_update": "2026-12-23T11:35:21.061420+00:00",
+  "checked_at": "2026-12-24T11:38:33.203181+00:00",
+  "last_successful_update": "2026-12-24T11:38:29.791943+00:00",
   "status": "degraded",
   "active_sources": 22,
   "sources": {
@@ -22,11 +22,11 @@
     },
     "City of Englewood": {
       "ok": true,
-      "count": 5
+      "count": 6
     },
     "City of Newark": {
       "ok": true,
-      "count": 9
+      "count": 8
     },
     "City of Passaic": {
       "ok": true,
@@ -34,7 +34,7 @@
     },
     "City of Summit": {
       "ok": true,
-      "count": 10
+      "count": 13
     },
     "Consumer Financial Protection Bureau": {
       "ok": false,
@@ -51,7 +51,7 @@
     },
     "Federal Register": {
       "ok": true,
-      "count": 12
+      "count": 13
     },
     "Federal Trade Commission": {
       "ok": false,
@@ -64,7 +64,7 @@
     },
     "Morris Township": {
       "ok": true,
-      "count": 16
+      "count": 17
     },
     "NJ Office of the Attorney General": {
       "ok": true,
@@ -84,11 +84,11 @@
     },
     "Town of Hackettstown": {
       "ok": true,
-      "count": 5
+      "count": 4
     },
     "Town of Newton": {
       "ok": true,
-      "count": 5
+      "count": 4
     },
     "Township of Union": {
       "ok": true,
@@ -96,7 +96,7 @@
     },
     "Township of West Orange": {
       "ok": true,
-      "count": 10
+      "count": 12
     },
     "U.S. Department of Labor": {
       "ok": false,
@@ -105,7 +105,7 @@
     },
     "Village of Ridgewood": {
       "ok": true,
-      "count": 4
+      "count": 5
     }
   },
   "checks": {
