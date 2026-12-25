@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T11:38:29.791943+00:00",
+  "updated": "2026-12-25T11:32:52.589169+00:00",
   "sources": {
     "housing assistance": {
       "ok": true,
@@ -7,7 +7,7 @@
     },
     "small business grants": {
       "ok": true,
-      "count": 2
+      "count": 1
     },
     "apprenticeship": {
       "ok": true,
@@ -27,7 +27,7 @@
     },
     "minimum wage": {
       "ok": true,
-      "count": 3
+      "count": 2
     },
     "New Jersey": {
       "ok": true,
@@ -67,7 +67,7 @@
     },
     "Sussex County": {
       "ok": true,
-      "count": 25
+      "count": 22
     },
     "Town of Newton": {
       "ok": true,
@@ -87,7 +87,7 @@
     },
     "City of Newark": {
       "ok": true,
-      "count": 8
+      "count": 9
     },
     "Township of West Orange": {
       "ok": true,
@@ -99,7 +99,7 @@
     },
     "Borough of Madison": {
       "ok": true,
-      "count": 6
+      "count": 5
     },
     "Borough of Paramus": {
       "ok": true,
@@ -107,11 +107,11 @@
     },
     "City of Englewood": {
       "ok": true,
-      "count": 6
+      "count": 5
     },
     "Village of Ridgewood": {
       "ok": true,
-      "count": 5
+      "count": 6
     },
     "County of Union": {
       "ok": true,
@@ -123,7 +123,7 @@
     },
     "Township of Union": {
       "ok": true,
-      "count": 7
+      "count": 6
     },
     "Town of Hackettstown": {
       "ok": true,
@@ -150,7 +150,7 @@
     },
     "Borough of Madison": {
       "ok": true,
-      "count": 6,
+      "count": 5,
       "errors": 0
     },
     "Borough of Paramus": {
@@ -165,12 +165,12 @@
     },
     "City of Englewood": {
       "ok": true,
-      "count": 6,
+      "count": 5,
       "errors": 0
     },
     "City of Newark": {
       "ok": true,
-      "count": 8,
+      "count": 9,
       "errors": 0
     },
     "City of Passaic": {
@@ -235,7 +235,7 @@
     },
     "Sussex County": {
       "ok": true,
-      "count": 25,
+      "count": 22,
       "errors": 0
     },
     "Town of Hackettstown": {
@@ -250,7 +250,7 @@
     },
     "Township of Union": {
       "ok": true,
-      "count": 7,
+      "count": 6,
       "errors": 0
     },
     "Township of West Orange": {
@@ -265,11 +265,81 @@
     },
     "Village of Ridgewood": {
       "ok": true,
-      "count": 5,
+      "count": 6,
       "errors": 0
     }
   },
   "items": [
+    {
+      "id": "https://www.ridgewoodnj.net/CivicAlerts.aspx?aid=267",
+      "title": "Flood Warning Advisory",
+      "desc": "",
+      "url": "https://www.ridgewoodnj.net/CivicAlerts.aspx?aid=267",
+      "date": "2026-12-24",
+      "type": "Duyuru",
+      "source": "Village of Ridgewood",
+      "scope": "county",
+      "counties": [
+        "Bergen"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.newarknj.gov/CivicAlerts.aspx?aid=289",
+      "title": "MAYOR RAS J. BARAKA STATEMENT ON RESIDENT SAFETY DURING CHRISTMAS STORM",
+      "desc": "",
+      "url": "https://www.newarknj.gov/CivicAlerts.aspx?aid=289",
+      "date": "2026-12-24",
+      "type": "Duyuru",
+      "source": "City of Newark",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.morristwp.com/CivicAlerts.aspx?aid=2134",
+      "title": "Municipal Building Closure – December 24, 2026",
+      "desc": "Municipal Building Closure – December 24, 2026: Due to significant flooding on Woodland Avenue and the resulting road closure, the Morris Township Municipal Building is closed for the remainder of the day.",
+      "url": "https://www.morristwp.com/CivicAlerts.aspx?aid=2134",
+      "date": "2026-12-24",
+      "type": "Duyuru",
+      "source": "Morris Township",
+      "scope": "county",
+      "counties": [
+        "Morris"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2768",
+      "title": "City schedule changes and closures for Christmas and New Year’s",
+      "desc": "City offices and the Transfer Station will close at 2PM on December 24 and will be closed on December 25 and January 1. No recycling collection on Christmas Day or New Year's Day; both collections pushed to the next day (Saturday).",
+      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2768",
+      "date": "2026-12-24",
+      "type": "Duyuru",
+      "source": "City of Summit",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://ucnj.org/press-releases/public-info/2026/12/24/this-january-union-county-invites-seniors-and-caregivers-to-ask-questions-and-get-connected-to-local-resources/",
+      "title": "This January, Union County Invites Seniors And Caregivers To “ASK” Questions And Get Connected To Local Resources",
+      "desc": "The Union County Board of County Commissioners invites seniors and caregivers to attend the first Aging Services Kiosk (ASK) events of the new year. Residents are invited to explore the wide range of senior programs and resources available, and to meet in person with experienced professionals who can provide expert gui",
+      "url": "https://ucnj.org/press-releases/public-info/2026/12/24/this-january-union-county-invites-seniors-and-caregivers-to-ask-questions-and-get-connected-to-local-resources/",
+      "date": "2026-12-24",
+      "type": "Duyuru",
+      "source": "County of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
     {
       "id": "https://www.westorange.org/CivicAlerts.aspx?aid=4682",
       "title": "Holiday Parking Announcements",
@@ -695,20 +765,6 @@
       "scope": "county",
       "counties": [
         "Warren"
-      ],
-      "c": 0
-    },
-    {
-      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2768",
-      "title": "City schedule changes and closures for Christmas and New Year’s",
-      "desc": "City offices and the Transfer Station will be closed on December 25 and January 1; Transfer Station to close at 2PM on December 24. No recycling collection on Christmas Day or New Year's Day; both collections pushed to the next day (Saturday).",
-      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2768",
-      "date": "2026-12-22",
-      "type": "Duyuru",
-      "source": "City of Summit",
-      "scope": "county",
-      "counties": [
-        "Union"
       ],
       "c": 0
     },

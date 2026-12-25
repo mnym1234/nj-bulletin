@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-24T11:38:33.203181+00:00",
-  "last_successful_update": "2026-12-24T11:38:29.791943+00:00",
+  "checked_at": "2026-12-25T11:32:55.921684+00:00",
+  "last_successful_update": "2026-12-25T11:32:52.589169+00:00",
   "status": "degraded",
   "active_sources": 22,
   "sources": {
@@ -10,7 +10,7 @@
     },
     "Borough of Madison": {
       "ok": true,
-      "count": 6
+      "count": 5
     },
     "Borough of Paramus": {
       "ok": true,
@@ -22,11 +22,11 @@
     },
     "City of Englewood": {
       "ok": true,
-      "count": 6
+      "count": 5
     },
     "City of Newark": {
       "ok": true,
-      "count": 8
+      "count": 9
     },
     "City of Passaic": {
       "ok": true,
@@ -80,7 +80,7 @@
     },
     "Sussex County": {
       "ok": true,
-      "count": 25
+      "count": 22
     },
     "Town of Hackettstown": {
       "ok": true,
@@ -92,7 +92,7 @@
     },
     "Township of Union": {
       "ok": true,
-      "count": 7
+      "count": 6
     },
     "Township of West Orange": {
       "ok": true,
@@ -105,7 +105,7 @@
     },
     "Village of Ridgewood": {
       "ok": true,
-      "count": 5
+      "count": 6
     }
   },
   "checks": {

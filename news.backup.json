@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-23T11:35:21.061420+00:00",
+  "updated": "2026-12-24T11:38:29.791943+00:00",
   "sources": {
     "housing assistance": {
       "ok": true,
-      "count": 4
+      "count": 5
     },
     "small business grants": {
       "ok": true,
-      "count": 1
+      "count": 2
     },
     "apprenticeship": {
       "ok": true,
@@ -15,19 +15,19 @@
     },
     "employment authorization": {
       "ok": true,
-      "count": 3
+      "count": 4
     },
     "adjustment of status": {
       "ok": true,
-      "count": 1
+      "count": 2
     },
     "income tax": {
       "ok": true,
-      "count": 2
+      "count": 3
     },
     "minimum wage": {
       "ok": true,
-      "count": 4
+      "count": 3
     },
     "New Jersey": {
       "ok": true,
@@ -35,11 +35,11 @@
     },
     "workforce development": {
       "ok": true,
-      "count": 4
+      "count": 3
     },
     "child care assistance": {
       "ok": true,
-      "count": 9
+      "count": 10
     },
     "energy assistance": {
       "ok": true,
@@ -71,7 +71,7 @@
     },
     "Town of Newton": {
       "ok": true,
-      "count": 5
+      "count": 4
     },
     "Sparta Township": {
       "ok": true,
@@ -87,15 +87,15 @@
     },
     "City of Newark": {
       "ok": true,
-      "count": 9
+      "count": 8
     },
     "Township of West Orange": {
       "ok": true,
-      "count": 10
+      "count": 12
     },
     "Morris Township": {
       "ok": true,
-      "count": 16
+      "count": 17
     },
     "Borough of Madison": {
       "ok": true,
@@ -107,11 +107,11 @@
     },
     "City of Englewood": {
       "ok": true,
-      "count": 5
+      "count": 6
     },
     "Village of Ridgewood": {
       "ok": true,
-      "count": 4
+      "count": 5
     },
     "County of Union": {
       "ok": true,
@@ -119,7 +119,7 @@
     },
     "City of Summit": {
       "ok": true,
-      "count": 10
+      "count": 13
     },
     "Township of Union": {
       "ok": true,
@@ -127,7 +127,7 @@
     },
     "Town of Hackettstown": {
       "ok": true,
-      "count": 5
+      "count": 4
     },
     "Bergen County": {
       "ok": true,
@@ -165,12 +165,12 @@
     },
     "City of Englewood": {
       "ok": true,
-      "count": 5,
+      "count": 6,
       "errors": 0
     },
     "City of Newark": {
       "ok": true,
-      "count": 9,
+      "count": 8,
       "errors": 0
     },
     "City of Passaic": {
@@ -180,7 +180,7 @@
     },
     "City of Summit": {
       "ok": true,
-      "count": 10,
+      "count": 13,
       "errors": 0
     },
     "Consumer Financial Protection Bureau": {
@@ -200,7 +200,7 @@
     },
     "Federal Register": {
       "ok": true,
-      "count": 12,
+      "count": 13,
       "errors": 0
     },
     "Federal Trade Commission": {
@@ -215,7 +215,7 @@
     },
     "Morris Township": {
       "ok": true,
-      "count": 16,
+      "count": 17,
       "errors": 0
     },
     "NJ Office of the Attorney General": {
@@ -240,12 +240,12 @@
     },
     "Town of Hackettstown": {
       "ok": true,
-      "count": 5,
+      "count": 4,
       "errors": 0
     },
     "Town of Newton": {
       "ok": true,
-      "count": 5,
+      "count": 4,
       "errors": 0
     },
     "Township of Union": {
@@ -255,7 +255,7 @@
     },
     "Township of West Orange": {
       "ok": true,
-      "count": 10,
+      "count": 12,
       "errors": 0
     },
     "U.S. Department of Labor": {
@@ -265,11 +265,273 @@
     },
     "Village of Ridgewood": {
       "ok": true,
-      "count": 4,
+      "count": 5,
       "errors": 0
     }
   },
   "items": [
+    {
+      "id": "https://www.westorange.org/CivicAlerts.aspx?aid=4682",
+      "title": "Holiday Parking Announcements",
+      "desc": "Click Here for Dates & Details",
+      "url": "https://www.westorange.org/CivicAlerts.aspx?aid=4682",
+      "date": "2026-12-23",
+      "type": "Duyuru",
+      "source": "Township of West Orange",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.westorange.org/CivicAlerts.aspx?aid=4681",
+      "title": "West Orange Environmental Center Closed Dec. 26th",
+      "desc": "590 Mt. Pleasant Avenue",
+      "url": "https://www.westorange.org/CivicAlerts.aspx?aid=4681",
+      "date": "2026-12-23",
+      "type": "Duyuru",
+      "source": "Township of West Orange",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.sussex.nj.us/DocumentCenter/View/4975/Caregiver-Support-Group-Flyer-2027-PDF",
+      "title": "Caregiver Support Group Sessions 2027 Schedule",
+      "desc": "The Caregiver Support Group provides information about what programs and services are available to caregivers, how to access these services and provide referrals as necessary. Please click the program flyer link below for more information.",
+      "url": "https://www.sussex.nj.us/DocumentCenter/View/4975/Caregiver-Support-Group-Flyer-2027-PDF",
+      "date": "2026-12-23",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.sussex.nj.us/DocumentCenter/View/4972/NJCEED-January-2027-to-June-2027-Clinic-Dates-Flyer-PDF",
+      "title": "NJCEED Women's Health Screenings January-June 2027 Clinic Dates",
+      "desc": "The Sussex County Division of Health, Office of Public Health Nursing is sponsoring a Women's Health Screening. Please click on the clinic flyer link below to view the schedule and learn how to book an appointment.",
+      "url": "https://www.sussex.nj.us/DocumentCenter/View/4972/NJCEED-January-2027-to-June-2027-Clinic-Dates-Flyer-PDF",
+      "date": "2026-12-23",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.sussex.nj.us/DocumentCenter/View/3995/Caregiver-Support-Group-Flyer-Newton-2026-PDF",
+      "title": "Caregiver Support Group Sessions 2026 Schedule",
+      "desc": "The Caregiver Support Group provides information about what programs and services are available to the caregiver, how to access these services and provide referrals as necessary.",
+      "url": "https://www.sussex.nj.us/DocumentCenter/View/3995/Caregiver-Support-Group-Flyer-Newton-2026-PDF",
+      "date": "2026-12-23",
+      "type": "Duyuru",
+      "source": "Sussex County",
+      "scope": "county",
+      "counties": [
+        "Sussex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.ridgewoodnj.net/CivicAlerts.aspx?aid=266",
+      "title": "Flood Watch Advisory",
+      "desc": "",
+      "url": "https://www.ridgewoodnj.net/CivicAlerts.aspx?aid=266",
+      "date": "2026-12-23",
+      "type": "Duyuru",
+      "source": "Village of Ridgewood",
+      "scope": "county",
+      "counties": [
+        "Bergen"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.ridgewoodnj.net/CivicAlerts.aspx?aid=265",
+      "title": "Public Meeting Notices",
+      "desc": "",
+      "url": "https://www.ridgewoodnj.net/CivicAlerts.aspx?aid=265",
+      "date": "2026-12-23",
+      "type": "Duyuru",
+      "source": "Village of Ridgewood",
+      "scope": "county",
+      "counties": [
+        "Bergen"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.njoag.gov/ag-davenport-division-of-consumer-affairs-announce-release-of-the-divisions-first-annual-report-on-prescription-drug-pricing-trends/",
+      "title": "AG Davenport, Division of Consumer Affairs Announce Release of the Division’s First Annual Report on Prescription Drug Pricing Trends",
+      "desc": "Advancing efforts to rein in the high cost of prescription drugs in New Jersey, Attorney General Jennifer Davenport and the Division of Consumer Affairs announced the release of the Division’s first annual report on prescription drug pricing trends. The post AG Davenport, Division of Consumer Affairs Announce Release o",
+      "url": "https://www.njoag.gov/ag-davenport-division-of-consumer-affairs-announce-release-of-the-divisions-first-annual-report-on-prescription-drug-pricing-trends/",
+      "date": "2026-12-23",
+      "type": "Duyuru",
+      "source": "NJ Office of the Attorney General",
+      "scope": "state",
+      "counties": [],
+      "c": 4
+    },
+    {
+      "id": "https://www.njeda.gov/njedas-aspire-program-to-open-final-round-of-applications-in-q1-2027/?utm_source=rss&utm_medium=rss&utm_campaign=njedas-aspire-program-to-open-final-round-of-applications-in-q1-2027",
+      "title": "NJEDA’s Aspire Program to Open Final Round of Applications in Q1 2027",
+      "desc": "TRENTON, N.J. (December 23, 2026) – The New Jersey Economic Development Authority (NJEDA) will open a final round of Aspire applications next year with a strengthened scoring rubric. The post NJEDA’s Aspire Program to Open Final Round of Applications in Q1 2027 appeared first on NJEDA .",
+      "url": "https://www.njeda.gov/njedas-aspire-program-to-open-final-round-of-applications-in-q1-2027/?utm_source=rss&utm_medium=rss&utm_campaign=njedas-aspire-program-to-open-final-round-of-applications-in-q1-2027",
+      "date": "2026-12-23",
+      "type": "Duyuru",
+      "source": "NJEDA",
+      "scope": "state",
+      "counties": [],
+      "c": 2
+    },
+    {
+      "id": "https://www.morristwp.com/CivicAlerts.aspx?aid=2133",
+      "title": "Township Committee Reorganization Meeting 1/6/27",
+      "desc": "?Please join us for the annual Township Committee Reorganization Meeting on Wednesday, January 6, 2027, at 7:00 PM at the Municipal Building, located at 50 Woodland Avenue.",
+      "url": "https://www.morristwp.com/CivicAlerts.aspx?aid=2133",
+      "date": "2026-12-23",
+      "type": "Duyuru",
+      "source": "Morris Township",
+      "scope": "county",
+      "counties": [
+        "Morris"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2774",
+      "title": "Severe Weather Advisory",
+      "desc": "Heavy rains and intense winds are expected for Summit beginning this afternoon, December 23, through Christmas Day; residents are advised to prepare for potential flooding conditions beginning late tonight. Forecast and updates at weather.gov.",
+      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2774",
+      "date": "2026-12-23",
+      "type": "Duyuru",
+      "source": "City of Summit",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2773",
+      "title": "Curbside tree collection January 4 to 29",
+      "desc": "Remove all ornaments, lights, and decorations. Trees should be removed from plastic bags. Place garlands and wreaths in or next to trash cans to be picked up with trash collection. Please do not report a concern about tree pickup until after 1/29/27.",
+      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2773",
+      "date": "2026-12-23",
+      "type": "Duyuru",
+      "source": "City of Summit",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2764",
+      "title": "Free holiday parking in certain areas of downtown Dec 12 - Jan 1",
+      "desc": "No fees required at 90-minute on-street spaces, in the Bank Street lot, and the ground level of the Tier garage (for up to two hours). Time limits will be strictly enforced. Fees still required at other meters, Deforest Ave lots, and in YMCA/Library lot.",
+      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2764",
+      "date": "2026-12-23",
+      "type": "Duyuru",
+      "source": "City of Summit",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2707",
+      "title": "Partial Closure of Upper Level of Transfer Station",
+      "desc": "Bay 1 on the upper level of the Transfer Station is open to residents only (no contractors or commercial vehicles), due to ongoing repairs to the trash pit. We apologize for any inconvenience and thank you for your understanding.",
+      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2707",
+      "date": "2026-12-23",
+      "type": "Duyuru",
+      "source": "City of Summit",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2391",
+      "title": "Road Work Information",
+      "desc": "Click on the link below to view upcoming road work information.",
+      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2391",
+      "date": "2026-12-23",
+      "type": "Duyuru",
+      "source": "City of Summit",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofenglewood.org/CivicAlerts.aspx?aid=920",
+      "title": "Severe Rainstorm Alert",
+      "desc": "",
+      "url": "https://www.cityofenglewood.org/CivicAlerts.aspx?aid=920",
+      "date": "2026-12-23",
+      "type": "Duyuru",
+      "source": "City of Englewood",
+      "scope": "county",
+      "counties": [
+        "Bergen"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://bergencountynj.gov/press-releases/bergen-countys-winter-wonderland-open-daily-december-26-through-january-3/",
+      "title": "BERGEN COUNTY’S WINTER WONDERLAND OPEN DAILY DECEMBER 26 THROUGH JANUARY 3",
+      "desc": "Bergen County's Winter Wonderland is heading into the final stretch of the season at Van Saun County Park, with daily operation from Saturday, December 26 through Sunday, January 3, along with a full lineup of live music and special events.",
+      "url": "https://bergencountynj.gov/press-releases/bergen-countys-winter-wonderland-open-daily-december-26-through-january-3/",
+      "date": "2026-12-23",
+      "type": "Duyuru",
+      "source": "Bergen County",
+      "scope": "county",
+      "counties": [
+        "Bergen"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://bergencountynj.gov/press-releases/bergen-county-to-hold-oath-of-office-ceremony-for-county-officials-on-january-1/",
+      "title": "BERGEN COUNTY TO HOLD OATH OF OFFICE CEREMONY FOR COUNTY OFFICIALS ON JANUARY 1",
+      "desc": "Bergen County will hold an Oath of Office Ceremony on Friday, January 1, 2027, for Bergen County Executive James J. Tedesco, III, Bergen County Clerk John S. Hogan, Bergen County Surrogate-Elect Linda H. Schwager, Bergen County Commissioner Dr. Joan M. Voss, and Bergen County Commissioner Rafael Marte. The ceremony wil",
+      "url": "https://bergencountynj.gov/press-releases/bergen-county-to-hold-oath-of-office-ceremony-for-county-officials-on-january-1/",
+      "date": "2026-12-23",
+      "type": "Duyuru",
+      "source": "Bergen County",
+      "scope": "county",
+      "counties": [
+        "Bergen"
+      ],
+      "c": 0
+    },
+    {
+      "id": "2026-26208",
+      "title": "Application of the Personal Responsibility and Work Opportunity Reconciliation Act of 1996 to the Refunded Portion of Certain Federal Refundable Tax Credits",
+      "desc": "This document contains final regulations providing that the refunded portion of certain refundable Federal income tax credits available to individuals is a \"Federal public benefit\" under the Personal Responsibility and Work Opportunity Reconciliation Act of 1996 (PRWORA). As a result, aliens who are not \"qualified aliens\" under PRWORA are ineligible to receive the refunded portion of these refundable credits. These regulations generally affect aliens who are not \"qualified aliens\" under PRWORA and who are otherwise eligible for the following Federal income tax credits: the adoption tax credit, the American opportunity tax credit, the child tax credit, and the earned income credit.",
+      "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26208/application-of-the-personal-responsibility-and-work-opportunity-reconciliation-act-of-1996-to-the",
+      "date": "2026-12-23",
+      "type": "Rule",
+      "effective": "2027-02-22",
+      "deadline": null,
+      "source": "Federal Register",
+      "scope": "federal",
+      "counties": [],
+      "c": 2
+    },
     {
       "id": "https://www.westorange.org/CivicAlerts.aspx?aid=4680",
       "title": "Municipal Parking Yard Applications",
@@ -831,20 +1093,6 @@
       "title": "Police Lieutenant Jeffrey Deets Graduates from the 300th Class of the FBI National Academy",
       "desc": "Internationally recognized for its academic excellence, the FBI National Academy is an intensive 11-week program that provides advanced training in leadership, communication, executive management, and physical fitness.",
       "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2772",
-      "date": "2026-12-18",
-      "type": "Duyuru",
-      "source": "City of Summit",
-      "scope": "county",
-      "counties": [
-        "Union"
-      ],
-      "c": 0
-    },
-    {
-      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2391",
-      "title": "Road Work Information",
-      "desc": "Click on the link below to view upcoming road work information.",
-      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2391",
       "date": "2026-12-18",
       "type": "Duyuru",
       "source": "City of Summit",
@@ -1899,20 +2147,6 @@
       "scope": "county",
       "counties": [
         "Morris"
-      ],
-      "c": 0
-    },
-    {
-      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2764",
-      "title": "Free holiday parking in certain areas of downtown Dec 12 - Jan 1",
-      "desc": "No fees required at 90-minute on-street spaces, in the Bank Street lot, and the ground level of the Tier garage (for up to two hours). Time limits will be strictly enforced. Fees still required at other meters, Deforest Ave lots, and in YMCA/Library lot.",
-      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2764",
-      "date": "2026-12-10",
-      "type": "Duyuru",
-      "source": "City of Summit",
-      "scope": "county",
-      "counties": [
-        "Union"
       ],
       "c": 0
     },
