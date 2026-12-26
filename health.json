@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-25T11:32:55.921684+00:00",
-  "last_successful_update": "2026-12-25T11:32:52.589169+00:00",
+  "checked_at": "2026-12-26T11:24:12.561257+00:00",
+  "last_successful_update": "2026-12-26T11:24:09.388518+00:00",
   "status": "degraded",
   "active_sources": 22,
   "sources": {
@@ -10,7 +10,7 @@
     },
     "Borough of Madison": {
       "ok": true,
-      "count": 5
+      "count": 2
     },
     "Borough of Paramus": {
       "ok": true,
@@ -18,7 +18,7 @@
     },
     "City of Clifton": {
       "ok": true,
-      "count": 6
+      "count": 5
     },
     "City of Englewood": {
       "ok": true,
@@ -26,7 +26,7 @@
     },
     "City of Newark": {
       "ok": true,
-      "count": 9
+      "count": 10
     },
     "City of Passaic": {
       "ok": true,
@@ -34,7 +34,7 @@
     },
     "City of Summit": {
       "ok": true,
-      "count": 13
+      "count": 11
     },
     "Consumer Financial Protection Bureau": {
       "ok": false,
@@ -64,7 +64,7 @@
     },
     "Morris Township": {
       "ok": true,
-      "count": 17
+      "count": 16
     },
     "NJ Office of the Attorney General": {
       "ok": true,
@@ -105,7 +105,7 @@
     },
     "Village of Ridgewood": {
       "ok": true,
-      "count": 6
+      "count": 3
     }
   },
   "checks": {
