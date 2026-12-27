@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T11:32:52.589169+00:00",
+  "updated": "2026-12-26T11:24:09.388518+00:00",
   "sources": {
     "housing assistance": {
       "ok": true,
@@ -83,11 +83,11 @@
     },
     "City of Clifton": {
       "ok": true,
-      "count": 6
+      "count": 5
     },
     "City of Newark": {
       "ok": true,
-      "count": 9
+      "count": 10
     },
     "Township of West Orange": {
       "ok": true,
@@ -95,11 +95,11 @@
     },
     "Morris Township": {
       "ok": true,
-      "count": 17
+      "count": 16
     },
     "Borough of Madison": {
       "ok": true,
-      "count": 5
+      "count": 2
     },
     "Borough of Paramus": {
       "ok": true,
@@ -111,7 +111,7 @@
     },
     "Village of Ridgewood": {
       "ok": true,
-      "count": 6
+      "count": 3
     },
     "County of Union": {
       "ok": true,
@@ -119,7 +119,7 @@
     },
     "City of Summit": {
       "ok": true,
-      "count": 13
+      "count": 11
     },
     "Township of Union": {
       "ok": true,
@@ -150,7 +150,7 @@
     },
     "Borough of Madison": {
       "ok": true,
-      "count": 5,
+      "count": 2,
       "errors": 0
     },
     "Borough of Paramus": {
@@ -160,7 +160,7 @@
     },
     "City of Clifton": {
       "ok": true,
-      "count": 6,
+      "count": 5,
       "errors": 0
     },
     "City of Englewood": {
@@ -170,7 +170,7 @@
     },
     "City of Newark": {
       "ok": true,
-      "count": 9,
+      "count": 10,
       "errors": 0
     },
     "City of Passaic": {
@@ -180,7 +180,7 @@
     },
     "City of Summit": {
       "ok": true,
-      "count": 13,
+      "count": 11,
       "errors": 0
     },
     "Consumer Financial Protection Bureau": {
@@ -215,7 +215,7 @@
     },
     "Morris Township": {
       "ok": true,
-      "count": 17,
+      "count": 16,
       "errors": 0
     },
     "NJ Office of the Attorney General": {
@@ -265,11 +265,25 @@
     },
     "Village of Ridgewood": {
       "ok": true,
-      "count": 6,
+      "count": 3,
       "errors": 0
     }
   },
   "items": [
+    {
+      "id": "https://www.newarknj.gov/CivicAlerts.aspx?aid=290",
+      "title": "CITY OF NEWARK ACTIVATES ‘CODE BLUE’ FROM 8 P.M. FRIDAY, DECEMBER 25, TO 9 A.M., SATURDAY, DECEMBER",
+      "desc": "Shelters open for vulnerable populations at designated locations; Residents are reminded to bundle up when outside",
+      "url": "https://www.newarknj.gov/CivicAlerts.aspx?aid=290",
+      "date": "2026-12-26",
+      "type": "Duyuru",
+      "source": "City of Newark",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
     {
       "id": "https://www.ridgewoodnj.net/CivicAlerts.aspx?aid=267",
       "title": "Flood Warning Advisory",

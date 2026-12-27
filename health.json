@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-26T11:24:12.561257+00:00",
-  "last_successful_update": "2026-12-26T11:24:09.388518+00:00",
+  "checked_at": "2026-12-27T11:31:27.239335+00:00",
+  "last_successful_update": "2026-12-27T11:31:23.070084+00:00",
   "status": "degraded",
   "active_sources": 22,
   "sources": {
@@ -22,11 +22,11 @@
     },
     "City of Englewood": {
       "ok": true,
-      "count": 5
+      "count": 4
     },
     "City of Newark": {
       "ok": true,
-      "count": 10
+      "count": 11
     },
     "City of Passaic": {
       "ok": true,
@@ -96,7 +96,7 @@
     },
     "Township of West Orange": {
       "ok": true,
-      "count": 12
+      "count": 11
     },
     "U.S. Department of Labor": {
       "ok": false,

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T11:24:09.388518+00:00",
+  "updated": "2026-12-27T11:31:23.070084+00:00",
   "sources": {
     "housing assistance": {
       "ok": true,
@@ -87,11 +87,11 @@
     },
     "City of Newark": {
       "ok": true,
-      "count": 10
+      "count": 11
     },
     "Township of West Orange": {
       "ok": true,
-      "count": 12
+      "count": 11
     },
     "Morris Township": {
       "ok": true,
@@ -107,7 +107,7 @@
     },
     "City of Englewood": {
       "ok": true,
-      "count": 5
+      "count": 4
     },
     "Village of Ridgewood": {
       "ok": true,
@@ -165,12 +165,12 @@
     },
     "City of Englewood": {
       "ok": true,
-      "count": 5,
+      "count": 4,
       "errors": 0
     },
     "City of Newark": {
       "ok": true,
-      "count": 10,
+      "count": 11,
       "errors": 0
     },
     "City of Passaic": {
@@ -255,7 +255,7 @@
     },
     "Township of West Orange": {
       "ok": true,
-      "count": 12,
+      "count": 11,
       "errors": 0
     },
     "U.S. Department of Labor": {
@@ -270,6 +270,20 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.newarknj.gov/CivicAlerts.aspx?aid=291",
+      "title": "MAYOR RAS J. BARAKA STATEMENT ON THE PASSING OF FORMER ASSEMBLYMAN BILL PAYNE",
+      "desc": "",
+      "url": "https://www.newarknj.gov/CivicAlerts.aspx?aid=291",
+      "date": "2026-12-26",
+      "type": "Duyuru",
+      "source": "City of Newark",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
     {
       "id": "https://www.newarknj.gov/CivicAlerts.aspx?aid=290",
       "title": "CITY OF NEWARK ACTIVATES ‘CODE BLUE’ FROM 8 P.M. FRIDAY, DECEMBER 25, TO 9 A.M., SATURDAY, DECEMBER",
