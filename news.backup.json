@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T11:31:23.070084+00:00",
+  "updated": "2026-12-28T11:40:44.481926+00:00",
   "sources": {
     "housing assistance": {
       "ok": true,
@@ -66,8 +66,8 @@
       "error": "HTTP Error 404: Not Found"
     },
     "Sussex County": {
-      "ok": true,
-      "count": 22
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "Town of Newton": {
       "ok": true,
@@ -91,7 +91,7 @@
     },
     "Township of West Orange": {
       "ok": true,
-      "count": 11
+      "count": 10
     },
     "Morris Township": {
       "ok": true,
@@ -99,7 +99,7 @@
     },
     "Borough of Madison": {
       "ok": true,
-      "count": 2
+      "count": 3
     },
     "Borough of Paramus": {
       "ok": true,
@@ -111,7 +111,7 @@
     },
     "Village of Ridgewood": {
       "ok": true,
-      "count": 3
+      "count": 4
     },
     "County of Union": {
       "ok": true,
@@ -119,11 +119,11 @@
     },
     "City of Summit": {
       "ok": true,
-      "count": 11
+      "count": 12
     },
     "Township of Union": {
       "ok": true,
-      "count": 6
+      "count": 7
     },
     "Town of Hackettstown": {
       "ok": true,
@@ -150,7 +150,7 @@
     },
     "Borough of Madison": {
       "ok": true,
-      "count": 2,
+      "count": 3,
       "errors": 0
     },
     "Borough of Paramus": {
@@ -180,7 +180,7 @@
     },
     "City of Summit": {
       "ok": true,
-      "count": 11,
+      "count": 12,
       "errors": 0
     },
     "Consumer Financial Protection Bureau": {
@@ -234,9 +234,9 @@
       "errors": 0
     },
     "Sussex County": {
-      "ok": true,
-      "count": 22,
-      "errors": 0
+      "ok": false,
+      "count": 0,
+      "errors": 1
     },
     "Town of Hackettstown": {
       "ok": true,
@@ -250,12 +250,12 @@
     },
     "Township of Union": {
       "ok": true,
-      "count": 6,
+      "count": 7,
       "errors": 0
     },
     "Township of West Orange": {
       "ok": true,
-      "count": 11,
+      "count": 10,
       "errors": 0
     },
     "U.S. Department of Labor": {
@@ -265,11 +265,39 @@
     },
     "Village of Ridgewood": {
       "ok": true,
-      "count": 3,
+      "count": 4,
       "errors": 0
     }
   },
   "items": [
+    {
+      "id": "https://www.ridgewoodnj.net/CivicAlerts.aspx?aid=268",
+      "title": "Flood Watch Advisory",
+      "desc": "",
+      "url": "https://www.ridgewoodnj.net/CivicAlerts.aspx?aid=268",
+      "date": "2026-12-27",
+      "type": "Duyuru",
+      "source": "Village of Ridgewood",
+      "scope": "county",
+      "counties": [
+        "Bergen"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2775",
+      "title": "Severe Weather Advisory",
+      "desc": "Heavy rain and high winds are expected for Summit beginning late tonight, December 27, with the heaviest rainfall occurring during the day on Monday, December 28, and potential wind gusts up to 50 mph. Forecast and updates at weather.gov.",
+      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2775",
+      "date": "2026-12-27",
+      "type": "Duyuru",
+      "source": "City of Summit",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
     {
       "id": "https://www.newarknj.gov/CivicAlerts.aspx?aid=291",
       "title": "MAYOR RAS J. BARAKA STATEMENT ON THE PASSING OF FORMER ASSEMBLYMAN BILL PAYNE",
@@ -1447,6 +1475,20 @@
       "c": 0
     },
     {
+      "id": "https://www.uniontownship.com/CivicAlerts.aspx?aid=2047",
+      "title": "Dreamgirls at Union Arts Center",
+      "desc": "Get ready to dream big—DREAMGIRLS is coming to the Union Arts Center stage in February 2027!",
+      "url": "https://www.uniontownship.com/CivicAlerts.aspx?aid=2047",
+      "date": "2026-12-16",
+      "type": "Duyuru",
+      "source": "Township of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
       "id": "https://www.sussex.nj.us/DocumentCenter/View/4784/Sussex-County-Warming-Centers-Nov-2026-PDF",
       "title": "Sussex County Warming Centers & Charging Stations",
       "desc": "Stay warm in the cool weather! Warming centers and charging stations are available across available Sussex County library locations and other municipal facilities. Click on the link below to view a list of all available locations.",
@@ -1563,6 +1605,20 @@
       "scope": "county",
       "counties": [
         "Bergen"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.rosenet.org/CivicAlerts.aspx?aid=745",
+      "title": "Closed in Observance of New Year's Day",
+      "desc": "Borough of Madison Municipal Offices will be closed on Friday, January 1, 2027, in observance of New Year’s Day.",
+      "url": "https://www.rosenet.org/CivicAlerts.aspx?aid=745",
+      "date": "2026-12-15",
+      "type": "Duyuru",
+      "source": "Borough of Madison",
+      "scope": "county",
+      "counties": [
+        "Morris"
       ],
       "c": 0
     },

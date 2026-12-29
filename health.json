@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-28T11:40:55.384341+00:00",
-  "last_successful_update": "2026-12-28T11:40:44.481926+00:00",
+  "checked_at": "2026-12-29T11:39:41.109594+00:00",
+  "last_successful_update": "2026-12-29T11:39:38.458198+00:00",
   "status": "degraded",
-  "active_sources": 21,
+  "active_sources": 22,
   "sources": {
     "Bergen County": {
       "ok": true,
@@ -34,7 +34,7 @@
     },
     "City of Summit": {
       "ok": true,
-      "count": 12
+      "count": 11
     },
     "Consumer Financial Protection Bureau": {
       "ok": false,
@@ -64,7 +64,7 @@
     },
     "Morris Township": {
       "ok": true,
-      "count": 16
+      "count": 15
     },
     "NJ Office of the Attorney General": {
       "ok": true,
@@ -79,17 +79,16 @@
       "count": 3
     },
     "Sussex County": {
-      "ok": false,
-      "count": 0,
-      "reason": "Son kontrolde kaynağa erişilemedi veya veri geçersiz."
+      "ok": true,
+      "count": 22
     },
     "Town of Hackettstown": {
       "ok": true,
-      "count": 4
+      "count": 7
     },
     "Town of Newton": {
       "ok": true,
-      "count": 4
+      "count": 5
     },
     "Township of Union": {
       "ok": true,
@@ -97,7 +96,7 @@
     },
     "Township of West Orange": {
       "ok": true,
-      "count": 10
+      "count": 12
     },
     "U.S. Department of Labor": {
       "ok": false,
