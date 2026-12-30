@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-29T11:39:41.109594+00:00",
-  "last_successful_update": "2026-12-29T11:39:38.458198+00:00",
+  "checked_at": "2026-12-30T11:35:42.128763+00:00",
+  "last_successful_update": "2026-12-30T11:35:38.939497+00:00",
   "status": "degraded",
   "active_sources": 22,
   "sources": {
@@ -14,7 +14,7 @@
     },
     "Borough of Paramus": {
       "ok": true,
-      "count": 1
+      "count": 2
     },
     "City of Clifton": {
       "ok": true,
@@ -51,7 +51,7 @@
     },
     "Federal Register": {
       "ok": true,
-      "count": 13
+      "count": 14
     },
     "Federal Trade Commission": {
       "ok": false,
@@ -60,7 +60,7 @@
     },
     "Hudson County": {
       "ok": true,
-      "count": 9
+      "count": 8
     },
     "Morris Township": {
       "ok": true,
@@ -84,7 +84,7 @@
     },
     "Town of Hackettstown": {
       "ok": true,
-      "count": 7
+      "count": 6
     },
     "Town of Newton": {
       "ok": true,
