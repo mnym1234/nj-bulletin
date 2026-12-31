@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-30T11:35:42.128763+00:00",
-  "last_successful_update": "2026-12-30T11:35:38.939497+00:00",
+  "checked_at": "2026-12-31T11:39:11.633383+00:00",
+  "last_successful_update": "2026-12-31T11:39:08.021614+00:00",
   "status": "degraded",
   "active_sources": 22,
   "sources": {
@@ -18,7 +18,7 @@
     },
     "City of Clifton": {
       "ok": true,
-      "count": 5
+      "count": 3
     },
     "City of Englewood": {
       "ok": true,
@@ -51,7 +51,7 @@
     },
     "Federal Register": {
       "ok": true,
-      "count": 14
+      "count": 16
     },
     "Federal Trade Commission": {
       "ok": false,
@@ -80,11 +80,11 @@
     },
     "Sussex County": {
       "ok": true,
-      "count": 22
+      "count": 20
     },
     "Town of Hackettstown": {
       "ok": true,
-      "count": 6
+      "count": 5
     },
     "Town of Newton": {
       "ok": true,
@@ -96,7 +96,7 @@
     },
     "Township of West Orange": {
       "ok": true,
-      "count": 12
+      "count": 9
     },
     "U.S. Department of Labor": {
       "ok": false,

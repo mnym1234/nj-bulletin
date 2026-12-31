@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-29T11:39:38.458198+00:00",
+  "updated": "2026-12-30T11:35:38.939497+00:00",
   "sources": {
     "housing assistance": {
       "ok": true,
-      "count": 5
+      "count": 4
     },
     "small business grants": {
       "ok": true,
-      "count": 1
+      "count": 0
     },
     "apprenticeship": {
       "ok": true,
@@ -27,7 +27,7 @@
     },
     "minimum wage": {
       "ok": true,
-      "count": 2
+      "count": 3
     },
     "New Jersey": {
       "ok": true,
@@ -35,7 +35,7 @@
     },
     "workforce development": {
       "ok": true,
-      "count": 3
+      "count": 2
     },
     "child care assistance": {
       "ok": true,
@@ -103,7 +103,7 @@
     },
     "Borough of Paramus": {
       "ok": true,
-      "count": 1
+      "count": 2
     },
     "City of Englewood": {
       "ok": true,
@@ -127,7 +127,7 @@
     },
     "Town of Hackettstown": {
       "ok": true,
-      "count": 7
+      "count": 6
     },
     "Bergen County": {
       "ok": true,
@@ -135,7 +135,7 @@
     },
     "Hudson County": {
       "ok": true,
-      "count": 9
+      "count": 8
     },
     "Essex County": {
       "ok": true,
@@ -155,7 +155,7 @@
     },
     "Borough of Paramus": {
       "ok": true,
-      "count": 1,
+      "count": 2,
       "errors": 0
     },
     "City of Clifton": {
@@ -200,7 +200,7 @@
     },
     "Federal Register": {
       "ok": true,
-      "count": 13,
+      "count": 14,
       "errors": 0
     },
     "Federal Trade Commission": {
@@ -210,7 +210,7 @@
     },
     "Hudson County": {
       "ok": true,
-      "count": 9,
+      "count": 8,
       "errors": 0
     },
     "Morris Township": {
@@ -240,7 +240,7 @@
     },
     "Town of Hackettstown": {
       "ok": true,
-      "count": 7,
+      "count": 6,
       "errors": 0
     },
     "Town of Newton": {
@@ -271,6 +271,84 @@
   },
   "items": [
     {
+      "id": "https://www.ridgewoodnj.net/CivicAlerts.aspx?aid=269",
+      "title": "Cybersecurity Update",
+      "desc": "",
+      "url": "https://www.ridgewoodnj.net/CivicAlerts.aspx?aid=269",
+      "date": "2026-12-29",
+      "type": "Duyuru",
+      "source": "Village of Ridgewood",
+      "scope": "county",
+      "counties": [
+        "Bergen"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.ridgewoodnj.net/CivicAlerts.aspx?aid=265",
+      "title": "Public Meeting Notices",
+      "desc": "",
+      "url": "https://www.ridgewoodnj.net/CivicAlerts.aspx?aid=265",
+      "date": "2026-12-29",
+      "type": "Duyuru",
+      "source": "Village of Ridgewood",
+      "scope": "county",
+      "counties": [
+        "Bergen"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.paramusborough.gov/CivicAlerts.aspx?aid=1177",
+      "title": "Board of Health Reorganization Meeting Notice",
+      "desc": "The reorganization meeting will be held in the Borough Hall Council Chambers located at 1 West Jockish Square, Paramus, New Jersey at 5:30PM.",
+      "url": "https://www.paramusborough.gov/CivicAlerts.aspx?aid=1177",
+      "date": "2026-12-29",
+      "type": "Duyuru",
+      "source": "Borough of Paramus",
+      "scope": "county",
+      "counties": [
+        "Bergen"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.njoag.gov/attorney-general-davenport-announces-results-of-multi-county-enforcement-pilot-targeting-illicit-marijuana-hemp-and-vape-products/",
+      "title": "Attorney General Davenport Announces Results of Multi-County Enforcement Pilot Targeting Illicit Marijuana, Hemp, and Vape Products",
+      "desc": "Attorney General Davenport announced the results of a multi-county enforcement pilot targeting the unlawful sale and possession of illicit marijuana, hemp, THC, and vape products, including products packaged to resemble recognizable brands or otherwise designed to mislead or entice younger consumers. The post Attorney",
+      "url": "https://www.njoag.gov/attorney-general-davenport-announces-results-of-multi-county-enforcement-pilot-targeting-illicit-marijuana-hemp-and-vape-products/",
+      "date": "2026-12-29",
+      "type": "Duyuru",
+      "source": "NJ Office of the Attorney General",
+      "scope": "state",
+      "counties": [],
+      "c": 4
+    },
+    {
+      "id": "https://www.njoag.gov/attorney-general-davenport-announces-bipartisan-80-million-multistate-settlement-with-hyundai-kia-for-engine-fire-hazard/",
+      "title": "Attorney General Davenport Announces Bipartisan $80 Million Multistate Settlement with Hyundai, Kia for Engine Fire Hazard",
+      "desc": "Attorney General Jennifer Davenport joined a bipartisan coalition of 51 attorneys general in reaching a settlement with automobile manufacturers Hyundai and Kia over their sale of millions of vehicles nationwide with engines that could fail and potentially catch fire. The post Attorney General Davenport Announces Bipar",
+      "url": "https://www.njoag.gov/attorney-general-davenport-announces-bipartisan-80-million-multistate-settlement-with-hyundai-kia-for-engine-fire-hazard/",
+      "date": "2026-12-29",
+      "type": "Duyuru",
+      "source": "NJ Office of the Attorney General",
+      "scope": "state",
+      "counties": [],
+      "c": 4
+    },
+    {
+      "id": "https://www.njeda.gov/notice-of-csit-special-board-meeting-1-5-2027/?utm_source=rss&utm_medium=rss&utm_campaign=notice-of-csit-special-board-meeting-1-5-2027",
+      "title": "NOTICE OF CSIT SPECIAL BOARD MEETING – 1/5/2027",
+      "desc": "A Special meeting of the Commission of Science, Innovation and Technology (CSIT) Board has been scheduled for Tuesday, January 5, 2027, at 11:00 am. The post NOTICE OF CSIT SPECIAL BOARD MEETING – 1/5/2027 appeared first on NJEDA .",
+      "url": "https://www.njeda.gov/notice-of-csit-special-board-meeting-1-5-2027/?utm_source=rss&utm_medium=rss&utm_campaign=notice-of-csit-special-board-meeting-1-5-2027",
+      "date": "2026-12-29",
+      "type": "Duyuru",
+      "source": "NJEDA",
+      "scope": "state",
+      "counties": [],
+      "c": 2
+    },
+    {
       "id": "https://www.hackettstown.net/CivicAlerts.aspx?aid=259",
       "title": "JCP&L Power Outage Update – December 29, 2026",
       "desc": "",
@@ -283,6 +361,48 @@
         "Warren"
       ],
       "c": 0
+    },
+    {
+      "id": "https://ucnj.org/press-releases/public-info/2026/12/29/union-county-surrogate-to-host-second-annual-free-valentines-day-wedding-ceremony/",
+      "title": "Union County Surrogate to Host Second Annual Free Valentine’s Day Wedding Ceremony",
+      "desc": "The Union County Surrogate’s Court will host a second annual free wedding ceremony on Valentine’s Day, giving couples the opportunity to marry at no cost. Union County Surrogate Christopher Hudak will officiate the ceremonies on Sunday, February 14, 2027, at The Tavern at Ashbrook, located at 1210 Raritan Road in Scotc",
+      "url": "https://ucnj.org/press-releases/public-info/2026/12/29/union-county-surrogate-to-host-second-annual-free-valentines-day-wedding-ceremony/",
+      "date": "2026-12-29",
+      "type": "Duyuru",
+      "source": "County of Union",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://essexcountynj.org/notice-to-bidders-about-procurement-opportunities-december-29/",
+      "title": "Notice to Bidders about Procurement Opportunities (December 29)",
+      "desc": "",
+      "url": "https://essexcountynj.org/notice-to-bidders-about-procurement-opportunities-december-29/",
+      "date": "2026-12-29",
+      "type": "Duyuru",
+      "source": "Essex County",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "2026-26495",
+      "title": "Section 898(c) Transition Rule for Allocating Foreign Taxes and Section 960(d)(4) Foreign Tax Credit Disallowance",
+      "desc": "This document contains final regulations that relate to the allocation of foreign taxes of foreign corporations affected by the repeal of the one-month deferral election and to the disallowance of foreign tax credits on certain distributions of previously taxed earnings and profits. The final regulations affect taxpayers that operate in foreign countries through certain foreign corporations and taxpayers that claim the foreign tax credit.",
+      "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26495/section-898c-transition-rule-for-allocating-foreign-taxes-and-section-960d4-foreign-tax-credit",
+      "date": "2026-12-29",
+      "type": "Rule",
+      "effective": "2026-12-29",
+      "deadline": null,
+      "source": "Federal Register",
+      "scope": "federal",
+      "counties": [],
+      "c": 2
     },
     {
       "id": "https://www.westorange.org/CivicAlerts.aspx?aid=4684",
@@ -595,20 +715,6 @@
       "title": "Flood Watch Advisory",
       "desc": "",
       "url": "https://www.ridgewoodnj.net/CivicAlerts.aspx?aid=266",
-      "date": "2026-12-23",
-      "type": "Duyuru",
-      "source": "Village of Ridgewood",
-      "scope": "county",
-      "counties": [
-        "Bergen"
-      ],
-      "c": 0
-    },
-    {
-      "id": "https://www.ridgewoodnj.net/CivicAlerts.aspx?aid=265",
-      "title": "Public Meeting Notices",
-      "desc": "",
-      "url": "https://www.ridgewoodnj.net/CivicAlerts.aspx?aid=265",
       "date": "2026-12-23",
       "type": "Duyuru",
       "source": "Village of Ridgewood",
@@ -5071,20 +5177,6 @@
       "scope": "federal",
       "counties": [],
       "c": 2
-    },
-    {
-      "id": "https://www.hcnj.us/blog/2026/09/30/hudson-county-joins-bayonne-hoboken-jersey-city-kearny-and-union-city-in-filing-superior-court-lawsuit-against-heliport-operator/",
-      "title": "Hudson County Joins Bayonne, Hoboken, Jersey City, Kearny, and Union City in Filing Superior Court Lawsuit Against Heliport Operator",
-      "desc": "FOR IMMEDIATE RELEASE: September 29, 2026 CONTACT: Karina Diaz, Hudson County Executive’s Office PHONE: 201-795-6200 Jersey City, NJ – Today, Hudson County Executive Craig Guy applauded the Town of Kearny’s […] The post Hudson County Joins Bayonne, Hoboken, Jersey City, Kearny, and Union City in Filing Superior Court L",
-      "url": "https://www.hcnj.us/blog/2026/09/30/hudson-county-joins-bayonne-hoboken-jersey-city-kearny-and-union-city-in-filing-superior-court-lawsuit-against-heliport-operator/",
-      "date": "2026-09-30",
-      "type": "Duyuru",
-      "source": "Hudson County",
-      "scope": "county",
-      "counties": [
-        "Hudson"
-      ],
-      "c": 0
     }
   ]
 }
