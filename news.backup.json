@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T11:35:38.939497+00:00",
+  "updated": "2026-12-31T11:39:08.021614+00:00",
   "sources": {
     "housing assistance": {
       "ok": true,
@@ -15,19 +15,19 @@
     },
     "employment authorization": {
       "ok": true,
-      "count": 4
+      "count": 5
     },
     "adjustment of status": {
       "ok": true,
-      "count": 2
+      "count": 3
     },
     "income tax": {
       "ok": true,
-      "count": 3
+      "count": 4
     },
     "minimum wage": {
       "ok": true,
-      "count": 3
+      "count": 2
     },
     "New Jersey": {
       "ok": true,
@@ -39,7 +39,7 @@
     },
     "child care assistance": {
       "ok": true,
-      "count": 10
+      "count": 9
     },
     "energy assistance": {
       "ok": true,
@@ -67,7 +67,7 @@
     },
     "Sussex County": {
       "ok": true,
-      "count": 22
+      "count": 20
     },
     "Town of Newton": {
       "ok": true,
@@ -83,7 +83,7 @@
     },
     "City of Clifton": {
       "ok": true,
-      "count": 5
+      "count": 3
     },
     "City of Newark": {
       "ok": true,
@@ -91,7 +91,7 @@
     },
     "Township of West Orange": {
       "ok": true,
-      "count": 12
+      "count": 9
     },
     "Morris Township": {
       "ok": true,
@@ -127,7 +127,7 @@
     },
     "Town of Hackettstown": {
       "ok": true,
-      "count": 6
+      "count": 5
     },
     "Bergen County": {
       "ok": true,
@@ -160,7 +160,7 @@
     },
     "City of Clifton": {
       "ok": true,
-      "count": 5,
+      "count": 3,
       "errors": 0
     },
     "City of Englewood": {
@@ -200,7 +200,7 @@
     },
     "Federal Register": {
       "ok": true,
-      "count": 14,
+      "count": 16,
       "errors": 0
     },
     "Federal Trade Commission": {
@@ -235,12 +235,12 @@
     },
     "Sussex County": {
       "ok": true,
-      "count": 22,
+      "count": 20,
       "errors": 0
     },
     "Town of Hackettstown": {
       "ok": true,
-      "count": 6,
+      "count": 5,
       "errors": 0
     },
     "Town of Newton": {
@@ -255,7 +255,7 @@
     },
     "Township of West Orange": {
       "ok": true,
-      "count": 12,
+      "count": 9,
       "errors": 0
     },
     "U.S. Department of Labor": {
@@ -270,6 +270,212 @@
     }
   },
   "items": [
+    {
+      "id": "https://www.westorange.org/CivicAlerts.aspx?aid=4685",
+      "title": "Garbage/Recycling Update",
+      "desc": "Disruption In Pickup Schedule",
+      "url": "https://www.westorange.org/CivicAlerts.aspx?aid=4685",
+      "date": "2026-12-30",
+      "type": "Duyuru",
+      "source": "Township of West Orange",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.westorange.org/CivicAlerts.aspx?aid=4553",
+      "title": "Tax Assessor January Open Office Hours",
+      "desc": "Click Here for Details",
+      "url": "https://www.westorange.org/CivicAlerts.aspx?aid=4553",
+      "date": "2026-12-30",
+      "type": "Duyuru",
+      "source": "Township of West Orange",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.njoag.gov/new-jersey-sues-pjm-electric-transmission-owners-to-end-incentive-payments-that-increase-customers-bills/",
+      "title": "New Jersey Sues PJM, Electric Transmission Owners to End Incentive Payments That Increase Customers’ Bills",
+      "desc": "Amidst an ongoing affordability crisis, New Jersey filed a complaint with the Federal Energy Regulatory Commission (FERC) against PJM Interconnection LLC and four electric transmission owners to terminate a financial incentive payment that these transmission owners receive—an action that could save New Jersey ratepayer",
+      "url": "https://www.njoag.gov/new-jersey-sues-pjm-electric-transmission-owners-to-end-incentive-payments-that-increase-customers-bills/",
+      "date": "2026-12-30",
+      "type": "Duyuru",
+      "source": "NJ Office of the Attorney General",
+      "scope": "state",
+      "counties": [],
+      "c": 4
+    },
+    {
+      "id": "https://www.njoag.gov/attorney-general-davenport-division-of-consumer-affairs-announce-337-million-multistate-settlement-resolving-investigation-into-popular-teen-app-snapchat/",
+      "title": "Attorney General Davenport, Division of Consumer Affairs Announce $337 Million Multistate Settlement Resolving Investigation Into Popular Teen App Snapchat",
+      "desc": "Continuing New Jersey’s efforts to hold social media companies accountable for business practices that exploit young users for profit, Attorney General Jennifer Davenport and the Division of Consumer Affairs announced a $337 million multistate settlement with Snap, Inc., the company behind Snapchat, resolving allegatio",
+      "url": "https://www.njoag.gov/attorney-general-davenport-division-of-consumer-affairs-announce-337-million-multistate-settlement-resolving-investigation-into-popular-teen-app-snapchat/",
+      "date": "2026-12-30",
+      "type": "Duyuru",
+      "source": "NJ Office of the Attorney General",
+      "scope": "state",
+      "counties": [],
+      "c": 4
+    },
+    {
+      "id": "https://www.hackettstown.net/CivicAlerts.aspx?aid=256",
+      "title": "Public Notice: Mayor and Common Council Meeting Schedule for January and February 2027",
+      "desc": "",
+      "url": "https://www.hackettstown.net/CivicAlerts.aspx?aid=256",
+      "date": "2026-12-30",
+      "type": "Duyuru",
+      "source": "Town of Hackettstown",
+      "scope": "county",
+      "counties": [
+        "Warren"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2778",
+      "title": "Online Tax Payment Portals Down",
+      "desc": "The city's online tax payment portals are currently down through January 11, 2027, due to scheduled maintenance. Individuals can still submit payments in person at the tax office at City Hall, in the drop box outside of City Hall, or through the mail.",
+      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2778",
+      "date": "2026-12-30",
+      "type": "Duyuru",
+      "source": "City of Summit",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2777",
+      "title": "2027 Summit Free Market Event Dates",
+      "desc": "Summit Free Market events will continue to be held on the second* Saturday and fourth* Friday of each month at the Transfer Station (*third Friday in November, no Friday event in December).",
+      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2777",
+      "date": "2026-12-30",
+      "type": "Duyuru",
+      "source": "City of Summit",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2768",
+      "title": "City schedule changes and closures for New Year’s",
+      "desc": "City offices, Community Center, and Transfer Station will be closed on January 1. No recycling collection on New Year's Day; the Friday route will be collected on Saturday, January 2, 2027. No change to trash collection.",
+      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2768",
+      "date": "2026-12-30",
+      "type": "Duyuru",
+      "source": "City of Summit",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2766",
+      "title": "2027 Organization Meeting",
+      "desc": "The meeting will be held on January 5 at 7:30PM at City Hall. New councilmembers will be sworn in, retiring councilmembers and board members will be recognized, and Mayor Fagan will give her State of the City Address.",
+      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2766",
+      "date": "2026-12-30",
+      "type": "Duyuru",
+      "source": "City of Summit",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://essexcountynj.org/essex-county-recreation-open-space-trust-fund-advisory-board-meeting-jan-7/",
+      "title": "Essex County Recreation & Open Space Trust Fund Advisory Board Meeting: Jan. 7",
+      "desc": "",
+      "url": "https://essexcountynj.org/essex-county-recreation-open-space-trust-fund-advisory-board-meeting-jan-7/",
+      "date": "2026-12-30",
+      "type": "Duyuru",
+      "source": "Essex County",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://essexcountynj.org/essex-county-executive-divincenzo-announces-new-annual-attendance-record-set-at-essex-county-turtle-back-zoo/",
+      "title": "ESSEX COUNTY EXECUTIVE DIVINCENZO ANNOUNCES NEW ANNUAL ATTENDANCE RECORD SET AT ESSEX COUNTY TURTLE BACK ZOO",
+      "desc": "West Orange, NJ – Essex County Executive Joseph N. DiVincenzo, Jr. (third from right) congratulates (from fourth from left) Tasha Israel, Lily-Ann Israel, Herve Israel and Leah Israel from Garwood for being the family to set the new Essex County Turtle Back Zoo all-time annual...",
+      "url": "https://essexcountynj.org/essex-county-executive-divincenzo-announces-new-annual-attendance-record-set-at-essex-county-turtle-back-zoo/",
+      "date": "2026-12-30",
+      "type": "Duyuru",
+      "source": "Essex County",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://essexcountynj.org/essex-county-executive-divincenzo-announces-essex-county-turtle-back-zoo-earns-accreditation-from-american-humane/",
+      "title": "ESSEX COUNTY EXECUTIVE DIVINCENZO ANNOUNCES ESSEX COUNTY TURTLE BACK ZOO EARNS ACCREDITATION FROM AMERICAN HUMANE",
+      "desc": "West Orange, NJ – Essex County Executive Joseph N. DiVincenzo, Jr. announced on December 30th that Essex County Turtle Back Zoo has earned accreditation from the American Humane Certified™ Zoos & Aquariums program. The accreditation is for five years, and this is the third consecutive...",
+      "url": "https://essexcountynj.org/essex-county-executive-divincenzo-announces-essex-county-turtle-back-zoo-earns-accreditation-from-american-humane/",
+      "date": "2026-12-30",
+      "type": "Duyuru",
+      "source": "Essex County",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "2026-26556",
+      "title": "Source of Gross Income From Sales of Certain Inventory Property for Purposes of the Foreign Tax Credit Limitation",
+      "desc": "This document contains proposed regulations regarding the source of gross income from the sale or exchange of certain inventory property attributable to a foreign office or fixed place of business for purposes of the foreign tax credit limitation. The proposed regulations would affect taxpayers that claim the foreign tax credit and sell or exchange certain inventory property outside the United States using a foreign office or fixed place of business.",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26556/source-of-gross-income-from-sales-of-certain-inventory-property-for-purposes-of-the-foreign-tax",
+      "date": "2026-12-30",
+      "type": "Proposed Rule",
+      "effective": null,
+      "deadline": null,
+      "source": "Federal Register",
+      "scope": "federal",
+      "counties": [],
+      "c": 2
+    },
+    {
+      "id": "2026-26535",
+      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application for Employment Authorization for Abused Nonimmigrant Spouse",
+      "desc": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26535/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "date": "2026-12-30",
+      "type": "Notice",
+      "effective": null,
+      "deadline": "2027-01-29",
+      "source": "Federal Register",
+      "scope": "federal",
+      "counties": [],
+      "c": 4
+    },
+    {
+      "id": "2026-26528",
+      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Interagency Record of Request A, G, or NATO Dependent Employment Authorization or Change/Adjustment To/From A, G, or NATO Status",
+      "desc": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26528/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "date": "2026-12-30",
+      "type": "Notice",
+      "effective": null,
+      "deadline": "2027-01-29",
+      "source": "Federal Register",
+      "scope": "federal",
+      "counties": [],
+      "c": 4
+    },
     {
       "id": "https://www.ridgewoodnj.net/CivicAlerts.aspx?aid=269",
       "title": "Cybersecurity Update",
@@ -609,20 +815,6 @@
       "scope": "county",
       "counties": [
         "Morris"
-      ],
-      "c": 0
-    },
-    {
-      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2768",
-      "title": "City schedule changes and closures for Christmas and New Year’s",
-      "desc": "City offices and the Transfer Station will close at 2PM on December 24 and will be closed on December 25 and January 1. No recycling collection on Christmas Day or New Year's Day; both collections pushed to the next day (Saturday).",
-      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2768",
-      "date": "2026-12-24",
-      "type": "Duyuru",
-      "source": "City of Summit",
-      "scope": "county",
-      "counties": [
-        "Union"
       ],
       "c": 0
     },
@@ -1027,20 +1219,6 @@
       "c": 0
     },
     {
-      "id": "https://www.hackettstown.net/CivicAlerts.aspx?aid=256",
-      "title": "Public Notice: Mayor and Common Council Meeting Schedule for January and February 2027",
-      "desc": "",
-      "url": "https://www.hackettstown.net/CivicAlerts.aspx?aid=256",
-      "date": "2026-12-22",
-      "type": "Duyuru",
-      "source": "Town of Hackettstown",
-      "scope": "county",
-      "counties": [
-        "Warren"
-      ],
-      "c": 0
-    },
-    {
       "id": "https://www.hackettstown.net/CivicAlerts.aspx?aid=254",
       "title": "2027 Parking Permits",
       "desc": "",
@@ -1255,20 +1433,6 @@
       "scope": "county",
       "counties": [
         "Passaic"
-      ],
-      "c": 0
-    },
-    {
-      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2766",
-      "title": "2027 Organization Meeting",
-      "desc": "The meeting will be held on January 5 at 7:30PM at City Hall. New councilmembers will be sworn in, retiring councilmembers and board members will be recognized, and Mayor Fagan will give her State of the City Address.",
-      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2766",
-      "date": "2026-12-21",
-      "type": "Duyuru",
-      "source": "City of Summit",
-      "scope": "county",
-      "counties": [
-        "Union"
       ],
       "c": 0
     },
@@ -3267,20 +3431,6 @@
       "title": "West Orange Township Council Meeting",
       "desc": "Find Zoom and Agenda Links Here",
       "url": "https://www.westorange.org/CivicAlerts.aspx?aid=4667",
-      "date": "2026-12-01",
-      "type": "Duyuru",
-      "source": "Township of West Orange",
-      "scope": "county",
-      "counties": [
-        "Essex"
-      ],
-      "c": 0
-    },
-    {
-      "id": "https://www.westorange.org/CivicAlerts.aspx?aid=4553",
-      "title": "Tax Assessor December Open Office Hours",
-      "desc": "Click Here for Details",
-      "url": "https://www.westorange.org/CivicAlerts.aspx?aid=4553",
       "date": "2026-12-01",
       "type": "Duyuru",
       "source": "Township of West Orange",

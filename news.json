@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T11:39:08.021614+00:00",
+  "updated": "2027-01-01T11:36:48.413890+00:00",
   "sources": {
     "housing assistance": {
       "ok": true,
@@ -43,7 +43,7 @@
     },
     "energy assistance": {
       "ok": true,
-      "count": 1
+      "count": 0
     },
     "NJEDA": {
       "ok": true,
@@ -67,11 +67,11 @@
     },
     "Sussex County": {
       "ok": true,
-      "count": 20
+      "count": 18
     },
     "Town of Newton": {
       "ok": true,
-      "count": 5
+      "count": 4
     },
     "Sparta Township": {
       "ok": true,
@@ -83,7 +83,7 @@
     },
     "City of Clifton": {
       "ok": true,
-      "count": 3
+      "count": 4
     },
     "City of Newark": {
       "ok": true,
@@ -91,11 +91,11 @@
     },
     "Township of West Orange": {
       "ok": true,
-      "count": 9
+      "count": 8
     },
     "Morris Township": {
       "ok": true,
-      "count": 15
+      "count": 14
     },
     "Borough of Madison": {
       "ok": true,
@@ -103,7 +103,7 @@
     },
     "Borough of Paramus": {
       "ok": true,
-      "count": 2
+      "count": 4
     },
     "City of Englewood": {
       "ok": true,
@@ -111,7 +111,7 @@
     },
     "Village of Ridgewood": {
       "ok": true,
-      "count": 4
+      "count": 3
     },
     "County of Union": {
       "ok": true,
@@ -119,7 +119,7 @@
     },
     "City of Summit": {
       "ok": true,
-      "count": 11
+      "count": 10
     },
     "Township of Union": {
       "ok": true,
@@ -127,7 +127,7 @@
     },
     "Town of Hackettstown": {
       "ok": true,
-      "count": 5
+      "count": 4
     },
     "Bergen County": {
       "ok": true,
@@ -155,12 +155,12 @@
     },
     "Borough of Paramus": {
       "ok": true,
-      "count": 2,
+      "count": 4,
       "errors": 0
     },
     "City of Clifton": {
       "ok": true,
-      "count": 3,
+      "count": 4,
       "errors": 0
     },
     "City of Englewood": {
@@ -180,7 +180,7 @@
     },
     "City of Summit": {
       "ok": true,
-      "count": 11,
+      "count": 10,
       "errors": 0
     },
     "Consumer Financial Protection Bureau": {
@@ -215,7 +215,7 @@
     },
     "Morris Township": {
       "ok": true,
-      "count": 15,
+      "count": 14,
       "errors": 0
     },
     "NJ Office of the Attorney General": {
@@ -235,17 +235,17 @@
     },
     "Sussex County": {
       "ok": true,
-      "count": 20,
+      "count": 18,
       "errors": 0
     },
     "Town of Hackettstown": {
       "ok": true,
-      "count": 5,
+      "count": 4,
       "errors": 0
     },
     "Town of Newton": {
       "ok": true,
-      "count": 5,
+      "count": 4,
       "errors": 0
     },
     "Township of Union": {
@@ -255,7 +255,7 @@
     },
     "Township of West Orange": {
       "ok": true,
-      "count": 9,
+      "count": 8,
       "errors": 0
     },
     "U.S. Department of Labor": {
@@ -265,11 +265,159 @@
     },
     "Village of Ridgewood": {
       "ok": true,
-      "count": 4,
+      "count": 3,
       "errors": 0
     }
   },
   "items": [
+    {
+      "id": "https://www.njoag.gov/youth-charged-in-connection-with-shooting-at-american-dream-mall/",
+      "title": "Youth Charged in Connection with Shooting at American Dream Mall",
+      "desc": "Attorney General Jennifer Davenport, the Division of Criminal Justice, and the New Jersey State Police announced that a 16-year-old male has been charged in connection with the weekend shooting incident at the American Dream Entertainment and Retail Center in East Rutherford. The post Youth Charged in Connection with S",
+      "url": "https://www.njoag.gov/youth-charged-in-connection-with-shooting-at-american-dream-mall/",
+      "date": "2027-01-01",
+      "type": "Duyuru",
+      "source": "NJ Office of the Attorney General",
+      "scope": "state",
+      "counties": [],
+      "c": 4
+    },
+    {
+      "id": "https://www.njoag.gov/attorney-general-davenport-joins-lawsuit-challenging-trump-administrations-illegal-attempt-to-weaken-regulation-of-heavy-duty-vehicle-pollution/",
+      "title": "Attorney General Davenport Joins Lawsuit Challenging Trump Administration’s Illegal Attempt to Weaken Regulation of Heavy-Duty Vehicle Pollution",
+      "desc": "Attorney General Jennifer Davenport joined a coalition of 18 states and five cities in filing a lawsuit against the U.S. Environmental Protection Agency, challenging its final rule that would loosen regulations of harmful emissions and pollutants from heavy-duty vehicles like semi-trucks. The post Attorney General Dave",
+      "url": "https://www.njoag.gov/attorney-general-davenport-joins-lawsuit-challenging-trump-administrations-illegal-attempt-to-weaken-regulation-of-heavy-duty-vehicle-pollution/",
+      "date": "2027-01-01",
+      "type": "Duyuru",
+      "source": "NJ Office of the Attorney General",
+      "scope": "state",
+      "counties": [],
+      "c": 4
+    },
+    {
+      "id": "https://www.westorange.org/CivicAlerts.aspx?aid=4686",
+      "title": "Christmas Tree Collection Begins January 4, 2027",
+      "desc": "Restrictions Apply",
+      "url": "https://www.westorange.org/CivicAlerts.aspx?aid=4686",
+      "date": "2026-12-31",
+      "type": "Duyuru",
+      "source": "Township of West Orange",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.ridgewoodnj.net/CivicAlerts.aspx?aid=265",
+      "title": "Public Meeting Notices",
+      "desc": "",
+      "url": "https://www.ridgewoodnj.net/CivicAlerts.aspx?aid=265",
+      "date": "2026-12-31",
+      "type": "Duyuru",
+      "source": "Village of Ridgewood",
+      "scope": "county",
+      "counties": [
+        "Bergen"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.paramusborough.gov/CivicAlerts.aspx?aid=1179",
+      "title": "2027 Department of Public Works Sanitation/Recycling Calendar",
+      "desc": "Department of Public Works Sanitation/Recycling Collection Calendar & Information",
+      "url": "https://www.paramusborough.gov/CivicAlerts.aspx?aid=1179",
+      "date": "2026-12-31",
+      "type": "Duyuru",
+      "source": "Borough of Paramus",
+      "scope": "county",
+      "counties": [
+        "Bergen"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.paramusborough.gov/CivicAlerts.aspx?aid=1178",
+      "title": "Recreation Winter Brochure",
+      "desc": "Paramus Recreation 2027 Winter Brochure now available",
+      "url": "https://www.paramusborough.gov/CivicAlerts.aspx?aid=1178",
+      "date": "2026-12-31",
+      "type": "Duyuru",
+      "source": "Borough of Paramus",
+      "scope": "county",
+      "counties": [
+        "Bergen"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.njeda.gov/notice-of-special-njeda-board-meeting-1-7-2027/?utm_source=rss&utm_medium=rss&utm_campaign=notice-of-special-njeda-board-meeting-1-7-2027",
+      "title": "NOTICE OF SPECIAL NJEDA BOARD MEETING – 1/7/2027",
+      "desc": "A Special Meeting of the New Jersey Economic Development Authority is scheduled for 10:00 AM, Thursday, January 7, 2027. The Members will convene to discuss the following: The post NOTICE OF SPECIAL NJEDA BOARD MEETING – 1/7/2027 appeared first on NJEDA .",
+      "url": "https://www.njeda.gov/notice-of-special-njeda-board-meeting-1-7-2027/?utm_source=rss&utm_medium=rss&utm_campaign=notice-of-special-njeda-board-meeting-1-7-2027",
+      "date": "2026-12-31",
+      "type": "Duyuru",
+      "source": "NJEDA",
+      "scope": "state",
+      "counties": [],
+      "c": 2
+    },
+    {
+      "id": "https://www.cliftonnj.org/CivicAlerts.aspx?aid=1089",
+      "title": "Recycling & Solid Waste Collection Guide 2027",
+      "desc": "",
+      "url": "https://www.cliftonnj.org/CivicAlerts.aspx?aid=1089",
+      "date": "2026-12-31",
+      "type": "Duyuru",
+      "source": "City of Clifton",
+      "scope": "county",
+      "counties": [
+        "Passaic"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cliftonnj.org/CivicAlerts.aspx?aid=1088",
+      "title": "Recycling & Solid Waste Collection Guide 2027",
+      "desc": "",
+      "url": "https://www.cliftonnj.org/CivicAlerts.aspx?aid=1088",
+      "date": "2026-12-31",
+      "type": "Duyuru",
+      "source": "City of Clifton",
+      "scope": "county",
+      "counties": [
+        "Passaic"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2768",
+      "title": "City schedule changes and closures for New Year’s",
+      "desc": "City Hall will close at 3PM on Dec. 31. City offices, Community Center, and Transfer Station will be closed on Jan. 1. No recycling collection on New Year's Day; the Friday route will be collected on Saturday, Jan. 2, 2027. No change to trash collection.",
+      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2768",
+      "date": "2026-12-31",
+      "type": "Duyuru",
+      "source": "City of Summit",
+      "scope": "county",
+      "counties": [
+        "Union"
+      ],
+      "c": 0
+    },
+    {
+      "id": "https://essexcountynj.org/essex-county-executive-divincenzo-outlines-plans-for-2026-deer-management-program-program-will-be-held-in-south-mountain-reservation-and-hilltop-reservation/",
+      "title": "ESSEX COUNTY EXECUTIVE DIVINCENZO OUTLINES PLANS FOR 2026 DEER MANAGEMENT PROGRAM Program will be held in South Mountain Reservation and Hilltop Reservation",
+      "desc": "Essex County, NJ – Essex County Executive Joseph N. DiVincenzo, Jr. announced plans for the 2027 Essex County Deer Management Program in Essex County South Mountain Reservation and Essex County Hilltop Reservation. This is the 18th time the program is being held. The program is...",
+      "url": "https://essexcountynj.org/essex-county-executive-divincenzo-outlines-plans-for-2026-deer-management-program-program-will-be-held-in-south-mountain-reservation-and-hilltop-reservation/",
+      "date": "2026-12-31",
+      "type": "Duyuru",
+      "source": "Essex County",
+      "scope": "county",
+      "counties": [
+        "Essex"
+      ],
+      "c": 0
+    },
     {
       "id": "https://www.westorange.org/CivicAlerts.aspx?aid=4685",
       "title": "Garbage/Recycling Update",
@@ -365,20 +513,6 @@
       "c": 0
     },
     {
-      "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2768",
-      "title": "City schedule changes and closures for New Year’s",
-      "desc": "City offices, Community Center, and Transfer Station will be closed on January 1. No recycling collection on New Year's Day; the Friday route will be collected on Saturday, January 2, 2027. No change to trash collection.",
-      "url": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2768",
-      "date": "2026-12-30",
-      "type": "Duyuru",
-      "source": "City of Summit",
-      "scope": "county",
-      "counties": [
-        "Union"
-      ],
-      "c": 0
-    },
-    {
       "id": "https://www.cityofsummit.org/CivicAlerts.aspx?aid=2766",
       "title": "2027 Organization Meeting",
       "desc": "The meeting will be held on January 5 at 7:30PM at City Hall. New councilmembers will be sworn in, retiring councilmembers and board members will be recognized, and Mayor Fagan will give her State of the City Address.",
@@ -442,7 +576,7 @@
       "date": "2026-12-30",
       "type": "Proposed Rule",
       "effective": null,
-      "deadline": null,
+      "deadline": "2027-03-01",
       "source": "Federal Register",
       "scope": "federal",
       "counties": [],
@@ -481,20 +615,6 @@
       "title": "Cybersecurity Update",
       "desc": "",
       "url": "https://www.ridgewoodnj.net/CivicAlerts.aspx?aid=269",
-      "date": "2026-12-29",
-      "type": "Duyuru",
-      "source": "Village of Ridgewood",
-      "scope": "county",
-      "counties": [
-        "Bergen"
-      ],
-      "c": 0
-    },
-    {
-      "id": "https://www.ridgewoodnj.net/CivicAlerts.aspx?aid=265",
-      "title": "Public Meeting Notices",
-      "desc": "",
-      "url": "https://www.ridgewoodnj.net/CivicAlerts.aspx?aid=265",
       "date": "2026-12-29",
       "type": "Duyuru",
       "source": "Village of Ridgewood",
@@ -5313,20 +5433,6 @@
         "Hudson"
       ],
       "c": 1
-    },
-    {
-      "id": "2026-20277",
-      "title": "Federal Scholarship Tax Credit",
-      "desc": "This document contains proposed regulations regarding the nonrefundable Federal tax credit for qualified contributions to scholarship granting organizations to fund qualified elementary and secondary school education scholarships. The proposed regulations would affect taxpayers who make such qualified contributions, States that elect to participate by certifying organizations as scholarship granting organizations, and the organizations that have been certified as scholarship granting organizations by one or more electing States. This document also provides notice of a public hearing on the proposed regulations.",
-      "url": "https://www.federalregister.gov/documents/2026/10/02/2026-20277/federal-scholarship-tax-credit",
-      "date": "2026-10-02",
-      "type": "Proposed Rule",
-      "effective": null,
-      "deadline": "2026-12-01",
-      "source": "Federal Register",
-      "scope": "federal",
-      "counties": [],
-      "c": 2
     }
   ]
 }

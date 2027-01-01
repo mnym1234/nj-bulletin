@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-31T11:39:11.633383+00:00",
-  "last_successful_update": "2026-12-31T11:39:08.021614+00:00",
+  "checked_at": "2027-01-01T11:36:50.937854+00:00",
+  "last_successful_update": "2027-01-01T11:36:48.413890+00:00",
   "status": "degraded",
   "active_sources": 22,
   "sources": {
@@ -14,11 +14,11 @@
     },
     "Borough of Paramus": {
       "ok": true,
-      "count": 2
+      "count": 4
     },
     "City of Clifton": {
       "ok": true,
-      "count": 3
+      "count": 4
     },
     "City of Englewood": {
       "ok": true,
@@ -34,7 +34,7 @@
     },
     "City of Summit": {
       "ok": true,
-      "count": 11
+      "count": 10
     },
     "Consumer Financial Protection Bureau": {
       "ok": false,
@@ -64,7 +64,7 @@
     },
     "Morris Township": {
       "ok": true,
-      "count": 15
+      "count": 14
     },
     "NJ Office of the Attorney General": {
       "ok": true,
@@ -80,15 +80,15 @@
     },
     "Sussex County": {
       "ok": true,
-      "count": 20
+      "count": 18
     },
     "Town of Hackettstown": {
       "ok": true,
-      "count": 5
+      "count": 4
     },
     "Town of Newton": {
       "ok": true,
-      "count": 5
+      "count": 4
     },
     "Township of Union": {
       "ok": true,
@@ -96,7 +96,7 @@
     },
     "Township of West Orange": {
       "ok": true,
-      "count": 9
+      "count": 8
     },
     "U.S. Department of Labor": {
       "ok": false,
@@ -105,7 +105,7 @@
     },
     "Village of Ridgewood": {
       "ok": true,
-      "count": 4
+      "count": 3
     }
   },
   "checks": {
